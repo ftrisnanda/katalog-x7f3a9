@@ -1,0 +1,41 @@
+{
+  "id": "id.fachri.nuvio.indonesia-trending",
+  "version": "1.0.0",
+  "name": "Indonesia Trending",
+  "description": "Film & series trending di Indonesia + film & series Indonesia trending. Data dari TMDB, diperbarui harian. Katalog saja, tanpa stream.",
+  "resources": [
+    "catalog"
+  ],
+  "types": [
+    "movie",
+    "series"
+  ],
+  "idPrefixes": [
+    "tt"
+  ],
+  "catalogs": [
+    {
+      "type": "movie",
+      "id": "id-trending-movie",
+      "name": "🔥 Film Trending di Indonesia"
+    },
+    {
+      "type": "series",
+      "id": "id-trending-series",
+      "name": "🔥 Series Trending di Indonesia"
+    },
+    {
+      "type": "movie",
+      "id": "indonesia-movie",
+      "name": "🇮🇩 Film Indonesia Trending"
+    },
+    {
+      "type": "series",
+      "id": "indonesia-series",
+      "name": "🇮🇩 Series Indonesia Trending"
+    }
+  ],
+  "behaviorHints": {
+    "configurable": false
+  }
+}
