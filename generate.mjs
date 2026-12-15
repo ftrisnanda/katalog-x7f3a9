@@ -37,30 +37,41 @@ async function tmdb(pathname, params = {}) {
   return res.json();
 }
 
+const iso = (d) => d.toISOString().slice(0, 10);
+const TODAY = iso(new Date());
+const monthsAgo = (n) => { const d = new Date(); d.setMonth(d.getMonth() - n); return iso(d); };
+
 const CATALOGS = [
   {
+    // Sudah rilis (bukan upcoming), rilis 18 bulan terakhir, tersedia streaming di ID.
     type: "movie", id: "id-trending-movie", name: "🔥 Film Trending di Indonesia",
     endpoint: "/discover/movie",
     params: { watch_region: "ID", with_watch_monetization_types: "flatrate|free|ads",
-              sort_by: "popularity.desc", include_adult: "false" },
+              sort_by: "popularity.desc", include_adult: "false", "vote_count.gte": "20",
+              "primary_release_date.gte": monthsAgo(18), "primary_release_date.lte": TODAY },
   },
   {
+    // Ada episode tayang 12 bulan terakhir (series lama yang masih jalan ikut),
+    // tersedia streaming di ID.
     type: "series", id: "id-trending-series", name: "🔥 Series Trending di Indonesia",
     endpoint: "/discover/tv",
     params: { watch_region: "ID", with_watch_monetization_types: "flatrate|free|ads",
-              sort_by: "popularity.desc", include_adult: "false" },
+              sort_by: "popularity.desc", include_adult: "false", "vote_count.gte": "10",
+              "air_date.gte": monthsAgo(12), "air_date.lte": TODAY },
   },
   {
     type: "movie", id: "indonesia-movie", name: "🇮🇩 Film Indonesia Trending",
     endpoint: "/discover/movie",
     params: { with_origin_country: "ID", sort_by: "popularity.desc",
-              include_adult: "false", "vote_count.gte": "3" },
+              include_adult: "false", "vote_count.gte": "3",
+              "primary_release_date.lte": TODAY },
   },
   {
     type: "series", id: "indonesia-series", name: "🇮🇩 Series Indonesia Trending",
     endpoint: "/discover/tv",
     params: { with_origin_country: "ID", sort_by: "popularity.desc",
-              include_adult: "false", "vote_count.gte": "3" },
+              include_adult: "false", "vote_count.gte": "3",
+              "first_air_date.lte": TODAY },
   },
 ];
 
@@ -115,7 +126,21 @@ async function buildCatalog(cat) {
   } else {
     for (let page = 1; page <= 3 && items.length < MAX_ITEMS; page++) {
       const data = await tmdb(cat.endpoint, { ...cat.params, page: String(page) });
-      items.push(...(data.results || []));
+      // Fallback en-US: judul non-Latin (mis. Hangul) & sinopsis kosong di id-ID
+      const en = await tmdb(cat.endpoint, { ...cat.params, page: String(page), language: "en-US" });
+      const enById = new Map((en.results || []).map((r) => [r.id, r]));
+      for (const item of data.results || []) {
+        const alt = enById.get(item.id);
+        if (alt) {
+          const title = item.title || item.name || "";
+          const altTitle = alt.title || alt.name || "";
+          if (/[^\u0000-\u024F]/.test(title) && altTitle && !/[^\u0000-\u024F]/.test(altTitle)) {
+            if (item.title !== undefined) item.title = altTitle; else item.name = altTitle;
+          }
+          if (!item.overview && alt.overview) item.overview = alt.overview;
+        }
+        items.push(item);
+      }
     }
   }
   const seen = new Set();
