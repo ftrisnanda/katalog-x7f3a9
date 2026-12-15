@@ -39,25 +39,16 @@ async function tmdb(pathname, params = {}) {
 
 const iso = (d) => d.toISOString().slice(0, 10);
 const TODAY = iso(new Date());
-const monthsAgo = (n) => { const d = new Date(); d.setMonth(d.getMonth() - n); return iso(d); };
 
 const CATALOGS = [
   {
-    // Sudah rilis (bukan upcoming), rilis 18 bulan terakhir, tersedia streaming di ID.
+    // TMDB trending minggu ini, disaring yang tersedia streaming di Indonesia.
     type: "movie", id: "id-trending-movie", name: "🔥 Film Trending di Indonesia",
-    endpoint: "/discover/movie",
-    params: { watch_region: "ID", with_watch_monetization_types: "flatrate|free|ads",
-              sort_by: "popularity.desc", include_adult: "false", "vote_count.gte": "20",
-              "primary_release_date.gte": monthsAgo(18), "primary_release_date.lte": TODAY },
+    endpoint: "/trending/movie/week", trending: true, params: {},
   },
   {
-    // Ada episode tayang 12 bulan terakhir (series lama yang masih jalan ikut),
-    // tersedia streaming di ID.
     type: "series", id: "id-trending-series", name: "🔥 Series Trending di Indonesia",
-    endpoint: "/discover/tv",
-    params: { watch_region: "ID", with_watch_monetization_types: "flatrate|free|ads",
-              sort_by: "popularity.desc", include_adult: "false", "vote_count.gte": "10",
-              "air_date.gte": monthsAgo(12), "air_date.lte": TODAY },
+    endpoint: "/trending/tv/week", trending: true, params: {},
   },
   {
     type: "movie", id: "indonesia-movie", name: "🇮🇩 Film Indonesia Trending",
@@ -113,6 +104,14 @@ function toMeta(type, item, imdb) {
   };
 }
 
+async function availableInID(type, tmdbId) {
+  try {
+    const d = await tmdb(`/${type === "movie" ? "movie" : "tv"}/${tmdbId}/watch/providers`);
+    const id = d.results?.ID;
+    return !!(id && (id.flatrate?.length || id.free?.length || id.ads?.length));
+  } catch { return false; }
+}
+
 async function buildCatalog(cat) {
   if (empty) return [];
   let items = [];
@@ -124,7 +123,8 @@ async function buildCatalog(cat) {
       genre_ids: [cat.type === "movie" ? 28 : 18],
     }));
   } else {
-    for (let page = 1; page <= 3 && items.length < MAX_ITEMS; page++) {
+    const maxPage = cat.trending ? 6 : 3;
+    for (let page = 1; page <= maxPage && items.length < MAX_ITEMS * 2; page++) {
       const data = await tmdb(cat.endpoint, { ...cat.params, page: String(page) });
       // Fallback en-US: judul non-Latin (mis. Hangul) & sinopsis kosong di id-ID
       const en = await tmdb(cat.endpoint, { ...cat.params, page: String(page), language: "en-US" });
@@ -146,8 +146,11 @@ async function buildCatalog(cat) {
   const seen = new Set();
   const metas = [];
   for (const item of items) {
-    if (metas.length >= MAX_ITEMS || seen.has(item.id) || !item.poster_path) continue;
+    if (metas.length >= MAX_ITEMS || seen.has(item.id) || !item.poster_path || item.adult) continue;
+    const date = item.release_date || item.first_air_date || "";
+    if (date && date > TODAY) continue; // belum rilis
     seen.add(item.id);
+    if (cat.trending && !(await availableInID(cat.type, item.id))) continue;
     const imdb = await imdbId(cat.type, item.id);
     if (!imdb) continue; // tanpa IMDb ID, addon stream di Nuvio tidak akan mengenalinya
     metas.push(toMeta(cat.type, item, imdb));

@@ -2,7 +2,7 @@
 
 Addon katalog (format Stremio, jalan di Nuvio) berisi 4 baris:
 
-1. 🔥 Film Trending di Indonesia — populer di TMDB + tersedia streaming di region ID
+1. 🔥 Film Trending di Indonesia — trending TMDB minggu ini + tersedia streaming di region ID
 2. 🔥 Series Trending di Indonesia — sama, untuk series
 3. 🇮🇩 Film Indonesia Trending — origin country ID, urut popularitas TMDB
 4. 🇮🇩 Series Indonesia Trending — sama, untuk series
@@ -12,8 +12,8 @@ tidak menyediakan stream/subtitle. ID judul memakai IMDb (`tt...`) supaya addon
 stream & metadata yang sudah terpasang di Nuvio langsung mengenalinya.
 
 Catatan jujur: TMDB tidak punya data "trending per negara". Baris 1–2 adalah
-proksi terdekat dari database: judul terpopuler saat ini yang benar-benar
-tersedia streaming di Indonesia (`watch_region=ID`).
+proksi terdekat dari database: daftar trending TMDB minggu ini yang disaring
+hanya judul yang benar-benar tersedia streaming di Indonesia.
 
 ## Cara kerja
 
