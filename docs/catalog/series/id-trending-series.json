@@ -1,3 +1,884 @@
 {
-  "metas": []
+  "metas": [
+    {
+      "id": "tt2185037",
+      "type": "series",
+      "name": "런닝맨",
+      "poster": "https://image.tmdb.org/t/p/w500/15SMnscZqd7HZ0bzruatOcKUlOV.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/wsHj4oHQJoe7DMYaqNFwVoyLiAh.jpg",
+      "releaseInfo": "2010",
+      "imdbRating": 8.1,
+      "genres": [
+        "Komedi",
+        "Realitas"
+      ]
+    },
+    {
+      "id": "tt0364845",
+      "type": "series",
+      "name": "NCIS",
+      "poster": "https://image.tmdb.org/t/p/w500/y4fGncqELtnvRQuwSpuH8LncZqU.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/rHKRZCBpDFSNc45kzyf665LJYp3.jpg",
+      "releaseInfo": "2003",
+      "imdbRating": 7.6,
+      "genres": [
+        "Kejahatan",
+        "Drama",
+        "Aksi & Petualangan"
+      ]
+    },
+    {
+      "id": "tt0203259",
+      "type": "series",
+      "name": "Hukum & Ketertiban: Unit Khusus Korban",
+      "poster": "https://image.tmdb.org/t/p/w500/pHNhUwSXuDQ9jPZOCb8SgJaQZsc.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/xhK9YCxNwnE0OB1SWvCY39heHQI.jpg",
+      "description": "Dalam sistem peradilan pidana, pelanggaran berbasis seksual dianggap sangat kejam. Di New York City, detektif yang berdedikasi yang menyelidiki kejahatan keji ini adalah anggota pasukan elit yang dikenal sebagai Unit Korban Khusus. Ini adalah kisah mereka.",
+      "releaseInfo": "1999",
+      "imdbRating": 8,
+      "genres": [
+        "Kejahatan",
+        "Drama",
+        "Misteri"
+      ]
+    },
+    {
+      "id": "tt0098844",
+      "type": "series",
+      "name": "Law & Order",
+      "poster": "https://image.tmdb.org/t/p/w500/hmd2tEtjolLWpNLCTvXS2PO5VCi.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/hrfP9BQ4mOMZOa8nHbFJLSDHBLz.jpg",
+      "releaseInfo": "1990",
+      "imdbRating": 7.3,
+      "genres": [
+        "Kejahatan",
+        "Drama"
+      ]
+    },
+    {
+      "id": "tt0185103",
+      "type": "series",
+      "name": "Raw",
+      "poster": "https://image.tmdb.org/t/p/w500/fstEe6RsyNyPUnMwNcL20iNl0nE.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/ykWWT8FAChBffNxcDzoJMCK9LBb.jpg",
+      "releaseInfo": "1993",
+      "imdbRating": 6.7,
+      "genres": [
+        "Realitas"
+      ]
+    },
+    {
+      "id": "tt50252733",
+      "type": "series",
+      "name": "กฎหลังเที่ยงคืน",
+      "poster": "https://image.tmdb.org/t/p/w500/kCg4qUkikRPhjutwb3Y4TuGZDrJ.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/VgW1XPEFiwEZgYuR2Wl204DxGL.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": 9,
+      "genres": [
+        "Drama",
+        "Misteri",
+        "Sci-fi & Fantasy"
+      ]
+    },
+    {
+      "id": "tt1196946",
+      "type": "series",
+      "name": "The Mentalist",
+      "poster": "https://image.tmdb.org/t/p/w500/k0kMdO52LpC5JWgd0uWEH7gqcCe.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/rJFqKcmMSttdNP58l0dVzY2NcTA.jpg",
+      "description": "Patrick Jane, mantan peramal dan medium terkenal, menggunakan kemampuan pengamatannya yang sangat tajam dan keahliannya dalam \"membaca\" orang untuk memecahkan kejahatan serius bersama Biro Investigasi California.",
+      "releaseInfo": "2008",
+      "imdbRating": 8.4,
+      "genres": [
+        "Kejahatan",
+        "Drama",
+        "Misteri"
+      ]
+    },
+    {
+      "id": "tt0401916",
+      "type": "series",
+      "name": "सीआईडी",
+      "poster": "https://image.tmdb.org/t/p/w500/3UymnlLfLMKxG8OcFhSnAlnhQfZ.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/1gZrOa2E9DOohEvSLLBJqus2zGu.jpg",
+      "releaseInfo": "1998",
+      "imdbRating": 5.4,
+      "genres": [
+        "Aksi & Petualangan",
+        "Kejahatan",
+        "Drama",
+        "Misteri"
+      ]
+    },
+    {
+      "id": "tt5247622",
+      "type": "series",
+      "name": "아는 형님",
+      "poster": "https://image.tmdb.org/t/p/w500/zak7mqMxJGnnWplSdbjDtV7bg2Y.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/a8a8z4aJr40zYgRMfmSESppX2eO.jpg",
+      "releaseInfo": "2015",
+      "imdbRating": 7.2,
+      "genres": [
+        "Realitas",
+        "Komedi"
+      ]
+    },
+    {
+      "id": "tt0460681",
+      "type": "series",
+      "name": "Supernatural",
+      "poster": "https://image.tmdb.org/t/p/w500/8iixmfGx5EIFPdpNvB2JvI3VIqX.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/lirPqYLTtd6XZqGn4cS1wiesTq0.jpg",
+      "description": "Dua bersaudara mencari ayah mereka yang hilang, pria yang melatih mereka untuk menjadi prajurit melawan kejahatan supernatural",
+      "releaseInfo": "2005",
+      "imdbRating": 8.3,
+      "genres": [
+        "Drama",
+        "Misteri",
+        "Sci-fi & Fantasy"
+      ]
+    },
+    {
+      "id": "tt0063951",
+      "type": "series",
+      "name": "Sesame Street",
+      "poster": "https://image.tmdb.org/t/p/w500/14k9BfZ2p4rQBMeJ5crKTfUZVwD.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/tNi2aJPdCKfielGYzIi3IKxStz9.jpg",
+      "releaseInfo": "1969",
+      "imdbRating": 7.2,
+      "genres": [
+        "Anak-anak",
+        "Komedi"
+      ]
+    },
+    {
+      "id": "tt16358384",
+      "type": "series",
+      "name": "Tulsa King",
+      "poster": "https://image.tmdb.org/t/p/w500/y13WOeZ2rz2Ezpws0RJ0I8sQpG4.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/v1d3baYqMfyQKxBHXu5Pmu6vTZ3.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": 8.3,
+      "genres": [
+        "Kejahatan",
+        "Drama",
+        "Komedi"
+      ]
+    },
+    {
+      "id": "tt7587890",
+      "type": "series",
+      "name": "The Rookie",
+      "poster": "https://image.tmdb.org/t/p/w500/70kTz0OmjjZe7zHvIDrq2iKW7PJ.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/6iNWfGVCEfASDdlNb05TP5nG0ll.jpg",
+      "releaseInfo": "2018",
+      "imdbRating": 8.5,
+      "genres": [
+        "Kejahatan",
+        "Drama",
+        "Komedi"
+      ]
+    },
+    {
+      "id": "tt7997010",
+      "type": "series",
+      "name": "나 혼자 산다",
+      "poster": "https://image.tmdb.org/t/p/w500/bq3Emv3pJLUyHvwGqiAXRwJvAmL.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/sztoil0XfQ0cSHy4PXmYW6uAdfQ.jpg",
+      "description": "I Live Alone meliput kehidupan sehari-hari para selebriti dan membentuk simpati unik di kalangan para single di Korea Selatan dengan menampilkan kehidupan selebriti apa adanya.",
+      "releaseInfo": "2013",
+      "imdbRating": 7.2,
+      "genres": [
+        "Realitas"
+      ]
+    },
+    {
+      "id": "tt3247300",
+      "type": "series",
+      "name": "1박 2일",
+      "poster": "https://image.tmdb.org/t/p/w500/44CeavkZLqW9Z7SkOffxLNJtAv9.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/sDoSavurRsckAldstpCvUs30A6P.jpg",
+      "releaseInfo": "2007",
+      "imdbRating": 6.6,
+      "genres": [
+        "Komedi",
+        "Realitas"
+      ]
+    },
+    {
+      "id": "tt0306365",
+      "type": "series",
+      "name": "忍たま乱太郎",
+      "poster": "https://image.tmdb.org/t/p/w500/fzNiSp0HhCthOTYu9IYWlPPa7fU.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/4fVwc77cov2q9i0szzYhlkAaqza.jpg",
+      "releaseInfo": "1993",
+      "imdbRating": 6.9,
+      "genres": [
+        "Komedi",
+        "Aksi & Petualangan",
+        "Anak-anak",
+        "Animasi",
+        "Keluarga"
+      ]
+    },
+    {
+      "id": "tt0944947",
+      "type": "series",
+      "name": "Game of Thrones",
+      "poster": "https://image.tmdb.org/t/p/w500/1XS1oqL89opfnbLl8WnZY1O1uJx.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/zZqpAXxVSBtxV9qPBcscfXBcL2w.jpg",
+      "description": "Tujuh keluarga bangsawan berjuang untuk menguasai tanah mitos Westeros. Gesekan antara rumah-rumah mengarah ke perang skala penuh. Semua sementara kejahatan yang sangat kuno terbangun di utara terjauh. Di tengah-tengah perang, perintah militer yang diabaikan, Night's Watch, adalah yang berdiri di antara alam manusia dan kengerian es di luarnya.",
+      "releaseInfo": "2011",
+      "imdbRating": 8.5,
+      "genres": [
+        "Sci-fi & Fantasy",
+        "Drama",
+        "Aksi & Petualangan"
+      ]
+    },
+    {
+      "id": "tt0168366",
+      "type": "series",
+      "name": "ポケットモンスター",
+      "poster": "https://image.tmdb.org/t/p/w500/uoBwsiZNyOFDBh9WdDhpxc2JERM.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/yYpQV25I7XB6S0POJOScPjxYWV5.jpg",
+      "releaseInfo": "1997",
+      "imdbRating": 8,
+      "genres": [
+        "Animasi",
+        "Aksi & Petualangan",
+        "Sci-fi & Fantasy"
+      ]
+    },
+    {
+      "id": "tt0131179",
+      "type": "series",
+      "name": "Detektif Conan",
+      "poster": "https://image.tmdb.org/t/p/w500/gW14n6xxONXrya8CIDhRe5Ada7U.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/z67lpMtm8YGykJO4p89meuNMvj8.jpg",
+      "releaseInfo": "1996",
+      "imdbRating": 8,
+      "genres": [
+        "Animasi",
+        "Kejahatan",
+        "Misteri",
+        "Komedi"
+      ]
+    },
+    {
+      "id": "tt0460627",
+      "type": "series",
+      "name": "Bones",
+      "poster": "https://image.tmdb.org/t/p/w500/eyTu5c8LniVciRZIOSHTvvkkgJa.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/aSye04zKzWtUP3U6Cl4bOXc5Ih9.jpg",
+      "releaseInfo": "2005",
+      "imdbRating": 8.2,
+      "genres": [
+        "Kejahatan",
+        "Drama"
+      ]
+    },
+    {
+      "id": "tt9813792",
+      "type": "series",
+      "name": "FROM",
+      "poster": "https://image.tmdb.org/t/p/w500/pRtJagIxpfODzzb0T0NAvZSzErC.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/m7eiSGHFzr584zFmetGqkqaU6BN.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": 8.5,
+      "genres": [
+        "Misteri",
+        "Drama",
+        "Sci-fi & Fantasy"
+      ]
+    },
+    {
+      "id": "tt0386676",
+      "type": "series",
+      "name": "The Office",
+      "poster": "https://image.tmdb.org/t/p/w500/dg9e5fPRRId8PoBE0F6jl5y85Eu.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/bY2J2Jq8rSrKm5xCFtzYzqFh44o.jpg",
+      "releaseInfo": "2005",
+      "imdbRating": 8.6,
+      "genres": [
+        "Komedi"
+      ]
+    },
+    {
+      "id": "tt0434665",
+      "type": "series",
+      "name": "Bleach",
+      "poster": "https://image.tmdb.org/t/p/w500/e0kKmeM8R7Kersh5N2PPzIRNRhr.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/o0NsbcIvsllg6CJX0FBFY8wWbsn.jpg",
+      "description": "Selama dia bisa ingat, Ichigo Kurosaki telah dapat melihat hantu. Tetapi ketika dia bertemu Rukia, Penuai Jiwa yang memerangi roh jahat yang dikenal sebagai Hollows, dia menemukan hidupnya berubah selamanya. Sekarang, dengan kekayaan energi spiritual yang baru ditemukan, Ichigo menemukan panggilan sejatinya: untuk melindungi yang hidup dan yang mati dari kejahatan.",
+      "releaseInfo": "2004",
+      "imdbRating": 8.3,
+      "genres": [
+        "Aksi & Petualangan",
+        "Animasi",
+        "Sci-fi & Fantasy"
+      ]
+    },
+    {
+      "id": "tt2861424",
+      "type": "series",
+      "name": "Rick and Morty",
+      "poster": "https://image.tmdb.org/t/p/w500/owhkU6KRqdXoUQpjV8uyZGPtX58.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/iFOkrSrJRwE27PwbyQeYLlMJXzw.jpg",
+      "description": "Rick adalah orang tua yang tidak seimbang secara mental tetapi berbakat secara ilmiah yang baru-baru ini terhubung kembali dengan keluarganya. Dia menghabiskan sebagian besar waktunya dengan melibatkan cucunya yang muda, Morty, dalam petualangan berbahaya dan aneh di luar angkasa dan alam semesta alternatif. Ditambah dengan kehidupan keluarga Morty yang sudah tidak stabil, peristiwa-peristiwa ini menyebabkan Morty sangat tertekan di rumah dan sekolah.",
+      "releaseInfo": "2013",
+      "imdbRating": 8.7,
+      "genres": [
+        "Animasi",
+        "Komedi",
+        "Sci-fi & Fantasy",
+        "Aksi & Petualangan"
+      ]
+    },
+    {
+      "id": "tt4574334",
+      "type": "series",
+      "name": "Stranger Things",
+      "poster": "https://image.tmdb.org/t/p/w500/uOOtwVbSr4QDjAGIifLDwpb2Pdl.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/56v2KjBlU4XaOv9rVYEQypROD7P.jpg",
+      "description": "Ketika seorang bocah lelaki menghilang, sebuah kota kecil mengungkap misteri yang melibatkan eksperimen rahasia, kekuatan gaib yang menakutkan, dan seorang gadis kecil yang aneh.",
+      "releaseInfo": "2016",
+      "imdbRating": 8.5,
+      "genres": [
+        "Aksi & Petualangan",
+        "Misteri",
+        "Sci-fi & Fantasy"
+      ]
+    },
+    {
+      "id": "tt2261391",
+      "type": "series",
+      "name": "Chicago Fire",
+      "poster": "https://image.tmdb.org/t/p/w500/aCe6W19r53ABBQoblVdoHExGlKE.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/otaBZzLIqrKdXcovbAvVONJCnb4.jpg",
+      "releaseInfo": "2012",
+      "imdbRating": 8.4,
+      "genres": [
+        "Drama"
+      ]
+    },
+    {
+      "id": "tt1586680",
+      "type": "series",
+      "name": "Shameless",
+      "poster": "https://image.tmdb.org/t/p/w500/twG1patVVoppUXhqWNXNn4R6TfN.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/3w1iNNuMiFVDDUyycJoSAFksjc7.jpg",
+      "releaseInfo": "2011",
+      "imdbRating": 8.2,
+      "genres": [
+        "Drama",
+        "Komedi"
+      ]
+    },
+    {
+      "id": "tt0279600",
+      "type": "series",
+      "name": "Smallville",
+      "poster": "https://image.tmdb.org/t/p/w500/pUhJGETy2sec4vEkiqJ9eGeIywc.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/4wVq9ICc4MI2XcssrumpCOhKLpI.jpg",
+      "releaseInfo": "2001",
+      "imdbRating": 8.2,
+      "genres": [
+        "Sci-fi & Fantasy",
+        "Aksi & Petualangan",
+        "Drama"
+      ]
+    },
+    {
+      "id": "tt0412142",
+      "type": "series",
+      "name": "House",
+      "poster": "https://image.tmdb.org/t/p/w500/3Cz7ySOQJmqiuTdrc6CY0r65yDI.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/r0Q6eeN9L1ORL9QsV0Sg8ZV3vnv.jpg",
+      "releaseInfo": "2004",
+      "imdbRating": 8.6,
+      "genres": [
+        "Drama"
+      ]
+    },
+    {
+      "id": "tt0903747",
+      "type": "series",
+      "name": "Breaking Bad",
+      "poster": "https://image.tmdb.org/t/p/w500/anFx9aTOOYqgS3v7x3R84Kz67ly.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/tsRy63Mu5cu8etL1X7ZLyf7UP1M.jpg",
+      "description": "Ketika Walter White, seorang guru kimia New Mexico, didiagnosis dengan kanker stadium III dan diberi prognosis hanya dua tahun lagi untuk hidup. Dia dipenuhi dengan rasa tidak takut dan keinginan yang tak henti-hentinya untuk mengamankan masa depan keuangan keluarganya dengan biaya berapa pun ketika dia memasuki dunia narkoba dan kejahatan yang berbahaya.",
+      "releaseInfo": "2008",
+      "imdbRating": 9,
+      "genres": [
+        "Drama",
+        "Kejahatan"
+      ]
+    },
+    {
+      "id": "tt2771780",
+      "type": "series",
+      "name": "Teen Titans Go!",
+      "poster": "https://image.tmdb.org/t/p/w500/kPKAigYUlWRpnfo4Ptiwlz4FWXU.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/bIHCUqaapZdRjd2kzSDiwzYyrpC.jpg",
+      "releaseInfo": "2013",
+      "imdbRating": 6.4,
+      "genres": [
+        "Animasi",
+        "Aksi & Petualangan",
+        "Komedi",
+        "Keluarga",
+        "Sci-fi & Fantasy"
+      ]
+    },
+    {
+      "id": "tt31510819",
+      "type": "series",
+      "name": "MobLand",
+      "poster": "https://image.tmdb.org/t/p/w500/5Xc7WpWsgflfgEMoBlf9TmWhfbH.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/h0OC7ouop8YLwbAVfS3UUE2Lw4T.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": 8.7,
+      "genres": [
+        "Kejahatan",
+        "Drama"
+      ]
+    },
+    {
+      "id": "tt2098220",
+      "type": "series",
+      "name": "HUNTER×HUNTER",
+      "poster": "https://image.tmdb.org/t/p/w500/9WxfAQquTun9ATkV6iAeFHMkqxv.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/bFKKyCI89Xq98Gul8cGox8K3sZa.jpg",
+      "description": "Suatu hari Gon Freecss yang berusia dua belas tahun menemukan bahwa ayah yang selalu diberi tahu bahwa ayahnya sudah mati, masih hidup dan sehat. Ayahnya, Ging, adalah seorang Pemburu — anggota elit masyarakat dengan izin untuk pergi ke mana pun atau melakukan hampir semua hal. Gon, yang bertekad untuk mengikuti jejak ayahnya, memutuskan untuk mengambil Ujian Hunter dan akhirnya menemukan ayahnya untuk membuktikan dirinya sebagai seorang Pemburu dengan haknya sendiri. Namun di tengah jalan, dia belajar bahwa ada lebih banyak untuk menjadi seorang Pemburu daripada yang diperkirakan sebelumnya, dan tantangan yang harus dia hadapi dianggap sebagai yang terberat di dunia.",
+      "releaseInfo": "2011",
+      "imdbRating": 8.7,
+      "genres": [
+        "Animasi",
+        "Aksi & Petualangan",
+        "Sci-fi & Fantasy"
+      ]
+    },
+    {
+      "id": "tt2580046",
+      "type": "series",
+      "name": "Miraculous, les aventures de Ladybug et Chat Noir",
+      "poster": "https://image.tmdb.org/t/p/w500/585lHpUQ75NvprAuSpAvJaNJya5.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/lH22EnM0ofC7GsVGU8dAA2RXV1c.jpg",
+      "releaseInfo": "2015",
+      "imdbRating": 8.1,
+      "genres": [
+        "Aksi & Petualangan",
+        "Animasi",
+        "Anak-anak"
+      ]
+    },
+    {
+      "id": "tt28595443",
+      "type": "series",
+      "name": "Saathi",
+      "poster": "https://image.tmdb.org/t/p/w500/9QDFJZxCBCAc5oTrJW7XJYF78cD.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/AjmbzSwh127AGC1PqFyWFQYu0dJ.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": 2,
+      "genres": [
+        "Drama"
+      ]
+    },
+    {
+      "id": "tt2741602",
+      "type": "series",
+      "name": "The Blacklist",
+      "poster": "https://image.tmdb.org/t/p/w500/4HTfd1PhgFUenJxVuBDNdLmdr0c.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/2eIlCirgcvEwmCSYh2wDfz5Sxvz.jpg",
+      "releaseInfo": "2013",
+      "imdbRating": 7.6,
+      "genres": [
+        "Drama",
+        "Kejahatan",
+        "Misteri"
+      ]
+    },
+    {
+      "id": "tt0108778",
+      "type": "series",
+      "name": "Friends",
+      "poster": "https://image.tmdb.org/t/p/w500/2koX1xLkpTQM4IZebYvKysFW1Nh.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/l0qVZIpXtIo7km9u5Yqh0nKPOr5.jpg",
+      "releaseInfo": "1994",
+      "imdbRating": 8.4,
+      "genres": [
+        "Komedi"
+      ]
+    },
+    {
+      "id": "tt0773262",
+      "type": "series",
+      "name": "Dexter",
+      "poster": "https://image.tmdb.org/t/p/w500/i8ORB1biusVy703lGxUi5Rle6zA.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/nS5ZSmrX92lu1GYAlXZye1mkDfd.jpg",
+      "releaseInfo": "2006",
+      "imdbRating": 8.2,
+      "genres": [
+        "Kejahatan",
+        "Drama",
+        "Misteri"
+      ]
+    },
+    {
+      "id": "tt3121722",
+      "type": "series",
+      "name": "PAW Patrol",
+      "poster": "https://image.tmdb.org/t/p/w500/8HXkgUBO5OF8ZK9XbY69RM4S5rv.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/7OrV2aAH5Yp7hA9zCCvUloLvZtl.jpg",
+      "releaseInfo": "2013",
+      "imdbRating": 7,
+      "genres": [
+        "Animasi",
+        "Anak-anak"
+      ]
+    },
+    {
+      "id": "tt1520211",
+      "type": "series",
+      "name": "Orang Mati Berjalan",
+      "poster": "https://image.tmdb.org/t/p/w500/ng3cMtxYKt1OSQYqFlnKWnVsqNO.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/rAOjnEFTuNysY7bot8zonhImGMh.jpg",
+      "description": "Wakil Sheriff Rick Grimes terbangun dari koma untuk menemukan dunia pasca-apokaliptik yang didominasi oleh zombie pemakan daging. Dia berangkat untuk menemukan keluarganya dan bertemu banyak penyintas lainnya di sepanjang jalan.",
+      "releaseInfo": "2010",
+      "imdbRating": 8.1,
+      "genres": [
+        "Aksi & Petualangan",
+        "Drama",
+        "Sci-fi & Fantasy"
+      ]
+    },
+    {
+      "id": "tt0098904",
+      "type": "series",
+      "name": "Seinfeld",
+      "poster": "https://image.tmdb.org/t/p/w500/aCw8ONfyz3AhngVQa1E2Ss4KSUQ.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/tMRdEsMg9MyXAkcufK9YJEeIaNW.jpg",
+      "releaseInfo": "1989",
+      "imdbRating": 8.2,
+      "genres": [
+        "Komedi"
+      ]
+    },
+    {
+      "id": "tt0410975",
+      "type": "series",
+      "name": "Desperate Housewives",
+      "poster": "https://image.tmdb.org/t/p/w500/4qeI51jDzH81PpUUNaJCBrfm7f6.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/hW9NOFs8xUevb90KQYHhbifp9Po.jpg",
+      "releaseInfo": "2004",
+      "imdbRating": 7.9,
+      "genres": [
+        "Misteri",
+        "Drama",
+        "Komedi"
+      ]
+    },
+    {
+      "id": "tt3107288",
+      "type": "series",
+      "name": "Kilat",
+      "poster": "https://image.tmdb.org/t/p/w500/yZevl2vHQgmosfwUdVNzviIfaWS.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/gFkHcIh7iE5G0oVOgpmY8ONQjhl.jpg",
+      "description": "Setelah akselerator partikel menyebabkan badai aneh, Penyelidik CSI Barry Allen disambar petir dan jatuh koma. Beberapa bulan kemudian dia terbangun dengan kekuatan kecepatan super, memberinya kemampuan untuk bergerak melalui Central City seperti malaikat penjaga yang tak terlihat. Meskipun awalnya senang dengan kekuatan barunya, Barry terkejut menemukan bahwa dia bukan satu-satunya \"manusia meta\" yang diciptakan setelah ledakan akselerator - dan tidak semua orang menggunakan kekuatan baru mereka untuk kebaikan. Barry bermitra dengan S.T.A.R. Lab dan mendedikasikan hidupnya untuk melindungi yang tidak bersalah. Untuk saat ini, hanya beberapa teman dekat dan rekan yang tahu bahwa Barry secara harfiah adalah manusia tercepat, tetapi tidak lama sebelum dunia mengetahui apa yang menjadi Barry Allen ... The Flash.",
+      "releaseInfo": "2014",
+      "imdbRating": 7.7,
+      "genres": [
+        "Drama",
+        "Sci-fi & Fantasy"
+      ]
+    },
+    {
+      "id": "tt1839337",
+      "type": "series",
+      "name": "The Voice",
+      "poster": "https://image.tmdb.org/t/p/w500/7ah1WExcMkzbq7sARCTmcC23tBr.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/a7T6Em0tUpEauMXosTWQ2q8SQCM.jpg",
+      "releaseInfo": "2011",
+      "imdbRating": 5.8,
+      "genres": [
+        "Realitas"
+      ]
+    },
+    {
+      "id": "tt0141842",
+      "type": "series",
+      "name": "The Sopranos",
+      "poster": "https://image.tmdb.org/t/p/w500/rTc7ZXdroqjkKivFPvCPX0Ru7uw.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/lNpkvX2s8LGB0mjGODMT4o6Up7j.jpg",
+      "releaseInfo": "1999",
+      "imdbRating": 8.7,
+      "genres": [
+        "Kejahatan",
+        "Drama"
+      ]
+    },
+    {
+      "id": "tt1600194",
+      "type": "series",
+      "name": "Hawaii Five-0",
+      "poster": "https://image.tmdb.org/t/p/w500/sIdCKlmM2nU4akIvFQaAIiU8YES.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/tLccUh3uazZ9TkLhe53UwprJhI4.jpg",
+      "releaseInfo": "2010",
+      "imdbRating": 7.7,
+      "genres": [
+        "Kejahatan",
+        "Drama",
+        "Aksi & Petualangan"
+      ]
+    },
+    {
+      "id": "tt1601141",
+      "type": "series",
+      "name": "WWE NXT",
+      "poster": "https://image.tmdb.org/t/p/w500/9nLBX5Bf7PW4FAaWJLXpFFdeTlV.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/2ugy3IP3yvdRdEepHDOml82TKFT.jpg",
+      "releaseInfo": "2010",
+      "imdbRating": 6.6,
+      "genres": [
+        "Aksi & Petualangan",
+        "Drama",
+        "Realitas"
+      ]
+    },
+    {
+      "id": "tt1305826",
+      "type": "series",
+      "name": "Adventure Time",
+      "poster": "https://image.tmdb.org/t/p/w500/qk3eQ8jW4opJ48gFWYUXWaMT4l.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/d8rse1RgMzXwmZvBpDvcG1VUO2Y.jpg",
+      "releaseInfo": "2010",
+      "imdbRating": 8.5,
+      "genres": [
+        "Animasi",
+        "Komedi",
+        "Sci-fi & Fantasy"
+      ]
+    },
+    {
+      "id": "tt7631058",
+      "type": "series",
+      "name": "The Lord of the Rings: Cincin Kekuasaan",
+      "poster": "https://image.tmdb.org/t/p/w500/tl5Vr3SEaBTPz4blxcQUHAvfxpa.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/uVOcz7JBOuZxsx9IYpx6Ah174LX.jpg",
+      "description": "Dimulai pada satu masa yang relatif damai, kita ikuti serangkaian pemeran karakter saat mereka menghadapi kembalinya kejahatan di Bumi Tengah. Dari kedalaman tergelap Pegunungan Berkabut, ke hutan Lindon yang megah, ke kerajaan pulau Númenor yang menakjubkan, hingga jangkauan terjauh dari peta, kerajaan-kerajaan dan para karakter ini akan mengukir warisan yang hidup lama setelah mereka pergi.",
+      "releaseInfo": "2022",
+      "imdbRating": 7.2,
+      "genres": [
+        "Aksi & Petualangan",
+        "Sci-fi & Fantasy"
+      ]
+    },
+    {
+      "id": "tt9288030",
+      "type": "series",
+      "name": "Reacher",
+      "poster": "https://image.tmdb.org/t/p/w500/f1VCQIG2iCyOookdgOzwtUpwWC0.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/pF0qkRsrHkdYadPWY9AMeFZfcwk.jpg",
+      "description": "Saat pensiunan Polisi Militer Jack Reacher ditahan atas pembunuhan yang tak dia lakukan, Reacher mendapati dirinya dikelilingi konspirasi mematikan yang melibatkan polisi korup, pengusaha mencurigakan, dan politikus licik. Hanya berbekal nyali, dia harus cari tahu ada apa di Margrave, Georgia.",
+      "releaseInfo": "2022",
+      "imdbRating": 8.1,
+      "genres": [
+        "Aksi & Petualangan",
+        "Kejahatan"
+      ]
+    },
+    {
+      "id": "tt15334046",
+      "type": "series",
+      "name": "놀면 뭐하니?",
+      "poster": "https://image.tmdb.org/t/p/w500/10dL6iCqPIaAoDq1CTBOrOmbsmo.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/dgutaqpLcLMoJInkbglyG8cLuji.jpg",
+      "releaseInfo": "2019",
+      "imdbRating": 7.2,
+      "genres": [
+        "Realitas",
+        "Komedi"
+      ]
+    },
+    {
+      "id": "tt15340934",
+      "type": "series",
+      "name": "전지적 참견 시점",
+      "poster": "https://image.tmdb.org/t/p/w500/oRoGuuYiyQmxc1fU5oV5dPKlnAz.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/o82rmThq339zBdO8Bd3gUyBic0o.jpg",
+      "releaseInfo": "2018",
+      "imdbRating": 5.5,
+      "genres": [
+        "Realitas"
+      ]
+    },
+    {
+      "id": "tt2805096",
+      "type": "series",
+      "name": "Chicago P.D.",
+      "poster": "https://image.tmdb.org/t/p/w500/w7R4ooo2IbOfBKOoMDwaiMGsNQf.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/18KSsDgcGQds7yOMC6MVRTbVJwt.jpg",
+      "releaseInfo": "2014",
+      "imdbRating": 8.4,
+      "genres": [
+        "Kejahatan",
+        "Drama"
+      ]
+    },
+    {
+      "id": "tt0106179",
+      "type": "series",
+      "name": "The X-Files",
+      "poster": "https://image.tmdb.org/t/p/w500/rcBx0p8h51LHceyhquYMxbspJQu.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/w00lfexrsOeR25dO4hsWhbcUnmD.jpg",
+      "releaseInfo": "1993",
+      "imdbRating": 8.4,
+      "genres": [
+        "Misteri",
+        "Sci-fi & Fantasy",
+        "Kejahatan"
+      ]
+    },
+    {
+      "id": "tt1710308",
+      "type": "series",
+      "name": "Regular Show",
+      "poster": "https://image.tmdb.org/t/p/w500/mS5SLxMYcKfUxA0utBSR5MOAWWr.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/bhF63Jd90gRYyTHd4y5GCGA2vX6.jpg",
+      "releaseInfo": "2010",
+      "imdbRating": 8.6,
+      "genres": [
+        "Animasi",
+        "Komedi",
+        "Aksi & Petualangan",
+        "Sci-fi & Fantasy"
+      ]
+    },
+    {
+      "id": "tt0369179",
+      "type": "series",
+      "name": "Two and a Half Men",
+      "poster": "https://image.tmdb.org/t/p/w500/xgfjxyV3g1S68opzuvG6G87muDp.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/coHpOy9OJyFiHWeH36cSHMpLUHC.jpg",
+      "releaseInfo": "2003",
+      "imdbRating": 7.4,
+      "genres": [
+        "Komedi"
+      ]
+    },
+    {
+      "id": "tt0426769",
+      "type": "series",
+      "name": "Peppa Pig",
+      "poster": "https://image.tmdb.org/t/p/w500/iwKVo3HlsyVNXCzFEkd0xHz3kGi.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/r9QAxAW2KGQaVnEOxXKJuZ6RSJe.jpg",
+      "releaseInfo": "2004",
+      "imdbRating": 6.5,
+      "genres": [
+        "Animasi",
+        "Anak-anak"
+      ]
+    },
+    {
+      "id": "tt0227972",
+      "type": "series",
+      "name": "WWE Friday Night SmackDown",
+      "poster": "https://image.tmdb.org/t/p/w500/nO1dO7DjG9A3FyiJWSMo0GoaKQW.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/mWIyoSdVQxdr1bA423tObJwJSR.jpg",
+      "releaseInfo": "1999",
+      "imdbRating": 7.4,
+      "genres": [
+        "Realitas"
+      ]
+    },
+    {
+      "id": "tt6111130",
+      "type": "series",
+      "name": "S.W.A.T.",
+      "poster": "https://image.tmdb.org/t/p/w500/1l7vsAIkqOzrqiPwjO27Cb5QdfJ.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/7j4ug9B6JXVeh5HhQjjPScrdj4Z.jpg",
+      "releaseInfo": "2017",
+      "imdbRating": 8,
+      "genres": [
+        "Kejahatan",
+        "Aksi & Petualangan",
+        "Drama"
+      ]
+    },
+    {
+      "id": "tt0118480",
+      "type": "series",
+      "name": "Stargate SG-1",
+      "poster": "https://image.tmdb.org/t/p/w500/dQjmI7XxI47v8IM2MUysHG0LuU2.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/yOyzlRw54oYaGvhUBdPr7TFwtrX.jpg",
+      "releaseInfo": "1997",
+      "imdbRating": 8.3,
+      "genres": [
+        "Sci-fi & Fantasy",
+        "Aksi & Petualangan"
+      ]
+    }
+  ]
 }
