@@ -1,19 +1,17 @@
 {
   "metas": [
     {
-      "id": "tt34890576",
+      "id": "tt37593192",
       "type": "movie",
-      "name": "Clayface",
-      "poster": "https://image.tmdb.org/t/p/w500/9l1NuFjel2j89hiuiJbsxfblqjy.jpg",
+      "name": "Bad Day",
+      "poster": "https://image.tmdb.org/t/p/w500/73tLeWhmuXxpLvAIkhvy94h5HQ.jpg",
       "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/egKlexikp6Gty2xgd7TacPnS3oF.jpg",
-      "description": "Matt Hagen's meteoric rise from Gotham street kid to Hollywood leading man is tragically cut short when a local crime boss's actions leave him horribly disfigured. Abandoned by his team and with nothing left, Matt seeks out a cutting edge treatment that miraculously returns him to his former self… but also unexpectedly affects his grip on reality, spiraling him down a destructive path of all-consuming revenge.",
+      "background": "https://image.tmdb.org/t/p/w780/a1Vxv9ExM4LyyQukguWqlQrx8xe.jpg",
+      "description": "Pada hari terburuk dan tergila dalam hidupnya, Joy si ibu tunggal berjuang menepati satu janji kecil kepada putrinya dalam komedi yang dibintangi Cameron Diaz ini.",
       "releaseInfo": "2026",
-      "imdbRating": 7.7,
+      "imdbRating": 6,
       "genres": [
-        "Kengerian",
-        "Cerita Seru",
-        "Cerita Fiksi"
+        "Komedi"
       ]
     },
     {
@@ -33,20 +31,6 @@
       ]
     },
     {
-      "id": "tt37593192",
-      "type": "movie",
-      "name": "Bad Day",
-      "poster": "https://image.tmdb.org/t/p/w500/73tLeWhmuXxpLvAIkhvy94h5HQ.jpg",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/a1Vxv9ExM4LyyQukguWqlQrx8xe.jpg",
-      "description": "Pada hari terburuk dan tergila dalam hidupnya, Joy si ibu tunggal berjuang menepati satu janji kecil kepada putrinya dalam komedi yang dibintangi Cameron Diaz ini.",
-      "releaseInfo": "2026",
-      "imdbRating": 6,
-      "genres": [
-        "Komedi"
-      ]
-    },
-    {
       "id": "tt38973703",
       "type": "movie",
       "name": "En nombre de otro",
@@ -60,6 +44,22 @@
         "Misteri",
         "Cerita Seru",
         "Kejahatan"
+      ]
+    },
+    {
+      "id": "tt34890576",
+      "type": "movie",
+      "name": "Clayface",
+      "poster": "https://image.tmdb.org/t/p/w500/9l1NuFjel2j89hiuiJbsxfblqjy.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/egKlexikp6Gty2xgd7TacPnS3oF.jpg",
+      "description": "Matt Hagen's meteoric rise from Gotham street kid to Hollywood leading man is tragically cut short when a local crime boss's actions leave him horribly disfigured. Abandoned by his team and with nothing left, Matt seeks out a cutting edge treatment that miraculously returns him to his former self… but also unexpectedly affects his grip on reality, spiraling him down a destructive path of all-consuming revenge.",
+      "releaseInfo": "2026",
+      "imdbRating": 7.7,
+      "genres": [
+        "Kengerian",
+        "Cerita Seru",
+        "Cerita Fiksi"
       ]
     },
     {
@@ -80,6 +80,36 @@
       ]
     },
     {
+      "id": "tt14371256",
+      "type": "movie",
+      "name": "Klara and the Sun",
+      "poster": "https://image.tmdb.org/t/p/w500/xqovj2p6HRsgHxN81qYAYF4StgM.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/wxggaclXGNdO0U8u8zd8Vn0A5lV.jpg",
+      "description": "When Klara, an Artificial Friend who wants nothing more than to find the perfect home, meets Josie, each immediately senses a kindred spirit in the other. Josie has a fraught relationship with her mother and they've suffered great loss, but Klara's innocent wonder and unwavering loyalty begin to heal the family and bring light to Josie's complicated world.",
+      "releaseInfo": "2026",
+      "imdbRating": 6.2,
+      "genres": [
+        "Cerita Fiksi",
+        "Drama"
+      ]
+    },
+    {
+      "id": "tt34382912",
+      "type": "movie",
+      "name": "The Gallerist",
+      "poster": "https://image.tmdb.org/t/p/w500/i6UlG5u8BTsbsSnjFvcoqy68gDH.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/wGhCtIvzi9GSV6v2WymX7GQfxuT.jpg",
+      "description": "Desperate to save her career, an opportunistic gallerist passes off a corpse as art at Art Basel Miami, drawing the attention of influencers and police.",
+      "releaseInfo": "2026",
+      "imdbRating": 6.2,
+      "genres": [
+        "Komedi",
+        "Drama"
+      ]
+    },
+    {
       "id": "tt38192494",
       "type": "movie",
       "name": "Scene",
@@ -91,21 +121,6 @@
       "imdbRating": 7.6,
       "genres": [
         "Komedi",
-        "Cerita Seru"
-      ]
-    },
-    {
-      "id": "tt13186306",
-      "type": "movie",
-      "name": "War of the Worlds",
-      "poster": "https://image.tmdb.org/t/p/w500/yvirUYrva23IudARHn3mMGVxWqM.jpg",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/iZLqwEwUViJdSkGVjePGhxYzbDb.jpg",
-      "description": "Will Radford adalah seorang analis keamanan siber terkemuka untuk Departemen Keamanan Dalam Negeri yang melacak potensi ancaman terhadap keamanan nasional melalui program pengawasan massal, hingga suatu hari sebuah serangan oleh entitas tak dikenal membuatnya mempertanyakan apakah pemerintah menyembunyikan sesuatu darinya... dan dari seluruh dunia.",
-      "releaseInfo": "2025",
-      "imdbRating": 4,
-      "genres": [
-        "Cerita Fiksi",
         "Cerita Seru"
       ]
     },
@@ -126,48 +141,19 @@
       ]
     },
     {
-      "id": "tt7526136",
+      "id": "tt26657236",
       "type": "movie",
-      "name": "Heart of the Beast",
-      "poster": "https://image.tmdb.org/t/p/w500/6sYemVUn79UPKz1ZsSG6kPU4RVy.jpg",
+      "name": "Backrooms",
+      "poster": "https://image.tmdb.org/t/p/w500/rhGx6E3qRNMgj3i5su2oukNHwIQ.jpg",
       "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/yE766yhgg98tKwTKd8CyNvAtmn6.jpg",
-      "description": "After a harrowing plane crash, Special Forces officer James Belmont and his combat dog, Odin, find themselves stranded deep in the Alaskan wilderness. Together, they are forced into a brutal fight for survival against the elements.",
+      "background": "https://image.tmdb.org/t/p/w780/QNE9Ihuas4duMHJYGQgAcuRtXz.jpg",
+      "description": "Setelah pasien seorang terapis menghilang ke dimensi di luar realitas, dia harus menjelajah ke tempat yang tidak dikenal untuk menyelamatkannya.",
       "releaseInfo": "2026",
-      "imdbRating": 7.9,
+      "imdbRating": 7,
       "genres": [
-        "Petualangan",
-        "Cerita Seru"
-      ]
-    },
-    {
-      "id": "tt39396318",
-      "type": "movie",
-      "name": "Permafrost",
-      "poster": "https://image.tmdb.org/t/p/w500/mNZaZeP0CDPDPxrtfyuoAVzLltb.jpg",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/bVH15dCOu7C0Z6nOWWyUVBIkB6e.jpg",
-      "description": "When a deadly virus falls into the wrong hands, two hopelessly mismatched cops must partner up to stop an attack during Stockholm's Nobel Prize ceremony.",
-      "releaseInfo": "2026",
-      "imdbRating": 6.7,
-      "genres": [
-        "Aksi",
-        "Komedi"
-      ]
-    },
-    {
-      "id": "tt14371256",
-      "type": "movie",
-      "name": "Klara and the Sun",
-      "poster": "https://image.tmdb.org/t/p/w500/xqovj2p6HRsgHxN81qYAYF4StgM.jpg",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/wxggaclXGNdO0U8u8zd8Vn0A5lV.jpg",
-      "description": "When Klara, an Artificial Friend who wants nothing more than to find the perfect home, meets Josie, each immediately senses a kindred spirit in the other. Josie has a fraught relationship with her mother and they've suffered great loss, but Klara's innocent wonder and unwavering loyalty begin to heal the family and bring light to Josie's complicated world.",
-      "releaseInfo": "2026",
-      "imdbRating": 6.2,
-      "genres": [
-        "Cerita Fiksi",
-        "Drama"
+        "Kengerian",
+        "Misteri",
+        "Cerita Fiksi"
       ]
     },
     {
@@ -189,80 +175,65 @@
       ]
     },
     {
-      "id": "tt34382912",
+      "id": "tt37803364",
       "type": "movie",
-      "name": "The Gallerist",
-      "poster": "https://image.tmdb.org/t/p/w500/i6UlG5u8BTsbsSnjFvcoqy68gDH.jpg",
+      "name": "Possible Love",
+      "poster": "https://image.tmdb.org/t/p/w500/7UAzxqezg5yvZyK3k62wOAzg0Zs.jpg",
       "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/wGhCtIvzi9GSV6v2WymX7GQfxuT.jpg",
-      "description": "Desperate to save her career, an opportunistic gallerist passes off a corpse as art at Art Basel Miami, drawing the attention of influencers and police.",
+      "background": "https://image.tmdb.org/t/p/w780/k0BY5D4Ya6NHhsvNYMmaabpvUtS.jpg",
+      "description": "A laid-off worker and his wife cross paths with a documentary filmmaker and her spouse and confront their hidden desires.",
       "releaseInfo": "2026",
-      "imdbRating": 6.2,
+      "imdbRating": 7.2,
       "genres": [
-        "Komedi",
         "Drama"
       ]
     },
     {
-      "id": "tt6611324",
+      "id": "tt27672817",
       "type": "movie",
-      "name": "Guarding Stars",
-      "poster": "https://image.tmdb.org/t/p/w500/jqgeN5KDzk3HPUrQotXcKQHGq2M.jpg",
+      "name": "In Waves",
+      "poster": "https://image.tmdb.org/t/p/w500/3Tv7InnAULXTS76B7apoZ5oYJXD.jpg",
       "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/7s1ysyCATVEiDGLCRLWuC74U7K9.jpg",
-      "description": "When a no-nonsense bodyguard is assigned to protect a charming action star over the holidays, sparks fly, secrets unravel, and Christmas gets a whole lot more complicated.",
+      "background": "https://image.tmdb.org/t/p/w780/w0NT4cX6nwFeOXnfyTO193phWdR.jpg",
+      "description": "Amid the sun-soaked surf culture of Southern California, two lovestruck teens face a tragic twist of fate but find strength in friends and the ocean.",
       "releaseInfo": "2026",
-      "imdbRating": 6.7,
+      "imdbRating": 7.3,
+      "genres": [
+        "Animasi",
+        "Drama",
+        "Percintaan"
+      ]
+    },
+    {
+      "id": "tt32547691",
+      "type": "movie",
+      "name": "Pressure",
+      "poster": "https://image.tmdb.org/t/p/w500/gFjEggtrejCN79r6SXRjM269OtG.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/apfyLCPVFttB8oXcsLJ7q0NSFLx.jpg",
+      "description": "In the tense 72 hours before D-Day, and the fate of the free world hanging in the balance, General Dwight D. Eisenhower and Captain James Stagg face an impossible choice—launch the largest and most dangerous seaborne invasion in history or risk losing the war altogether.",
+      "releaseInfo": "2026",
+      "imdbRating": 7.6,
+      "genres": [
+        "Cerita Seru",
+        "Sejarah",
+        "Kejahatan"
+      ]
+    },
+    {
+      "id": "tt34691287",
+      "type": "movie",
+      "name": "In a Holidaze",
+      "poster": "https://image.tmdb.org/t/p/w500/xJDXz51NMvxZMnLuw8Li6Z1Obhz.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/bhypmjA9rx1diuvMPDpeISpYOZJ.jpg",
+      "description": "Caught in a Christmas time loop, Mae must keep reliving her family vacation and confess to her lifelong crush to find the future she truly wants.",
+      "releaseInfo": "2026",
+      "imdbRating": 6.2,
       "genres": [
         "Percintaan",
-        "Komedi"
-      ]
-    },
-    {
-      "id": "tt27165187",
-      "type": "movie",
-      "name": "The End of Oak Street",
-      "poster": "https://image.tmdb.org/t/p/w500/nlC0I1cCemzfNLYPnAhdydpOYOi.jpg",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/w9AiymbmQGt3jdtsm78HdfKkChy.jpg",
-      "description": "After a mysterious cosmic event rips Oak Street from suburbia and transports their neighborhood to someplace unknown, the Platt family soon discovers that their very survival depends on them sticking together as they navigate their now unrecognizable surroundings.",
-      "releaseInfo": "2026",
-      "imdbRating": 6.9,
-      "genres": [
-        "Cerita Fiksi",
-        "Misteri",
-        "Cerita Seru"
-      ]
-    },
-    {
-      "id": "tt26657236",
-      "type": "movie",
-      "name": "Backrooms",
-      "poster": "https://image.tmdb.org/t/p/w500/rhGx6E3qRNMgj3i5su2oukNHwIQ.jpg",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/QNE9Ihuas4duMHJYGQgAcuRtXz.jpg",
-      "description": "Setelah pasien seorang terapis menghilang ke dimensi di luar realitas, dia harus menjelajah ke tempat yang tidak dikenal untuk menyelamatkannya.",
-      "releaseInfo": "2026",
-      "imdbRating": 7,
-      "genres": [
-        "Kengerian",
-        "Misteri",
-        "Cerita Fiksi"
-      ]
-    },
-    {
-      "id": "tt15047880",
-      "type": "movie",
-      "name": "Disclosure Day",
-      "poster": "https://image.tmdb.org/t/p/w500/AnJ8IQJI23hNpYXVNaythu061Ru.jpg",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/1e0KDRYKRPHiVNj8yQKYuU2jVyQ.jpg",
-      "description": "Jika Anda mengetahui bahwa kita tidak sendirian, jika seseorang menunjukkannya kepada Anda, membuktikannya kepada Anda, apakah itu akan membuat Anda takut?",
-      "releaseInfo": "2026",
-      "imdbRating": 7.4,
-      "genres": [
-        "Cerita Fiksi",
-        "Cerita Seru"
+        "Komedi",
+        "Fantasi"
       ]
     },
     {
@@ -283,192 +254,18 @@
       ]
     },
     {
-      "id": "tt11378946",
+      "id": "tt7526136",
       "type": "movie",
-      "name": "Michael",
-      "poster": "https://image.tmdb.org/t/p/w500/dueFqKLvjftnELZaGYwY7xinfaI.jpg",
+      "name": "Heart of the Beast",
+      "poster": "https://image.tmdb.org/t/p/w500/6sYemVUn79UPKz1ZsSG6kPU4RVy.jpg",
       "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/ufSwlnECLoUbBjPrFqEQcWBzHwc.jpg",
-      "description": "The story of Michael Jackson, one of the most influential artists the world has ever known, and his life beyond the music. His journey from the discovery of his extraordinary talent as the lead of the Jackson Five, to the visionary artist whose creative ambition fueled a relentless pursuit to become the biggest entertainer in the world, highlighting both his life off-stage and some of the most iconic performances from his early solo career.",
+      "background": "https://image.tmdb.org/t/p/w780/yE766yhgg98tKwTKd8CyNvAtmn6.jpg",
+      "description": "After a harrowing plane crash, Special Forces officer James Belmont and his combat dog, Odin, find themselves stranded deep in the Alaskan wilderness. Together, they are forced into a brutal fight for survival against the elements.",
       "releaseInfo": "2026",
-      "imdbRating": 8.5,
+      "imdbRating": 7.9,
       "genres": [
-        "Musik",
-        "Drama"
-      ]
-    },
-    {
-      "id": "tt16311594",
-      "type": "movie",
-      "name": "F1",
-      "poster": "https://image.tmdb.org/t/p/w500/n2dl40dj2ljN2QGClqhMPpZUDqO.jpg",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/lkDYN0whyE82mcM20rwtwjbniKF.jpg",
-      "description": "Legenda balap Sonny Hayes dibujuk untuk memimpin tim Formula 1 yang kesulitan, dan membimbing pembalap muda berbakat, sambil mengejar satu peluang terakhir untuk menebus kesalahan.",
-      "releaseInfo": "2025",
-      "imdbRating": 7.8,
-      "genres": [
-        "Aksi",
-        "Drama"
-      ]
-    },
-    {
-      "id": "tt32820897",
-      "type": "movie",
-      "name": "Demon Slayer: Kimetsu no Yaiba Infinity Castle",
-      "poster": "https://image.tmdb.org/t/p/w500/qjyWDOYokheTTWLMzwJAuvSJeYg.jpg",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/1RgPyOhN4DRs225BGTlHJqCudII.jpg",
-      "description": "The Demon Slayer Corps are drawn into the Infinity Castle, where Tanjiro, Nezuko, and the Hashira face terrifying Upper Rank demons in a desperate fight as the final battle against Muzan Kibutsuji begins.",
-      "releaseInfo": "2025",
-      "imdbRating": 8.8,
-      "genres": [
-        "Animasi",
-        "Aksi",
-        "Fantasi"
-      ]
-    },
-    {
-      "id": "tt5950044",
-      "type": "movie",
-      "name": "Superman",
-      "poster": "https://image.tmdb.org/t/p/w500/vqwxWFADURzHOD7gpErhrY994T.jpg",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/uSB5Qjieirfvy5nUoCyWaGzOizY.jpg",
-      "description": "Superman, a journalist in Metropolis, embarks on a journey to reconcile his Kryptonian heritage with his human upbringing as Clark Kent.",
-      "releaseInfo": "2025",
-      "imdbRating": 7.3,
-      "genres": [
-        "Cerita Fiksi",
         "Petualangan",
-        "Aksi"
-      ]
-    },
-    {
-      "id": "tt27543632",
-      "type": "movie",
-      "name": "The Housemaid",
-      "poster": "https://image.tmdb.org/t/p/w500/cWsBscZzwu5brg9YjNkGewRUvJX.jpg",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/zTnAnYIn0Iv3cn0ZHlzLhou3ybm.jpg",
-      "description": "Berusaha melarikan diri dari masa lalunya, Millie Calloway menerima pekerjaan sebagai pembantu rumah tangga yang tinggal bersama pasangan kaya Nina dan Andrew Winchester. Namun, apa yang awalnya merupakan pekerjaan impian dengan cepat berubah menjadi sesuatu yang jauh lebih berbahaya—permainan rahasia, skandal, dan kekuasaan yang seksi dan menggoda.",
-      "releaseInfo": "2025",
-      "imdbRating": 7.2,
-      "genres": [
-        "Misteri",
         "Cerita Seru"
-      ]
-    },
-    {
-      "id": "tt34691287",
-      "type": "movie",
-      "name": "In a Holidaze",
-      "poster": "https://image.tmdb.org/t/p/w500/xJDXz51NMvxZMnLuw8Li6Z1Obhz.jpg",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/bhypmjA9rx1diuvMPDpeISpYOZJ.jpg",
-      "description": "Caught in a Christmas time loop, Mae must keep reliving her family vacation and confess to her lifelong crush to find the future she truly wants.",
-      "releaseInfo": "2026",
-      "imdbRating": 6.2,
-      "genres": [
-        "Percintaan",
-        "Komedi",
-        "Fantasi"
-      ]
-    },
-    {
-      "id": "tt28650488",
-      "type": "movie",
-      "name": "The Super Mario Galaxy Movie",
-      "poster": "https://image.tmdb.org/t/p/w500/eJGWx219ZcEMVQJhAgMiqo8tYY.jpg",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/kxQiIJ4gVcD3K6o14MJ72p5yRcE.jpg",
-      "description": "Having thwarted Bowser's previous plot to marry Princess Peach, Mario and Luigi now face a fresh threat in Bowser Jr., who is determined to liberate his father from captivity and restore the family legacy. Alongside companions new and old, the brothers travel across the stars to stop the young heir's crusade.",
-      "releaseInfo": "2026",
-      "imdbRating": 8.1,
-      "genres": [
-        "Keluarga",
-        "Komedi",
-        "Petualangan",
-        "Fantasi",
-        "Animasi"
-      ]
-    },
-    {
-      "id": "tt32213169",
-      "type": "movie",
-      "name": "Way of the Warrior Kid",
-      "poster": "https://image.tmdb.org/t/p/w500/atI81xXKNVah7PJFBo3aXqQKtnG.jpg",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/hKw8dqVdqNRIuBJUAjUkyaWEnvs.jpg",
-      "description": "Jake, anggota SEAL AL yang terluka, menjadi mentor bagi keponakannya, Marc, yang pemalu dan kesulitan. Memakai prinsip-prinsip pelatihan militernya, Jake mengajar Marc menjadi Pejuang Anak saat SMA.",
-      "releaseInfo": "2026",
-      "imdbRating": 7.8,
-      "genres": [
-        "Drama"
-      ]
-    },
-    {
-      "id": "tt29552248",
-      "type": "movie",
-      "name": "Swapped",
-      "poster": "https://image.tmdb.org/t/p/w500/tHhxWxge06goXU6ZQH1hj7vK8Hd.jpg",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/zMwhWailP1WY7sb6AoE6b8ugoy.jpg",
-      "description": "Si makhluk hutan kecil dan si burung agung tiba-tiba saling bertukar tubuh, memaksa mereka untuk bekerja sama agar selamat dalam petualangan terliar dalam hidup mereka.",
-      "releaseInfo": "2026",
-      "imdbRating": 8.8,
-      "genres": [
-        "Petualangan",
-        "Animasi",
-        "Keluarga",
-        "Fantasi"
-      ]
-    },
-    {
-      "id": "tt38515310",
-      "type": "movie",
-      "name": "A Dog's Perfect Christmas",
-      "poster": "https://image.tmdb.org/t/p/w500/zvsNAohDHRWcGvbPSD7r3WojpKb.jpg",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/hhQT0TySg3LXCE8BEPpfPJ5zJA2.jpg",
-      "description": "Saat keadaan darurat medis membuat keluarga Goss terpecah, Winstead si anjing gigih akan melakukan segalanya demi menyatukan keluarga manusianya sebelum Malam Natal.",
-      "releaseInfo": "2026",
-      "imdbRating": 7,
-      "genres": [
-        "Komedi",
-        "Drama"
-      ]
-    },
-    {
-      "id": "tt8814476",
-      "type": "movie",
-      "name": "Supergirl",
-      "poster": "https://image.tmdb.org/t/p/w500/qn4wWonvYGQbf8X4s2VwIqv1acc.jpg",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/54KIfdTEzOliHDKx0OkzYGqAICx.jpg",
-      "description": "When an unexpected and ruthless adversary strikes too close to home, Kara Zor-El, aka Supergirl, reluctantly joins forces with an unlikely companion on an epic, interstellar journey of vengeance and justice.",
-      "releaseInfo": "2026",
-      "imdbRating": 6.6,
-      "genres": [
-        "Aksi",
-        "Petualangan",
-        "Cerita Fiksi"
-      ]
-    },
-    {
-      "id": "tt30144839",
-      "type": "movie",
-      "name": "One Battle After Another",
-      "poster": "https://image.tmdb.org/t/p/w500/lbBWwxBht4JFP5PsuJ5onpMqugW.jpg",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/hiazLNa1UXuX35OTnMQRKOx3eTk.jpg",
-      "description": "Bob revolusioner yang tercuci hidup dalam keadaan paranoia yang dirajam, bertahan hidup di luar jaringan dengan putrinya yang bersemangat dan mandiri, Willa. Ketika musuh bebuyutannya muncul kembali setelah 16 tahun dan dia hilang, mantan radikal berebut untuk menemukannya, ayah dan anak perempuan keduanya berjuang melawan konsekuensi dari masa lalunya.",
-      "releaseInfo": "2025",
-      "imdbRating": 7.3,
-      "genres": [
-        "Cerita Seru",
-        "Kejahatan",
-        "Komedi"
       ]
     },
     {
@@ -488,23 +285,6 @@
       ]
     },
     {
-      "id": "tt14205554",
-      "type": "movie",
-      "name": "KPop Demon Hunters",
-      "poster": "https://image.tmdb.org/t/p/w500/zT7Lhw3BhJbMkRqm9Zlx2YGMsY0.jpg",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/w3Bi0wygeFQctn6AqFTwhGNXRwL.jpg",
-      "description": "Saat sedang tidak tampil di konser laris, trio superstar K-pop Rumi, Mira, dan Zoey memakai kekuatan rahasia untuk melindungi penggemar mereka dari ancaman supernatural.",
-      "releaseInfo": "2025",
-      "imdbRating": 7.9,
-      "genres": [
-        "Fantasi",
-        "Musik",
-        "Komedi",
-        "Animasi"
-      ]
-    },
-    {
       "id": "tt36413910",
       "type": "movie",
       "name": "The Mosquito Bowl",
@@ -520,204 +300,80 @@
       ]
     },
     {
-      "id": "tt32357218",
+      "id": "tt11378946",
       "type": "movie",
-      "name": "Shelter",
-      "poster": "https://image.tmdb.org/t/p/w500/cv7DeQQ7TOozPoTCBdNJIvWKhU1.jpg",
+      "name": "Michael",
+      "poster": "https://image.tmdb.org/t/p/w500/dueFqKLvjftnELZaGYwY7xinfaI.jpg",
       "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/nHxWyy18SvAZ8jJeemtS8k1UNjM.jpg",
-      "description": "A man living in self-imposed exile on a remote island rescues a young girl from a violent storm, setting off a chain of events that forces him out of seclusion to protect her from enemies tied to his past.",
+      "background": "https://image.tmdb.org/t/p/w780/ufSwlnECLoUbBjPrFqEQcWBzHwc.jpg",
+      "description": "The story of Michael Jackson, one of the most influential artists the world has ever known, and his life beyond the music. His journey from the discovery of his extraordinary talent as the lead of the Jackson Five, to the visionary artist whose creative ambition fueled a relentless pursuit to become the biggest entertainer in the world, highlighting both his life off-stage and some of the most iconic performances from his early solo career.",
       "releaseInfo": "2026",
-      "imdbRating": 7.7,
+      "imdbRating": 8.5,
       "genres": [
-        "Aksi",
-        "Kejahatan",
-        "Cerita Seru"
-      ]
-    },
-    {
-      "id": "tt37803364",
-      "type": "movie",
-      "name": "Possible Love",
-      "poster": "https://image.tmdb.org/t/p/w500/7UAzxqezg5yvZyK3k62wOAzg0Zs.jpg",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/k0BY5D4Ya6NHhsvNYMmaabpvUtS.jpg",
-      "description": "A laid-off worker and his wife cross paths with a documentary filmmaker and her spouse and confront their hidden desires.",
-      "releaseInfo": "2026",
-      "imdbRating": 7.2,
-      "genres": [
+        "Musik",
         "Drama"
       ]
     },
     {
-      "id": "tt32393988",
+      "id": "tt33481268",
       "type": "movie",
-      "name": "Insidious: Out of the Further",
-      "poster": "https://image.tmdb.org/t/p/w500/8cT4UySP5VmojUyntoBhkQlfxVw.jpg",
+      "name": "Virtuosas",
+      "poster": "https://image.tmdb.org/t/p/w500/v9wSMFf9Ysj40aHHUJ1VeLStZWn.jpg",
       "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/w2xDGa1252imRPgCbiY48AbkRBn.jpg",
-      "description": "Gemma, a young mother raising her daughter in the house she grew up in, discovers she can travel into The Further, where she possesses an ability to bring what lives there back to the real world.",
+      "background": "https://image.tmdb.org/t/p/w780/x4SK7QQPUjDCi9Q95PCR5Ckpip1.jpg",
+      "description": "What begins as a VIP retreat for women to achieve the best version of themselves, soon transforms into an absurd and dangerous journey.",
+      "releaseInfo": "2026",
+      "imdbRating": 8.5,
+      "genres": [
+        "Kengerian",
+        "Komedi",
+        "Misteri"
+      ]
+    },
+    {
+      "id": "tt53142050",
+      "type": "movie",
+      "name": "Sing: Holiday Dance-Off",
+      "poster": "https://image.tmdb.org/t/p/w500/kDSK6gv47Z4WbZNqyZ5gSsM9lvb.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/5tjugOHNlHX3JHew207GG044nsJ.jpg",
+      "description": "Teenage Buster Moon directs a spectacular high school holiday concert, then works tirelessly to take the girl of his dreams and the star of his show to an exclusive dance-off. But an evening he imagined as a perfect first date turns into a painful public humiliation.",
       "releaseInfo": "2026",
       "imdbRating": 7.6,
       "genres": [
-        "Kengerian",
-        "Cerita Seru"
-      ]
-    },
-    {
-      "id": "tt39370926",
-      "type": "movie",
-      "name": "Serangan Balik",
-      "poster": "https://image.tmdb.org/t/p/w500/9wypfSz5OyWnew6mt5hviGw6WhM.jpg",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/hir35iIjs1FIzp7PrY1JK2Eg40n.jpg",
-      "description": "Ketika geng mematikan menyerbu rumah terpencilnya, seorang veteran yang dihantui rasa bersalah dan cucu-cucu yang nyaris tak dikenalnya harus bersatu demi bertahan hidup.",
-      "releaseInfo": "2026",
-      "imdbRating": 6.8,
-      "genres": [
-        "Aksi",
-        "Kejahatan",
-        "Cerita Seru"
-      ]
-    },
-    {
-      "id": "tt31036941",
-      "type": "movie",
-      "name": "Jurassic World Rebirth",
-      "poster": "https://image.tmdb.org/t/p/w500/1RICxzeoNCAO5NpcRMIgg1XT6fm.jpg",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/zNriRTr0kWwyaXPzdg1EIxf0BWk.jpg",
-      "description": "Five years after the events of Jurassic World Dominion, covert operations expert Zora Bennett is contracted to lead a skilled team on a top-secret mission to secure genetic material from the world's three most massive dinosaurs. When Zora's operation intersects with a civilian family whose boating expedition was capsized, they all find themselves stranded on an island where they come face-to-face with a sinister, shocking discovery that's been hidden from the world for decades.",
-      "releaseInfo": "2025",
-      "imdbRating": 6.2,
-      "genres": [
-        "Cerita Fiksi",
-        "Petualangan",
-        "Aksi"
-      ]
-    },
-    {
-      "id": "tt27844906",
-      "type": "movie",
-      "name": "Rosebush Pruning",
-      "poster": "https://image.tmdb.org/t/p/w500/rsHEVjzxU8cxz1sm3vboj99daNv.jpg",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/vcZ3UUVmFNk90DBSrTBlTKCdbbE.jpg",
-      "description": "When an American heir living in a luxurious Spanish villa decides to move in with his girlfriend, his departure triggers a family collapse as his brother uncovers the truth behind their mother's tragic death.",
-      "releaseInfo": "2026",
-      "imdbRating": 5.5,
-      "genres": [
-        "Komedi",
-        "Drama",
-        "Cerita Seru"
-      ]
-    },
-    {
-      "id": "tt32093575",
-      "type": "movie",
-      "name": "Scary Movie",
-      "poster": "https://image.tmdb.org/t/p/w500/znHT8peERZRWG1ME3r0Db0EV8k8.jpg",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/xWBiXclrRmTggQHMRsIn84YHavs.jpg",
-      "description": "Twenty-six years after outrunning a suspiciously familiar masked killer, the Core Four are back in the killer's crosshairs and no horror movie IP is safe.",
-      "releaseInfo": "2026",
-      "imdbRating": 6.3,
-      "genres": [
-        "Komedi"
-      ]
-    },
-    {
-      "id": "tt26581740",
-      "type": "movie",
-      "name": "Weapons",
-      "poster": "https://image.tmdb.org/t/p/w500/cpf7vsRZ0MYRQcnLWteD5jK9ymT.jpg",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/8VyTWJrNEyV2MTWvniDVp0MpOAe.jpg",
-      "description": "When all but one child from the same class mysteriously vanish on the same night at exactly the same time, a community is left questioning who or what is behind their disappearance.",
-      "releaseInfo": "2025",
-      "imdbRating": 7.2,
-      "genres": [
-        "Kengerian",
-        "Misteri"
-      ]
-    },
-    {
-      "id": "tt33046197",
-      "type": "movie",
-      "name": "Kru Penghancur",
-      "poster": "https://image.tmdb.org/t/p/w500/2JA7ExQhWpBoGvkTvdIxrqHEeD4.jpg",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/cz4vLJrmaV1zJlRYbxqtvLzeLWB.jpg",
-      "description": "Dalam KRU PENGHANCUR, saudara tiri, Jonny dan James, bertemu kembali setelah kematian misterius ayah mereka. Saat mereka mencari kebenaran, rahasia terpendam mengungkap konspirasi untuk menghancurkan keluarga mereka. Berlatar di Hawaii, film ini disutradarai oleh Ángel Manuel Soto dan dibintangi oleh Claes Bang, Jacob Batalon, Stephen Root, dan Morena Baccarin.",
-      "releaseInfo": "2026",
-      "imdbRating": 7.1,
-      "genres": [
-        "Aksi",
-        "Komedi",
-        "Kejahatan",
-        "Misteri"
-      ]
-    },
-    {
-      "id": "tt32565993",
-      "type": "movie",
-      "name": "The Sheep Detectives",
-      "poster": "https://image.tmdb.org/t/p/w500/iKy5460GdsoknM8ppmGlJbKxAKa.jpg",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/g6uEVedSBXsZ3QuXKP4WDCeSsOy.jpg",
-      "description": "Ketika petani mereka yang tercinta ditemukan tewas dalam keadaan misterius, sekawanan domba menyimpulkan bahwa mereka harus memecahkan sendiri pembunuhan itu, meskipun artinya meninggalkan padang mereka untuk pertama kalinya dan menghadapi kenyataan bahwa dunia manusia tidak sesederhana yang terlihat di buku.",
-      "releaseInfo": "2026",
-      "imdbRating": 7.8,
-      "genres": [
-        "Komedi",
-        "Misteri",
+        "Percintaan",
+        "Animasi",
         "Keluarga"
       ]
     },
     {
-      "id": "tt17490712",
+      "id": "tt28773062",
       "type": "movie",
-      "name": "Mortal Kombat II",
-      "poster": "https://image.tmdb.org/t/p/w500/hwRdDFIhaEmpRgoki805YvyyjZf.jpg",
+      "name": "Prahaar: The Untold Story of Ujjwal Nikam",
+      "poster": "https://image.tmdb.org/t/p/w500/wTrBTNfHHmpPwiB9rpn0tGbSW1m.jpg",
       "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/kKffDryQNDBNvj1tllxKDrAUZ3w.jpg",
-      "description": "The fan favorite champions—now joined by Johnny Cage himself—are pitted against one another in the ultimate, no-holds barred, gory battle to defeat the dark rule of Shao Kahn that threatens the very existence of the Earthrealm and its defenders.",
+      "background": "https://image.tmdb.org/t/p/w780/tLhBTwfpQyQTGjR0UqWK6nLsp3k.jpg",
+      "description": "Public prosecutor Ujjwal Nikam takes on one of the most high-profile criminal cases in India’s history, leading the prosecution in the trial of Ajmal Kasab following the 26/11 Mumbai terror attacks. As he battles to uncover the truth and secure justice, Nikam must confront the immense personal and professional burden of a case that will define his legacy.",
       "releaseInfo": "2026",
-      "imdbRating": 7.7,
+      "imdbRating": 9,
       "genres": [
-        "Aksi",
-        "Fantasi",
-        "Petualangan"
-      ]
-    },
-    {
-      "id": "tt1312221",
-      "type": "movie",
-      "name": "Frankenstein",
-      "poster": "https://image.tmdb.org/t/p/w500/g4JtvGlQO7DByTI6frUobqvSL3R.jpg",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/hpXBJxLD2SEf8l2CspmSeiHrBKX.jpg",
-      "description": "Pemenang Oscar, Guillermo del Toro, menafsirkan ulang kisah klasik karya Mary Shelley tentang ilmuwan brilian dan makhluk yang dihidupkan oleh ambisinya yang mengerikan.",
-      "releaseInfo": "2025",
-      "imdbRating": 7.6,
-      "genres": [
-        "Drama",
-        "Fantasi",
-        "Kengerian"
-      ]
-    },
-    {
-      "id": "tt37267166",
-      "type": "movie",
-      "name": "Quasimodo, l'âme de Paris",
-      "poster": "https://image.tmdb.org/t/p/w500/jWQbiarxfQwqghSVxVjoxuKLHdd.jpg",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/7bsFkCxWM2Dx3vv7ollsGDLdlWn.jpg",
-      "description": "Paris, 1830. As cholera threatens to ravage the city, a hunchback hunted for medical experiments is caught between political turmoil and impossible love.",
-      "releaseInfo": "2026",
-      "imdbRating": 6.6,
-      "genres": [
+        "Kejahatan",
         "Drama"
+      ]
+    },
+    {
+      "id": "tt15047880",
+      "type": "movie",
+      "name": "Disclosure Day",
+      "poster": "https://image.tmdb.org/t/p/w500/AnJ8IQJI23hNpYXVNaythu061Ru.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/1e0KDRYKRPHiVNj8yQKYuU2jVyQ.jpg",
+      "description": "Jika Anda mengetahui bahwa kita tidak sendirian, jika seseorang menunjukkannya kepada Anda, membuktikannya kepada Anda, apakah itu akan membuat Anda takut?",
+      "releaseInfo": "2026",
+      "imdbRating": 7.4,
+      "genres": [
+        "Cerita Fiksi",
+        "Cerita Seru"
       ]
     },
     {
@@ -735,208 +391,20 @@
       ]
     },
     {
-      "id": "tt39316936",
+      "id": "tt28650488",
       "type": "movie",
-      "name": "Clashing Through the Snow",
-      "poster": "https://image.tmdb.org/t/p/w500/95K1Y96ELBDL3M8kyTVb5wocCtX.jpg",
+      "name": "The Super Mario Galaxy Movie",
+      "poster": "https://image.tmdb.org/t/p/w500/eJGWx219ZcEMVQJhAgMiqo8tYY.jpg",
       "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/b3MbHuttVNFZgGp3whfo6Pk3yYV.jpg",
-      "description": "Dua editor bersaing, Ryan Mitchell dan Hannah Hendricks, terjebak badai salju musim liburan dan harus berbagi mobil menuju New York, tempat kesepakatan penting yang bisa menyelamatkan karier mereka menanti. Seiring dengan serangkaian insiden di perjalanan dan rute memutar melewati kota-kota kecil, semangat liburan meluluhkan persaingan mereka menjadi tak terduga.",
+      "background": "https://image.tmdb.org/t/p/w780/kxQiIJ4gVcD3K6o14MJ72p5yRcE.jpg",
       "releaseInfo": "2026",
-      "imdbRating": 6.2,
+      "imdbRating": 8.1,
       "genres": [
-        "Percintaan",
-        "Komedi"
-      ]
-    },
-    {
-      "id": "tt37522541",
-      "type": "movie",
-      "name": "Apocalipsis Z: Nuevo mundo",
-      "poster": "https://image.tmdb.org/t/p/w500/zTksz3tz5wqBM7uUzz577md6cwA.jpg",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/o3XwuDUj0n8qnK91p6q8LKfr6rj.jpg",
-      "description": "The Canary Islands have become Europe’s last refuge following the outbreak of the TSJ virus. When a special mission sets out for the mainland in search of vital supplies, Roberto joins the team with questionable intentions. The dangerous operation turns into a desperate race for survival, and Roberto and his companions find themselves caught between hordes of infected and divided loyalties.",
-      "releaseInfo": "2026",
-      "imdbRating": 6.2,
-      "genres": [
-        "Aksi",
-        "Cerita Seru",
-        "Kengerian"
-      ]
-    },
-    {
-      "id": "tt27047903",
-      "type": "movie",
-      "name": "Scream 7",
-      "poster": "https://image.tmdb.org/t/p/w500/jjyuk0edLiW8vOSnlfwWCCLpbh5.jpg",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/3eUyLEF5M0ky3h6KJsWiWzaakB8.jpg",
-      "description": "When a new Ghostface killer emerges in the quiet town where Sidney Prescott has built a new life, her darkest fears are realized as her daughter becomes the next target. Determined to protect her family, Sidney must face the horrors of her past to put an end to the bloodshed once and for all.",
-      "releaseInfo": "2026",
-      "imdbRating": 6.2,
-      "genres": [
-        "Kengerian",
-        "Misteri",
-        "Kejahatan"
-      ]
-    },
-    {
-      "id": "tt33318732",
-      "type": "movie",
-      "name": "Jailer 2",
-      "poster": "https://image.tmdb.org/t/p/w500/upwdEyhhYZ7pT2hD535fr2MGfpx.jpg",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/uxGoKyTnXylK5M4z1hyyaWbmBV7.jpg",
-      "description": "When a dangerous syndicate threatens his family, retired jailer Tiger Muthuvel Pandian goes undercover as a driver to battle enemies from the shadows.",
-      "releaseInfo": "2026",
-      "imdbRating": 7.5,
-      "genres": [
-        "Aksi",
+        "Keluarga",
         "Komedi",
-        "Drama"
-      ]
-    },
-    {
-      "id": "tt14364480",
-      "type": "movie",
-      "name": "Wake Up Dead Man: A Knives Out Mystery",
-      "poster": "https://image.tmdb.org/t/p/w500/6h9YgYWItxTuB68BT9pMIxj2FCp.jpg",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/fiRDzpcJe7qz3yIR43hdXIE3NHv.jpg",
-      "description": "Detektif Benoit Blanc bekerja sama dengan seorang pastor muda yang tulus untuk menyelidiki kejahatan yang mustahil terjadi di gereja kota kecil dengan sejarah kelam.",
-      "releaseInfo": "2025",
-      "imdbRating": 7.2,
-      "genres": [
-        "Cerita Seru",
-        "Misteri",
-        "Komedi"
-      ]
-    },
-    {
-      "id": "tt39390497",
-      "type": "movie",
-      "name": "La captura",
-      "poster": "https://image.tmdb.org/t/p/w500/my8euQR37XeJ8lfLz3XgBR03R45.jpg",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/c4U96GrPRfnNrS01mBtqnocvlLJ.jpg",
-      "description": "Two Mexican officers must survive the final hours of their shift after crossing a ruthless cartel boss.",
-      "releaseInfo": "2026",
-      "imdbRating": 8.7,
-      "genres": [
-        "Kejahatan",
-        "Aksi",
-        "Cerita Seru"
-      ]
-    },
-    {
-      "id": "tt0427340",
-      "type": "movie",
-      "name": "Masters of the Universe",
-      "poster": "https://image.tmdb.org/t/p/w500/oRuyGUHdoaQxWP3SDfafGkStxTC.jpg",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/piV2OnzTZCyGBP9JCjlHIgKGlfo.jpg",
-      "description": "After being separated for 15 years, the Sword of Power leads Prince Adam back to Eternia, where he discovers his home shattered under the fiendish rule of Skeletor. To save his family and his world, Adam must join forces with his closest allies, Teela and Duncan/Man-At-Arms, and embrace his true destiny as He-Man — the most powerful man in the universe.",
-      "releaseInfo": "2026",
-      "imdbRating": 7,
-      "genres": [
-        "Aksi",
+        "Petualangan",
         "Fantasi",
-        "Cerita Fiksi"
-      ]
-    },
-    {
-      "id": "tt32547691",
-      "type": "movie",
-      "name": "Pressure",
-      "poster": "https://image.tmdb.org/t/p/w500/gFjEggtrejCN79r6SXRjM269OtG.jpg",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/apfyLCPVFttB8oXcsLJ7q0NSFLx.jpg",
-      "description": "In the tense 72 hours before D-Day, and the fate of the free world hanging in the balance, General Dwight D. Eisenhower and Captain James Stagg face an impossible choice—launch the largest and most dangerous seaborne invasion in history or risk losing the war altogether.",
-      "releaseInfo": "2026",
-      "imdbRating": 7.6,
-      "genres": [
-        "Cerita Seru",
-        "Sejarah",
-        "Kejahatan"
-      ]
-    },
-    {
-      "id": "tt4712810",
-      "type": "movie",
-      "name": "Now You See Me: Now You Don't",
-      "poster": "https://image.tmdb.org/t/p/w500/oD3Eey4e4Z259XLm3eD3WGcoJAh.jpg",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/ufqytAlziHq5pljKByGJ8IKhtEZ.jpg",
-      "description": "The original Four Horsemen reunite with a new generation of illusionists to take on powerful diamond heiress Veronika Vanderberg, who leads a criminal empire built on money laundering and trafficking. The new and old magicians must overcome their differences to work together on their most ambitious heist yet.",
-      "releaseInfo": "2025",
-      "imdbRating": 6.4,
-      "genres": [
-        "Kejahatan",
-        "Cerita Seru"
-      ]
-    },
-    {
-      "id": "tt33014583",
-      "type": "movie",
-      "name": "Dhurandhar",
-      "poster": "https://image.tmdb.org/t/p/w500/8FHOtUpNIk5ZPEay2N2EY5lrxkv.jpg",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/snYOXem8pUGOffnLbbGq4aB1pg4.jpg",
-      "description": "In the early 2000s, an undercover operative infiltrates Karachi's underworld, breaking into its inner circle to dismantle a violent nexus from within.",
-      "releaseInfo": "2025",
-      "imdbRating": 7.3,
-      "genres": [
-        "Aksi",
-        "Kejahatan",
-        "Cerita Seru"
-      ]
-    },
-    {
-      "id": "tt27050858",
-      "type": "movie",
-      "name": "Drishyam: The Conclusion",
-      "poster": "https://image.tmdb.org/t/p/w500/6IEboqn0dKnUbu1AlWPuXLzgEtu.jpg",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/slSC0xYHynkHAwIdLPqfW9Blcow.jpg",
-      "description": "Years after outsmarting the police, Vijay Salgaonkar's past resurfaces when a new evidence threatens to expose his secret. As the investigation reopens, he must outwit the system once again to save his family.",
-      "releaseInfo": "2026",
-      "imdbRating": 7.8,
-      "genres": [
-        "Kejahatan",
-        "Cerita Seru",
-        "Misteri"
-      ]
-    },
-    {
-      "id": "tt27613895",
-      "type": "movie",
-      "name": "GOAT",
-      "poster": "https://image.tmdb.org/t/p/w500/wfuqMlaExcoYiUEvKfVpUTt1v4u.jpg",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/vcM0CWnMGdOo6ty1iyt7zE1jtd6.jpg",
-      "description": "A small goat with big dreams gets a once-in-a-lifetime shot to join the pros and play roarball, a high-intensity, co-ed, full-contact sport dominated by the fastest, fiercest animals in the world.",
-      "releaseInfo": "2026",
-      "imdbRating": 8,
-      "genres": [
-        "Animasi",
-        "Komedi",
-        "Keluarga"
-      ]
-    },
-    {
-      "id": "tt31514146",
-      "type": "movie",
-      "name": "I Swear",
-      "poster": "https://image.tmdb.org/t/p/w500/vUwyhNWBKkSwK8ELvEeBRwV724h.jpg",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/4mKczHAW4XPDXGk7V5k7Ui3dgUk.jpg",
-      "description": "Diagnosed with Tourette Syndrome at 15, John Davidson navigates his way against the odds through troubled teenage years and into adulthood, finding inspiration in the kindness of others to discover his true purpose in life.",
-      "releaseInfo": "2025",
-      "imdbRating": 8.3,
-      "genres": [
-        "Drama",
-        "Sejarah"
+        "Animasi"
       ]
     }
   ]
