@@ -1,7 +1,7 @@
 name: Update katalog
 on:
   schedule:
-    - cron: "0 18 * * *" # 01:00 WIB
+    - cron: "17 18 * * *" # 01:17 WIB
   workflow_dispatch:
 permissions:
   contents: write
