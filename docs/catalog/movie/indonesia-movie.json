@@ -25,7 +25,7 @@
       "background": "https://image.tmdb.org/t/p/w780/5Hi7bdFmHpUzBoE652Eq1URs7ht.jpg",
       "description": "For four years, Rangga only dared to greet Andini through a phone screen. Mount Rinjani and its 3,726-meter peak become witnesses to his courage as he finally confesses the sincerity of his feelings. Andini welcomes his love, but behind her smile, doubt lingers. Bintang, the ex-boyfriend who once caused her deepest heartbreak, returns with regret, a changed attitude, and a declaration of love that is just as sincere. Along a climbing trail that tests both body and mind, Andini faces the biggest question of her life: move forward with someone new, or turn back to resolve the unfinished memories of the past?",
       "releaseInfo": "2026",
-      "imdbRating": 8.9,
+      "imdbRating": 9,
       "genres": [
         "Petualangan",
         "Drama",
@@ -79,20 +79,6 @@
       ]
     },
     {
-      "id": "tt31382021",
-      "type": "movie",
-      "name": "Para Perasuk",
-      "poster": "https://image.tmdb.org/t/p/w500/ipyK7A2rXwcnHXGVWGK9iJDDT8h.jpg",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/4DUFiYoX7DBTFGrDSyW7lc8Wgm9.jpg",
-      "description": "In a town where pleasure equals being possessed by spiritual beings, Bayu aspires to be the shaman of a trance party so he can fundraise enough money to prevent an impending eviction.",
-      "releaseInfo": "2026",
-      "imdbRating": 7.5,
-      "genres": [
-        "Drama"
-      ]
-    },
-    {
       "id": "tt2265171",
       "type": "movie",
       "name": "The Raid 2: Berandal",
@@ -106,6 +92,20 @@
         "Aksi",
         "Kejahatan",
         "Cerita Seru"
+      ]
+    },
+    {
+      "id": "tt31382021",
+      "type": "movie",
+      "name": "Para Perasuk",
+      "poster": "https://image.tmdb.org/t/p/w500/ipyK7A2rXwcnHXGVWGK9iJDDT8h.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/4DUFiYoX7DBTFGrDSyW7lc8Wgm9.jpg",
+      "description": "In a town where pleasure equals being possessed by spiritual beings, Bayu aspires to be the shaman of a trance party so he can fundraise enough money to prevent an impending eviction.",
+      "releaseInfo": "2026",
+      "imdbRating": 7.5,
+      "genres": [
+        "Drama"
       ]
     },
     {
@@ -125,19 +125,33 @@
       ]
     },
     {
-      "id": "tt34757117",
+      "id": "tt33702073",
       "type": "movie",
-      "name": "sMOTHERed",
-      "poster": "https://image.tmdb.org/t/p/w500/ilWfpRRUtSlR5VVHawysKqVeyUL.jpg",
+      "name": "Cek Khodam",
+      "poster": "https://image.tmdb.org/t/p/w500/o2aUDzJxXJOGxfCyKF6oawHBf2d.jpg",
       "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/dNneDw05FbPOg4C4qeNbdDSl623.jpg",
-      "description": "Legenda Kelam Malin Kundang merupakan film yang terinspirasi dari cerita legenda masyarakat Minangkabau dengan setting cerita masa kini, dikemas dengan genre drama-misteri-thriller, dan akan mengikuti kisah seorang seniman lukisan mikro bernama Alif. Setelah pulih dari kecelakaan, dokter mengingatkan bahwa ingatannya belum pulih sepenuhnya. Ketika dia pulang ke rumah dijemput oleh istrinya yang bernama Nadine dan anaknya Emir, dia diberitahu bahwa ibunya akan datang berkunjung dari kampung untuk pertama kalinya. Masalahnya, Alif tidak ingat wajah ibunya, bahkan tidak ingat sama sekali tentang masa lalunya. Ketika perempuan itu tiba, dia curiga bahwa perempuan itu bukan ibunya.",
-      "releaseInfo": "2025",
-      "imdbRating": 6.4,
+      "background": "https://image.tmdb.org/t/p/w780/f4P6rDf6FuXe1wtw2ZYJgVtu4G0.jpg",
+      "description": "As three friends turn ghost-hunting content into entertainment, they unknowingly lower humanity's fear of the supernatural, prompting the Khodam Commander to enter the human world and restore fear, only for his mission to spiral into chaos.",
+      "releaseInfo": "2026",
+      "imdbRating": 5,
       "genres": [
-        "Drama",
-        "Misteri",
-        "Cerita Seru"
+        "Komedi",
+        "Kengerian"
+      ]
+    },
+    {
+      "id": "tt7076834",
+      "type": "movie",
+      "name": "Pengabdi Setan",
+      "poster": "https://image.tmdb.org/t/p/w500/xTWgncjZOrMmSjaEwA3DLOxaqf0.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/5PD7GeOq9Npk7wz7QPz1MoK09Mh.jpg",
+      "description": "Setelah sakit aneh selama tiga tahun, Ibu akhirnya meninggal dunia. Bapak lalu memutuskan untuk bekerja di luar kota meninggalkan anak-anak. Tak lama kemudian, anak-anak merasa bahwa Ibu kembali berada di rumah. Situasi menjadi mencekam ketika mereka mengetahui bahwa Ibu datang bukan sekadar untuk menjenguk, melainkan untuk menjemput mereka.",
+      "releaseInfo": "2017",
+      "imdbRating": 6.7,
+      "genres": [
+        "Kengerian",
+        "Misteri"
       ]
     },
     {
@@ -157,18 +171,33 @@
       ]
     },
     {
-      "id": "tt7076834",
+      "id": "tt29899715",
       "type": "movie",
-      "name": "Pengabdi Setan",
-      "poster": "https://image.tmdb.org/t/p/w500/xTWgncjZOrMmSjaEwA3DLOxaqf0.jpg",
+      "name": "Lembayung",
+      "poster": "https://image.tmdb.org/t/p/w500/5x9LrW0yvtt6S3XovIQHgXfYvLL.jpg",
       "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/5PD7GeOq9Npk7wz7QPz1MoK09Mh.jpg",
-      "description": "Setelah sakit aneh selama tiga tahun, Ibu akhirnya meninggal dunia. Bapak lalu memutuskan untuk bekerja di luar kota meninggalkan anak-anak. Tak lama kemudian, anak-anak merasa bahwa Ibu kembali berada di rumah. Situasi menjadi mencekam ketika mereka mengetahui bahwa Ibu datang bukan sekadar untuk menjenguk, melainkan untuk menjemput mereka.",
-      "releaseInfo": "2017",
-      "imdbRating": 6.7,
+      "background": "https://image.tmdb.org/t/p/w780/6Demzar4h6vQNXfE4lWNC4SMuHY.jpg",
+      "description": "Pica (Taskya Namya) dan Arum (Yasamin Jasem), mahasiswi keperawatan, menjalani masa PKL di Klinik Lembayung yang baru dibuka kembali setelah lama ditutup karena kasus bunuh diri. Suatu malam, pasien misterius yang menyeramkan, berambut panjang muncul di poli gigi, membuat Pica dan Arum sangat ketakutan. Sosok itu terus menghantui mereka hingga terbawa ke mimpi Arum. Peristiwa janggal mulai terjadi, diikuti dengan runutan kejadian tragis di Klinik Lembayung. Saat Arum kerasukan, Pica berusaha mengungkap misteri Klinik Lembayung sebelum sahabatnya menjadi korban berikutnya.",
+      "releaseInfo": "2024",
+      "imdbRating": 6.8,
       "genres": [
         "Kengerian",
-        "Misteri"
+        "Cerita Seru"
+      ]
+    },
+    {
+      "id": "tt33349813",
+      "type": "movie",
+      "name": "La Tahzan: Cinta, Dosa, Luka...",
+      "poster": "https://image.tmdb.org/t/p/w500/y2IWi91VN8fS7kQffz1ifD2wTRr.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/xtKJB5IvHiE2xLVGu6FhXp6VDAX.jpg",
+      "description": "Alina, who has a harmonious and loving family, never expected that the arrival of a new nanny in her home would become a significant threat. Now, Alina is faced with the choice to let go or fight to protect the unity of her family.",
+      "releaseInfo": "2025",
+      "imdbRating": 6.1,
+      "genres": [
+        "Drama",
+        "Percintaan"
       ]
     },
     {
@@ -190,36 +219,6 @@
       ]
     },
     {
-      "id": "tt33702073",
-      "type": "movie",
-      "name": "Cek Khodam",
-      "poster": "https://image.tmdb.org/t/p/w500/o2aUDzJxXJOGxfCyKF6oawHBf2d.jpg",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/f4P6rDf6FuXe1wtw2ZYJgVtu4G0.jpg",
-      "description": "As three friends turn ghost-hunting content into entertainment, they unknowingly lower humanity's fear of the supernatural, prompting the Khodam Commander to enter the human world and restore fear, only for his mission to spiral into chaos.",
-      "releaseInfo": "2026",
-      "imdbRating": 5,
-      "genres": [
-        "Komedi",
-        "Kengerian"
-      ]
-    },
-    {
-      "id": "tt29899715",
-      "type": "movie",
-      "name": "Lembayung",
-      "poster": "https://image.tmdb.org/t/p/w500/5x9LrW0yvtt6S3XovIQHgXfYvLL.jpg",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/6Demzar4h6vQNXfE4lWNC4SMuHY.jpg",
-      "description": "Pica (Taskya Namya) dan Arum (Yasamin Jasem), mahasiswi keperawatan, menjalani masa PKL di Klinik Lembayung yang baru dibuka kembali setelah lama ditutup karena kasus bunuh diri. Suatu malam, pasien misterius yang menyeramkan, berambut panjang muncul di poli gigi, membuat Pica dan Arum sangat ketakutan. Sosok itu terus menghantui mereka hingga terbawa ke mimpi Arum. Peristiwa janggal mulai terjadi, diikuti dengan runutan kejadian tragis di Klinik Lembayung. Saat Arum kerasukan, Pica berusaha mengungkap misteri Klinik Lembayung sebelum sahabatnya menjadi korban berikutnya.",
-      "releaseInfo": "2024",
-      "imdbRating": 6.8,
-      "genres": [
-        "Kengerian",
-        "Cerita Seru"
-      ]
-    },
-    {
       "id": "tt32643830",
       "type": "movie",
       "name": "Abadi Nan Jaya",
@@ -234,33 +233,18 @@
       ]
     },
     {
-      "id": "tt33349813",
+      "id": "tt34757117",
       "type": "movie",
-      "name": "La Tahzan: Cinta, Dosa, Luka...",
-      "poster": "https://image.tmdb.org/t/p/w500/y2IWi91VN8fS7kQffz1ifD2wTRr.jpg",
+      "name": "sMOTHERed",
+      "poster": "https://image.tmdb.org/t/p/w500/ilWfpRRUtSlR5VVHawysKqVeyUL.jpg",
       "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/xtKJB5IvHiE2xLVGu6FhXp6VDAX.jpg",
-      "description": "Alina, who has a harmonious and loving family, never expected that the arrival of a new nanny in her home would become a significant threat. Now, Alina is faced with the choice to let go or fight to protect the unity of her family.",
+      "background": "https://image.tmdb.org/t/p/w780/dNneDw05FbPOg4C4qeNbdDSl623.jpg",
+      "description": "Legenda Kelam Malin Kundang merupakan film yang terinspirasi dari cerita legenda masyarakat Minangkabau dengan setting cerita masa kini, dikemas dengan genre drama-misteri-thriller, dan akan mengikuti kisah seorang seniman lukisan mikro bernama Alif. Setelah pulih dari kecelakaan, dokter mengingatkan bahwa ingatannya belum pulih sepenuhnya. Ketika dia pulang ke rumah dijemput oleh istrinya yang bernama Nadine dan anaknya Emir, dia diberitahu bahwa ibunya akan datang berkunjung dari kampung untuk pertama kalinya. Masalahnya, Alif tidak ingat wajah ibunya, bahkan tidak ingat sama sekali tentang masa lalunya. Ketika perempuan itu tiba, dia curiga bahwa perempuan itu bukan ibunya.",
       "releaseInfo": "2025",
-      "imdbRating": 6.1,
+      "imdbRating": 6.4,
       "genres": [
         "Drama",
-        "Percintaan"
-      ]
-    },
-    {
-      "id": "tt38221401",
-      "type": "movie",
-      "name": "Ikatan Darah",
-      "poster": "https://image.tmdb.org/t/p/w500/lF9amilOGIudUIq6NgDnz2YrPPa.jpg",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/j5L5e211nYRd8DiLNDXbeGUsx7D.jpg",
-      "description": "A former martial arts athlete must face a network of loan sharks to save her younger brother, who is trapped in online gambling debt and risking their family’s safety.",
-      "releaseInfo": "2026",
-      "imdbRating": 7.2,
-      "genres": [
-        "Aksi",
-        "Kejahatan",
+        "Misteri",
         "Cerita Seru"
       ]
     },
@@ -274,21 +258,6 @@
       "description": "Sekelompok buruh musiman yang datang ke sebuah pabrik gula tua di pedesaan untuk bekerja selama musim panen. Namun, mereka tidak mengetahui apa rahasia di balik pabrik gula tersebut.",
       "releaseInfo": "2025",
       "imdbRating": 7.9,
-      "genres": [
-        "Kengerian",
-        "Cerita Seru"
-      ]
-    },
-    {
-      "id": "tt31592660",
-      "type": "movie",
-      "name": "Sumala",
-      "poster": "https://image.tmdb.org/t/p/w500/jCOac0WEpCz8KyQYV0MTQ5oSwmf.jpg",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/q4sUaE27mE07aGVlM2u9l0TgN4c.jpg",
-      "description": "Tanpa sepengetahuan Soedjiman suaminya, Sulastri melakukan perjanjian dengan iblis supaya ia bisa memiliki anak. Ia melahirkan anak kembar, Kumala yang bertahan hidup dan Sumala yang meninggal. Kumala tumbuh menjadi anak yang baik hati tapi cacat fisik dan mental. Ia sering mendapat perlakuan buruk dari orang-orang sekitarnya. Suatu hari Sumala datang dari dunia kematian dan membuat perhitungan kepada mereka yang telah menyakiti Kumala.",
-      "releaseInfo": "2024",
-      "imdbRating": 7.3,
       "genres": [
         "Kengerian",
         "Cerita Seru"
@@ -310,6 +279,20 @@
       ]
     },
     {
+      "id": "tt39060117",
+      "type": "movie",
+      "name": "Rumah Singgah",
+      "poster": "https://image.tmdb.org/t/p/w500/m3N5NcK4rE7GOaWAuefr0xbncpX.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/4WkrOK5DkGO0QIdggzejKoBeDOr.jpg",
+      "description": "Karla, a talented young runner diagnosed with bone cancer, receives treatment at a halfway house. There, she learns to accept reality through the support of the residents and bu Andin, while together they realize their ultimate dream.",
+      "releaseInfo": "2026",
+      "imdbRating": 6.2,
+      "genres": [
+        "Drama"
+      ]
+    },
+    {
       "id": "tt2450186",
       "type": "movie",
       "name": "V/H/S/2",
@@ -325,6 +308,141 @@
       ]
     },
     {
+      "id": "tt34268352",
+      "type": "movie",
+      "name": "The Ghost and the Gun",
+      "poster": "https://image.tmdb.org/t/p/w500/z8ibQURkeHIO0KZN8GeKvxN7d0v.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/noDuq333yXzB9TbgIi1Fi7U64nF.jpg",
+      "description": "In 1948 Malaya, WWII vets Iz and Abe face vengeful ex-ally Chin Liu, who betrayed them during the war and now leads terrorists to their village. Haunted by past trauma, Iz must confront both his demons and Chin Liu's deadly advance.",
+      "releaseInfo": "2026",
+      "imdbRating": 4.5,
+      "genres": [
+        "Aksi",
+        "Drama",
+        "Sejarah",
+        "Kejahatan"
+      ]
+    },
+    {
+      "id": "tt31592660",
+      "type": "movie",
+      "name": "Sumala",
+      "poster": "https://image.tmdb.org/t/p/w500/jCOac0WEpCz8KyQYV0MTQ5oSwmf.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/q4sUaE27mE07aGVlM2u9l0TgN4c.jpg",
+      "description": "Tanpa sepengetahuan Soedjiman suaminya, Sulastri melakukan perjanjian dengan iblis supaya ia bisa memiliki anak. Ia melahirkan anak kembar, Kumala yang bertahan hidup dan Sumala yang meninggal. Kumala tumbuh menjadi anak yang baik hati tapi cacat fisik dan mental. Ia sering mendapat perlakuan buruk dari orang-orang sekitarnya. Suatu hari Sumala datang dari dunia kematian dan membuat perhitungan kepada mereka yang telah menyakiti Kumala.",
+      "releaseInfo": "2024",
+      "imdbRating": 7.3,
+      "genres": [
+        "Kengerian",
+        "Cerita Seru"
+      ]
+    },
+    {
+      "id": "tt0223912",
+      "type": "movie",
+      "name": "Perhitungan Terakhir",
+      "poster": "https://image.tmdb.org/t/p/w500/9bQkUFjNHmk7sAdngchOdZJSPON.jpg",
+      "posterShape": "poster",
+      "description": "A gang of assassins murder Wendy’s husband, Johan, during their honeymoon. Handoko, the gang leader orders his girlfriend, Hany, who is actually Windy’s friend, to capture her. Later, we see Windy becoming a disciple of Harun the cleric, who is also her father’s teacher. After the tutelage, Windy returns to find her husband’s murderer. She disguises as a taxi driver and helps the police arrest many criminals. Hany, who is actually a police undercover in Handoko’s gang, shows up once again. Both infiltrate Handoko’s headquarters but are captured. When they finally escape, they release Handoko’s prisoners.",
+      "releaseInfo": "1982",
+      "imdbRating": 5,
+      "genres": [
+        "Aksi"
+      ]
+    },
+    {
+      "id": "tt38221401",
+      "type": "movie",
+      "name": "Ikatan Darah",
+      "poster": "https://image.tmdb.org/t/p/w500/lF9amilOGIudUIq6NgDnz2YrPPa.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/j5L5e211nYRd8DiLNDXbeGUsx7D.jpg",
+      "description": "A former martial arts athlete must face a network of loan sharks to save her younger brother, who is trapped in online gambling debt and risking their family’s safety.",
+      "releaseInfo": "2026",
+      "imdbRating": 7.2,
+      "genres": [
+        "Aksi",
+        "Kejahatan",
+        "Cerita Seru"
+      ]
+    },
+    {
+      "id": "tt16915972",
+      "type": "movie",
+      "name": "Pengabdi Setan 2: Communion",
+      "poster": "https://image.tmdb.org/t/p/w500/zzpxuEXS1azwhqfvtacLtScixbS.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/jZXI5WdFkYDfDNBZsy8PFqp03vP.jpg",
+      "description": "Beberapa tahun setelah berhasil menyelamatkan diri dari kejadian mengerikan yang membuat mereka kehilangan ibu dan si bungsu Ian, Rini dan adik-adiknya, Toni dan Bondi, serta Bapak tinggal di rumah susun karena percaya tinggal di rumah susun aman jika terjadi sesuatu karena ada banyak orang. Namun, mereka segera menyadari bahwa tinggal bersama banyak orang mungkin juga sangat berbahaya, jika mereka tidak sangat mengenali siapa saja yang menjadi tetangga mereka. Pada sebuah malam penuh teror, Rini dan Keluarganya harus kembali menyelamatkan diri. Tapi kali ini, mungkin sudah terlambat untuk lari.",
+      "releaseInfo": "2022",
+      "imdbRating": 7,
+      "genres": [
+        "Kengerian",
+        "Misteri"
+      ]
+    },
+    {
+      "id": "tt35668447",
+      "type": "movie",
+      "name": "Lupa Daratan",
+      "poster": "https://image.tmdb.org/t/p/w500/gVufCABbj6NqBYyLaw6eptem28e.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/kMGZK18hxu8y2HeNRvF94pkdefq.jpg",
+      "description": "Tepat saat seorang aktor ternama mendapatkan peran bergengsi, kemampuan aktingnya hilang secara misterius, sehingga memicu pencarian jati diri di tengah tekanan publik.",
+      "releaseInfo": "2025",
+      "imdbRating": 6.6,
+      "genres": [
+        "Drama",
+        "Komedi"
+      ]
+    },
+    {
+      "id": "tt9000302",
+      "type": "movie",
+      "name": "Perempuan Tanah Jahanam",
+      "poster": "https://image.tmdb.org/t/p/w500/tAYHRuKxNa4arD32YTmDT1j46Mi.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/4JOCooFc5M8w4EoSn3o8hZcKdyO.jpg",
+      "description": "Seorang operator pintu tol pergi ke kampung leluhurnya dengan harapan mendapatkan harta warisan, hingga akhirnya ia menemukan fakta yang meresahkan tentang masa lalunya.",
+      "releaseInfo": "2019",
+      "imdbRating": 6.7,
+      "genres": [
+        "Kengerian",
+        "Misteri"
+      ]
+    },
+    {
+      "id": "tt27246088",
+      "type": "movie",
+      "name": "Hamka: Awal Mula Vol. 3",
+      "poster": "https://image.tmdb.org/t/p/w500/qj8Z3NALhDKQFvLIuawOFbb9YGs.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/xxcARyeROB3r4W79Nd9ODicEZoD.jpg",
+      "description": "Set against the backdrop of West Sumatra, a passionate young rebel clashes with his strict scholar father, prompting a self-funded pilgrimage to Mecca where he discovers his destiny to reform Indonesian Islam and finds the love of his life.",
+      "releaseInfo": "2026",
+      "imdbRating": 8.7,
+      "genres": [
+        "Drama",
+        "Sejarah"
+      ]
+    },
+    {
+      "id": "tt39073337",
+      "type": "movie",
+      "name": "Laut Bercerita",
+      "poster": "https://image.tmdb.org/t/p/w500/8FqJSSMPaKJzqq2VVxVmdHUozLY.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/dibjzvhuz4FiF0Af9BkcMDHRSCD.jpg",
+      "description": "Set during the volatile final months of Indonesia's New Order regime, the narrative chronicles a young student activist's perilous commitment to pro-democracy underground movements and his family's subsequent, grueling quest for justice following his forced disappearance.",
+      "releaseInfo": "2026",
+      "imdbRating": 8,
+      "genres": [
+        "Drama"
+      ]
+    },
+    {
       "id": "tt39018552",
       "type": "movie",
       "name": "Alas Roban",
@@ -336,6 +454,103 @@
       "imdbRating": 4.9,
       "genres": [
         "Drama",
+        "Kengerian",
+        "Misteri"
+      ]
+    },
+    {
+      "id": "tt33479839",
+      "type": "movie",
+      "name": "Pengepungan di Bukit Duri",
+      "poster": "https://image.tmdb.org/t/p/w500/tx2toda5HijndqRZXDuoGkSud8L.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/dcpXPUVEqiuYclsnael3bJjos4B.jpg",
+      "description": "Edwin berjanji pada kakaknya sebelum meninggal untuk menemukan anak kakaknya yang hilang. Pencarian Edwin membawanya menjadi guru di SMA Duri, sekolah untuk anak-anak bermasalah. Di sana, Edwin menghadapi murid-murid paling beringas sambil mencari keponakannya. Ketika akhirnya ia menemukan sang keponakan, kerusuhan pecah di seluruh kota dan mereka terjebak di sekolah, melawan anak-anak brutal yang kini mengincar nyawa mereka.",
+      "releaseInfo": "2025",
+      "imdbRating": 7.2,
+      "genres": [
+        "Aksi",
+        "Kejahatan",
+        "Cerita Seru"
+      ]
+    },
+    {
+      "id": "tt5147214",
+      "type": "movie",
+      "name": "Headshot",
+      "poster": "https://image.tmdb.org/t/p/w500/4990rVpTAWkXAHtOs5Nrvc1BtUy.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/sEyYwNHJ6AO1Wnh0JuRTBmlZ8No.jpg",
+      "description": "Pemuda misterius bangun tersentak dari keadaan koma selama berbulan-bulan, dirawat hingga pulih oleh seorang murid kedokteran bernama Ailin ketika ditemukan sekarat dengan sebuah luka tembakan di kepala. Seperti sebuah kelahiran baru dan, menyadari pemuda ini telah kehilangan ingatan dan indentitas dirinya, Ailin menamakan pemuda tersebut Ishmael.",
+      "releaseInfo": "2016",
+      "imdbRating": 6.4,
+      "genres": [
+        "Aksi",
+        "Cerita Seru",
+        "Drama"
+      ]
+    },
+    {
+      "id": "tt1928340",
+      "type": "movie",
+      "name": "After the Dark",
+      "poster": "https://image.tmdb.org/t/p/w500/mTSBjTriWuvYp27dsTWF9hs25HB.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/4BXGXTcfQ8n5PTX0YL0UDWQSdNC.jpg",
+      "description": "At an international school in Jakarta, a philosophy teacher challenges his class of twenty graduating seniors to choose which ten of them would take shelter underground and reboot the human race in the event of a nuclear apocalypse.",
+      "releaseInfo": "2013",
+      "imdbRating": 6,
+      "genres": [
+        "Drama",
+        "Fantasi",
+        "Cerita Fiksi",
+        "Cerita Seru"
+      ]
+    },
+    {
+      "id": "tt39292550",
+      "type": "movie",
+      "name": "Tunggu Aku Sukses Nanti",
+      "poster": "https://image.tmdb.org/t/p/w500/jtU7WqfnpWGkjTvzJyZD2H6jSp1.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/7XtpDvL2WJOwvVsYIvslL9Y9TBF.jpg",
+      "description": "Facing constant ridicule from his successful relatives every Eid, an unemployed man desperately races to secure a job before the 2026 family gathering to save his dignity and support his struggling family.",
+      "releaseInfo": "2026",
+      "imdbRating": 5.9,
+      "genres": [
+        "Komedi",
+        "Drama"
+      ]
+    },
+    {
+      "id": "tt39059815",
+      "type": "movie",
+      "name": "Badut Gendong",
+      "poster": "https://image.tmdb.org/t/p/w500/kIAltyOVZFIRFFFgBUBABb0HyF7.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/aVnrli2pknnbAeGhsjhLBWc5yCL.jpg",
+      "description": "After losing his wife and unborn child to gang violence, a grieving clown returns to his village with her body, only to become entangled in a conflict with a ruthless developer and a sinister ritual that unleashes dark forces.",
+      "releaseInfo": "2026",
+      "imdbRating": 7.8,
+      "genres": [
+        "Aksi",
+        "Drama",
+        "Kengerian",
+        "Fantasi",
+        "Cerita Seru"
+      ]
+    },
+    {
+      "id": "tt39073191",
+      "type": "movie",
+      "name": "402 Rumah Sakit Angker Korea",
+      "poster": "https://image.tmdb.org/t/p/w500/9dDkd44FlBpiWimkaf8boZgFLkU.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/sZ76qQnGC2jkNV5NV6hAvq8CPj7.jpg",
+      "description": "Demi mendapatkan 3 Juta Penonton, content creator yang dikenal dengan nama Para Pencari Hantu, memilih untuk melakukan live streaming di sebuah rumah sakit paling angker di Korea Selatan. Juna (Arbani Yasiz), Adit (Saputra Kori), Bara (Elang El Gibran), Arum (Diandra Agatha), Yuri (Lea Ciarachel), Tyas (Aylena Fusil), dan Daeho (Jang Han Sol), bukan hanya akan mendapatkan content yang menarik banyak penonton, mereka juga mendapatkan pengalaman paling mengerikan, mencekam bahkan mematikan yang tak pernah mereka bisa bayangkan sebelumnya.",
+      "releaseInfo": "2026",
+      "imdbRating": 4.7,
+      "genres": [
         "Kengerian",
         "Misteri"
       ]
@@ -358,36 +573,6 @@
       ]
     },
     {
-      "id": "tt39073191",
-      "type": "movie",
-      "name": "402 Rumah Sakit Angker Korea",
-      "poster": "https://image.tmdb.org/t/p/w500/9dDkd44FlBpiWimkaf8boZgFLkU.jpg",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/sZ76qQnGC2jkNV5NV6hAvq8CPj7.jpg",
-      "description": "Demi mendapatkan 3 Juta Penonton, content creator yang dikenal dengan nama Para Pencari Hantu, memilih untuk melakukan live streaming di sebuah rumah sakit paling angker di Korea Selatan. Juna (Arbani Yasiz), Adit (Saputra Kori), Bara (Elang El Gibran), Arum (Diandra Agatha), Yuri (Lea Ciarachel), Tyas (Aylena Fusil), dan Daeho (Jang Han Sol), bukan hanya akan mendapatkan content yang menarik banyak penonton, mereka juga mendapatkan pengalaman paling mengerikan, mencekam bahkan mematikan yang tak pernah mereka bisa bayangkan sebelumnya.",
-      "releaseInfo": "2026",
-      "imdbRating": 4.7,
-      "genres": [
-        "Kengerian",
-        "Misteri"
-      ]
-    },
-    {
-      "id": "tt16915972",
-      "type": "movie",
-      "name": "Pengabdi Setan 2: Communion",
-      "poster": "https://image.tmdb.org/t/p/w500/zzpxuEXS1azwhqfvtacLtScixbS.jpg",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/jZXI5WdFkYDfDNBZsy8PFqp03vP.jpg",
-      "description": "Beberapa tahun setelah berhasil menyelamatkan diri dari kejadian mengerikan yang membuat mereka kehilangan ibu dan si bungsu Ian, Rini dan adik-adiknya, Toni dan Bondi, serta Bapak tinggal di rumah susun karena percaya tinggal di rumah susun aman jika terjadi sesuatu karena ada banyak orang. Namun, mereka segera menyadari bahwa tinggal bersama banyak orang mungkin juga sangat berbahaya, jika mereka tidak sangat mengenali siapa saja yang menjadi tetangga mereka. Pada sebuah malam penuh teror, Rini dan Keluarganya harus kembali menyelamatkan diri. Tapi kali ini, mungkin sudah terlambat untuk lari.",
-      "releaseInfo": "2022",
-      "imdbRating": 7,
-      "genres": [
-        "Kengerian",
-        "Misteri"
-      ]
-    },
-    {
       "id": "tt39400218",
       "type": "movie",
       "name": "Cerita Lila",
@@ -402,165 +587,17 @@
       ]
     },
     {
-      "id": "tt1928340",
+      "id": "tt38865049",
       "type": "movie",
-      "name": "After the Dark",
-      "poster": "https://image.tmdb.org/t/p/w500/mTSBjTriWuvYp27dsTWF9hs25HB.jpg",
+      "name": "Warkop DKI: ViRaLiN dOoOoNg..!!",
+      "poster": "https://image.tmdb.org/t/p/w500/w9B66TqXL0WGw2roQOk3ohxJQWM.jpg",
       "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/4BXGXTcfQ8n5PTX0YL0UDWQSdNC.jpg",
-      "description": "At an international school in Jakarta, a philosophy teacher challenges his class of twenty graduating seniors to choose which ten of them would take shelter underground and reboot the human race in the event of a nuclear apocalypse.",
-      "releaseInfo": "2013",
-      "imdbRating": 6,
-      "genres": [
-        "Drama",
-        "Fantasi",
-        "Cerita Fiksi",
-        "Cerita Seru"
-      ]
-    },
-    {
-      "id": "tt32351597",
-      "type": "movie",
-      "name": "Agak Laen: Menyala Pantiku!",
-      "poster": "https://image.tmdb.org/t/p/w500/2Jzfr9XdJ7o3TWecHUMOWoFGUXg.jpg",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/AvYsEYnj8h0495UhBYEXqK7hkFo.jpg",
-      "description": "After repeatedly failing their missions, Detectives Bene, Boris, Jegel, and Oki are given one last chance: to go undercover in a nursing home in search of a fugitive wanted for the murder of the mayor’s child.",
-      "releaseInfo": "2025",
-      "imdbRating": 8.3,
-      "genres": [
-        "Komedi",
-        "Kejahatan",
-        "Drama",
-        "Misteri"
-      ]
-    },
-    {
-      "id": "tt5147214",
-      "type": "movie",
-      "name": "Headshot",
-      "poster": "https://image.tmdb.org/t/p/w500/4990rVpTAWkXAHtOs5Nrvc1BtUy.jpg",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/sEyYwNHJ6AO1Wnh0JuRTBmlZ8No.jpg",
-      "description": "Pemuda misterius bangun tersentak dari keadaan koma selama berbulan-bulan, dirawat hingga pulih oleh seorang murid kedokteran bernama Ailin ketika ditemukan sekarat dengan sebuah luka tembakan di kepala. Seperti sebuah kelahiran baru dan, menyadari pemuda ini telah kehilangan ingatan dan indentitas dirinya, Ailin menamakan pemuda tersebut Ishmael.",
-      "releaseInfo": "2016",
-      "imdbRating": 6.4,
-      "genres": [
-        "Aksi",
-        "Cerita Seru",
-        "Drama"
-      ]
-    },
-    {
-      "id": "tt34268352",
-      "type": "movie",
-      "name": "The Ghost and the Gun",
-      "poster": "https://image.tmdb.org/t/p/w500/z8ibQURkeHIO0KZN8GeKvxN7d0v.jpg",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/noDuq333yXzB9TbgIi1Fi7U64nF.jpg",
-      "description": "In 1948 Malaya, WWII vets Iz and Abe face vengeful ex-ally Chin Liu, who betrayed them during the war and now leads terrorists to their village. Haunted by past trauma, Iz must confront both his demons and Chin Liu's deadly advance.",
+      "background": "https://image.tmdb.org/t/p/w780/dyBfej8BJJe2XHWGnYCmHNA9uyi.jpg",
+      "description": "Three best friends, Dono, Kasino, and Indro, want to get quickly rich by becoming content creators. After numerous failed attempts, they try making a horror-drama video in a remote village. However, their fake plan turns into reality when they are actually haunted by vengeful spirits. To survive, they must uncover the spirits' tragic pasts and help them get justice. Although their horror project fails, their hilarious failed videos make them viral and famous.",
       "releaseInfo": "2026",
-      "imdbRating": 4.5,
+      "imdbRating": 5.3,
       "genres": [
-        "Aksi",
-        "Drama",
-        "Sejarah",
-        "Kejahatan"
-      ]
-    },
-    {
-      "id": "tt27246088",
-      "type": "movie",
-      "name": "Hamka: Awal Mula Vol. 3",
-      "poster": "https://image.tmdb.org/t/p/w500/qj8Z3NALhDKQFvLIuawOFbb9YGs.jpg",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/xxcARyeROB3r4W79Nd9ODicEZoD.jpg",
-      "description": "Set against the backdrop of West Sumatra, a passionate young rebel clashes with his strict scholar father, prompting a self-funded pilgrimage to Mecca where he discovers his destiny to reform Indonesian Islam and finds the love of his life.",
-      "releaseInfo": "2026",
-      "imdbRating": 8.7,
-      "genres": [
-        "Drama",
-        "Sejarah"
-      ]
-    },
-    {
-      "id": "tt9000302",
-      "type": "movie",
-      "name": "Perempuan Tanah Jahanam",
-      "poster": "https://image.tmdb.org/t/p/w500/tAYHRuKxNa4arD32YTmDT1j46Mi.jpg",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/4JOCooFc5M8w4EoSn3o8hZcKdyO.jpg",
-      "description": "Seorang operator pintu tol pergi ke kampung leluhurnya dengan harapan mendapatkan harta warisan, hingga akhirnya ia menemukan fakta yang meresahkan tentang masa lalunya.",
-      "releaseInfo": "2019",
-      "imdbRating": 6.7,
-      "genres": [
-        "Kengerian",
-        "Misteri"
-      ]
-    },
-    {
-      "id": "tt39059815",
-      "type": "movie",
-      "name": "Badut Gendong",
-      "poster": "https://image.tmdb.org/t/p/w500/kIAltyOVZFIRFFFgBUBABb0HyF7.jpg",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/aVnrli2pknnbAeGhsjhLBWc5yCL.jpg",
-      "description": "After losing his wife and unborn child to gang violence, a grieving clown returns to his village with her body, only to become entangled in a conflict with a ruthless developer and a sinister ritual that unleashes dark forces.",
-      "releaseInfo": "2026",
-      "imdbRating": 7.8,
-      "genres": [
-        "Aksi",
-        "Drama",
-        "Kengerian",
-        "Fantasi",
-        "Cerita Seru"
-      ]
-    },
-    {
-      "id": "tt32915470",
-      "type": "movie",
-      "name": "Norma: Antara Mertua dan Menantu",
-      "poster": "https://image.tmdb.org/t/p/w500/oEWtL2Rr5AuufFq57BjB7YZvLKv.jpg",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/ngAmo1lK9KUewNbeqNR2itDkV84.jpg",
-      "description": "Norma yang baru menikah berharap pernikahannya bahagia, tanpa mengetahui bahwa suaminya diam-diam berselingkuh dengan ibunya.",
-      "releaseInfo": "2025",
-      "imdbRating": 6.8,
-      "genres": [
-        "Drama",
-        "Percintaan"
-      ]
-    },
-    {
-      "id": "tt33479839",
-      "type": "movie",
-      "name": "Pengepungan di Bukit Duri",
-      "poster": "https://image.tmdb.org/t/p/w500/tx2toda5HijndqRZXDuoGkSud8L.jpg",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/dcpXPUVEqiuYclsnael3bJjos4B.jpg",
-      "description": "Edwin berjanji pada kakaknya sebelum meninggal untuk menemukan anak kakaknya yang hilang. Pencarian Edwin membawanya menjadi guru di SMA Duri, sekolah untuk anak-anak bermasalah. Di sana, Edwin menghadapi murid-murid paling beringas sambil mencari keponakannya. Ketika akhirnya ia menemukan sang keponakan, kerusuhan pecah di seluruh kota dan mereka terjebak di sekolah, melawan anak-anak brutal yang kini mengincar nyawa mereka.",
-      "releaseInfo": "2025",
-      "imdbRating": 7.2,
-      "genres": [
-        "Aksi",
-        "Kejahatan",
-        "Cerita Seru"
-      ]
-    },
-    {
-      "id": "tt34548722",
-      "type": "movie",
-      "name": "Sore: Istri Dari Masa Depan",
-      "poster": "https://image.tmdb.org/t/p/w500/u4pNXPmBuYeTtksakUCZgJ1zpSB.jpg",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/qSn03vfLRhsaje74b6B2d3vZEcU.jpg",
-      "description": "A young man living alone in Croatia encounters a woman who claims to be his wife from the future, sent on a mission to help him correct his bad habits and improve his lifestyle.",
-      "releaseInfo": "2025",
-      "imdbRating": 7.5,
-      "genres": [
-        "Fantasi",
-        "Percintaan",
-        "Drama"
+        "Komedi"
       ]
     },
     {
@@ -576,38 +613,6 @@
       "genres": [
         "Drama",
         "Percintaan"
-      ]
-    },
-    {
-      "id": "tt39292550",
-      "type": "movie",
-      "name": "Tunggu Aku Sukses Nanti",
-      "poster": "https://image.tmdb.org/t/p/w500/jtU7WqfnpWGkjTvzJyZD2H6jSp1.jpg",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/7XtpDvL2WJOwvVsYIvslL9Y9TBF.jpg",
-      "description": "Facing constant ridicule from his successful relatives every Eid, an unemployed man desperately races to secure a job before the 2026 family gathering to save his dignity and support his struggling family.",
-      "releaseInfo": "2026",
-      "imdbRating": 5.9,
-      "genres": [
-        "Komedi",
-        "Drama"
-      ]
-    },
-    {
-      "id": "tt38221031",
-      "type": "movie",
-      "name": "Sekawan Limo 2: Gunung Klawih",
-      "poster": "https://image.tmdb.org/t/p/w500/pQfM9snJ9EZGmkNf0CR2Mhqugz6.jpg",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/w0HQPkEI8nD4oaTIcTyaRKvghs0.jpg",
-      "description": "Three years after climbing Mount Madyopuro, Andrew and his friends reunite when an occult ritual threatens his family and draws them to Mount Klawih.",
-      "releaseInfo": "2026",
-      "imdbRating": 6.6,
-      "genres": [
-        "Petualangan",
-        "Komedi",
-        "Fantasi",
-        "Kengerian"
       ]
     },
     {
@@ -629,17 +634,34 @@
       ]
     },
     {
-      "id": "tt39073337",
+      "id": "tt34548722",
       "type": "movie",
-      "name": "Laut Bercerita",
-      "poster": "https://image.tmdb.org/t/p/w500/8FqJSSMPaKJzqq2VVxVmdHUozLY.jpg",
+      "name": "Sore: Istri Dari Masa Depan",
+      "poster": "https://image.tmdb.org/t/p/w500/u4pNXPmBuYeTtksakUCZgJ1zpSB.jpg",
       "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/dibjzvhuz4FiF0Af9BkcMDHRSCD.jpg",
-      "description": "Set during the volatile final months of Indonesia's New Order regime, the narrative chronicles a young student activist's perilous commitment to pro-democracy underground movements and his family's subsequent, grueling quest for justice following his forced disappearance.",
-      "releaseInfo": "2026",
-      "imdbRating": 8,
+      "background": "https://image.tmdb.org/t/p/w780/qSn03vfLRhsaje74b6B2d3vZEcU.jpg",
+      "description": "A young man living alone in Croatia encounters a woman who claims to be his wife from the future, sent on a mission to help him correct his bad habits and improve his lifestyle.",
+      "releaseInfo": "2025",
+      "imdbRating": 7.5,
       "genres": [
+        "Fantasi",
+        "Percintaan",
         "Drama"
+      ]
+    },
+    {
+      "id": "tt0094297",
+      "type": "movie",
+      "name": "Jaka Sembung & Bergola Ijo",
+      "poster": "https://image.tmdb.org/t/p/w500/yGd1dMiVCRMUXsca3ySC0N201du.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/46jjm4a6l4qRsZMQ97M13XZqkNU.jpg",
+      "description": "Balung Wesi was defeated in battle and is seeking revenge on Ki Sapu Angin, the teacher of Jaka Sembung, The Warrior. In mobilizing power to fight the Dutch, The Warrior makes the acquaintance of Bajing Ireng (Black Ninja).",
+      "releaseInfo": "1985",
+      "imdbRating": 6.2,
+      "genres": [
+        "Aksi",
+        "Fantasi"
       ]
     },
     {
@@ -658,64 +680,35 @@
       ]
     },
     {
-      "id": "tt27004148",
+      "id": "tt32351597",
       "type": "movie",
-      "name": "Siksa Kubur",
-      "poster": "https://image.tmdb.org/t/p/w500/aBNkuQxJuWiaMjgXfyoVCJC9Blc.jpg",
+      "name": "Agak Laen: Menyala Pantiku!",
+      "poster": "https://image.tmdb.org/t/p/w500/2Jzfr9XdJ7o3TWecHUMOWoFGUXg.jpg",
       "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/fTDCrqJ9uxXHP4F6gY9SUWN6Xsa.jpg",
-      "description": "Setelah kedua orang tuanya jadi korban bom bunuh diri Sita jadi tidak percaya agama. Sejak saat itu tujuan hidup Sita hanya satu: mencari orang yang paling berdosa dan ketika orang itu meninggal Sita ingin ikut masuk ke dalam kuburannya untuk membuktikan bahwa siksa kubur tidak ada dan agama tidak nyata. Namun, tentunya ada konsekuensi yang mengerikan bagi mereka yang tak percaya.",
-      "releaseInfo": "2024",
-      "imdbRating": 6.5,
+      "background": "https://image.tmdb.org/t/p/w780/AvYsEYnj8h0495UhBYEXqK7hkFo.jpg",
+      "description": "After repeatedly failing their missions, Detectives Bene, Boris, Jegel, and Oki are given one last chance: to go undercover in a nursing home in search of a fugitive wanted for the murder of the mayor’s child.",
+      "releaseInfo": "2025",
+      "imdbRating": 8.3,
       "genres": [
-        "Kengerian"
+        "Komedi",
+        "Kejahatan",
+        "Drama",
+        "Misteri"
       ]
     },
     {
-      "id": "tt38865049",
+      "id": "tt32915470",
       "type": "movie",
-      "name": "Warkop DKI: ViRaLiN dOoOoNg..!!",
-      "poster": "https://image.tmdb.org/t/p/w500/w9B66TqXL0WGw2roQOk3ohxJQWM.jpg",
+      "name": "Norma: Antara Mertua dan Menantu",
+      "poster": "https://image.tmdb.org/t/p/w500/oEWtL2Rr5AuufFq57BjB7YZvLKv.jpg",
       "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/dyBfej8BJJe2XHWGnYCmHNA9uyi.jpg",
-      "description": "Three best friends, Dono, Kasino, and Indro, want to get quickly rich by becoming content creators. After numerous failed attempts, they try making a horror-drama video in a remote village. However, their fake plan turns into reality when they are actually haunted by vengeful spirits. To survive, they must uncover the spirits' tragic pasts and help them get justice. Although their horror project fails, their hilarious failed videos make them viral and famous.",
-      "releaseInfo": "2026",
-      "imdbRating": 5.3,
-      "genres": [
-        "Komedi"
-      ]
-    },
-    {
-      "id": "tt27411060",
-      "type": "movie",
-      "name": "Suzzanna: Santet Dosa di Atas Dosa",
-      "poster": "https://image.tmdb.org/t/p/w500/aNRfWMwoCbOEr78q0rR6YJw949m.jpg",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/x1xLzh1w9wn9lq5KCzlrxIQWzS0.jpg",
-      "description": "Suzzanna is determined to exact revenge on Bisman, the cruel village ruler who killed her father with black magic. To achieve this, she learns black magic, but realizes Bisman's power is immense. In the midst of her efforts, Suzzanna falls in love with Pramuja, a religious man who doesn't know her secret, forcing her to choose between pursuing her revenge or sacrificing him for love.",
-      "releaseInfo": "2026",
-      "imdbRating": 6.2,
+      "background": "https://image.tmdb.org/t/p/w780/ngAmo1lK9KUewNbeqNR2itDkV84.jpg",
+      "description": "Norma yang baru menikah berharap pernikahannya bahagia, tanpa mengetahui bahwa suaminya diam-diam berselingkuh dengan ibunya.",
+      "releaseInfo": "2025",
+      "imdbRating": 6.8,
       "genres": [
         "Drama",
-        "Kengerian",
-        "Fantasi",
-        "Cerita Seru"
-      ]
-    },
-    {
-      "id": "tt39736467",
-      "type": "movie",
-      "name": "Petaka Gunung Welirang",
-      "poster": "https://image.tmdb.org/t/p/w500/5xGB0dyoA0hpa0WtrKnqmMXvU5c.jpg",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/AfCRseDQhLTu4Ji0FsaKYaiHsKj.jpg",
-      "description": "Five friends camp on Mount Welirang. On their way to the summit, they encounter a Queen and her royal troops. What mysteries lie hidden within Mount Welirang?",
-      "releaseInfo": "2026",
-      "imdbRating": 3.8,
-      "genres": [
-        "Petualangan",
-        "Kengerian",
-        "Misteri"
+        "Percintaan"
       ]
     },
     {
@@ -737,66 +730,18 @@
       ]
     },
     {
-      "id": "tt35668447",
+      "id": "tt0274877",
       "type": "movie",
-      "name": "Lupa Daratan",
-      "poster": "https://image.tmdb.org/t/p/w500/gVufCABbj6NqBYyLaw6eptem28e.jpg",
+      "name": "Serbuan Halilintar",
+      "poster": "https://image.tmdb.org/t/p/w500/5AmbQLGoNNqE3qWyZNwATo8F90l.jpg",
       "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/kMGZK18hxu8y2HeNRvF94pkdefq.jpg",
-      "description": "Tepat saat seorang aktor ternama mendapatkan peran bergengsi, kemampuan aktingnya hilang secara misterius, sehingga memicu pencarian jati diri di tengah tekanan publik.",
-      "releaseInfo": "2025",
-      "imdbRating": 6.6,
-      "genres": [
-        "Drama",
-        "Komedi"
-      ]
-    },
-    {
-      "id": "tt15528292",
-      "type": "movie",
-      "name": "The Big 4",
-      "poster": "https://image.tmdb.org/t/p/w500/8ZnzcjEEQDMCab0DtQphXd6XoLI.jpg",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/ecaB1LUoQE1ylZJVF5KLRTkewt8.jpg",
-      "description": "Seorang detektif wanita bekerja sama dengan empat pembunuh bayaran untuk menyelidiki pembunuhan ayahnya.",
-      "releaseInfo": "2022",
-      "imdbRating": 6.8,
-      "genres": [
-        "Aksi",
-        "Komedi",
-        "Kejahatan",
-        "Cerita Seru"
-      ]
-    },
-    {
-      "id": "tt38201949",
-      "type": "movie",
-      "name": "Operasi Pesta Copet",
-      "poster": "https://image.tmdb.org/t/p/w500/q6jhaPlAnzNFuvPDbDXBDbavIXE.jpg",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/zj0UjmCotGH7BnMRbKEr5ZxQUZE.jpg",
-      "description": "In a desperate act to get quick money, Ijal and friends embark on a high-stakes operation: pickpocketing at Indonesia's biggest music festival, Pestapora.",
-      "releaseInfo": "2026",
-      "imdbRating": 7,
-      "genres": [
-        "Komedi",
-        "Kejahatan",
-        "Musik"
-      ]
-    },
-    {
-      "id": "tt27641085",
-      "type": "movie",
-      "name": "Sijjin",
-      "poster": "https://image.tmdb.org/t/p/w500/6lLfy2AlvFkmixgLEyAxPAyjVfn.jpg",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/91YPiJcY7q8wwtk958TwlZka3hD.jpg",
-      "description": "Irma falls in love with Galang, her cousin who already has a wife and children. Irma is very obsessed and wants to be the only woman in Galang's life. Irma comes to the shaman to send black magic to Galang's wife. Since then terror and mystical disturbances, possession and death have occurred in Galang's house. However, the threat also targeted Irma herself.",
-      "releaseInfo": "2023",
-      "imdbRating": 5.5,
+      "background": "https://image.tmdb.org/t/p/w780/l2zi3KBg3CvAj1sWAUV5dR7EqyR.jpg",
+      "description": "Special Silencers are large red pills, obtained from a forest dwelling mystic, which aid in meditation. However, if used by the untrained they cause a huge tree to grow in the stomach, and burst its way through the skin.",
+      "releaseInfo": "1982",
+      "imdbRating": 6.2,
       "genres": [
         "Kengerian",
-        "Cerita Seru"
+        "Aksi"
       ]
     },
     {
@@ -816,89 +761,61 @@
       ]
     },
     {
-      "id": "tt39307081",
+      "id": "tt39736467",
       "type": "movie",
-      "name": "Jangan Buang Ibu",
-      "poster": "https://image.tmdb.org/t/p/w500/kN0ZKAhZX0yPDyD8jg6cd0QJyKH.jpg",
+      "name": "Petaka Gunung Welirang",
+      "poster": "https://image.tmdb.org/t/p/w500/5xGB0dyoA0hpa0WtrKnqmMXvU5c.jpg",
       "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/sBwhJiHNOssdvQ4BFoAEh0zq9oI.jpg",
-      "description": "A single mother struggles to raise her three children while burdened by debt after her husband abandons the family, straining their relationships as her children try to rebuild their bond with her before it is too late.",
+      "background": "https://image.tmdb.org/t/p/w780/AfCRseDQhLTu4Ji0FsaKYaiHsKj.jpg",
+      "description": "Five friends camp on Mount Welirang. On their way to the summit, they encounter a Queen and her royal troops. What mysteries lie hidden within Mount Welirang?",
       "releaseInfo": "2026",
-      "imdbRating": 6.5,
+      "imdbRating": 3.8,
       "genres": [
-        "Drama",
-        "Keluarga"
-      ]
-    },
-    {
-      "id": "tt34375730",
-      "type": "movie",
-      "name": "Pangku",
-      "poster": "https://image.tmdb.org/t/p/w500/szipx4jA3hHxqMSIinDxeRqil0e.jpg",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/i5J2sqOKvLS3lLVXoQv8xlpUEeQ.jpg",
-      "description": "Sartika, a pregnant young woman, moves away from her city hoping to provide a better future for her child. She meets Maya, a coffee shop owner in Pantura. Maya takes care of Sartika and helps with her deliveries. After Sartika gives birth, Maya manipulates her into working for her as the \"Kopi Pangku\" waitress, a job that requires her to serve coffee on a man's lap, until one day she meets a fish distributor truck driver named Hadi and falls in love. Will she find happiness?",
-      "releaseInfo": "2025",
-      "imdbRating": 8,
-      "genres": [
-        "Drama"
-      ]
-    },
-    {
-      "id": "tt40597162",
-      "type": "movie",
-      "name": "'Ain",
-      "poster": "https://image.tmdb.org/t/p/w500/6KpPmKMrwjJgSVXqCem5X3xWiZe.jpg",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/nqDROnbKp52GQEgqz1B7OTs0bOR.jpg",
-      "description": "Driven by childhood traumas of neglect and severe body image issues, a prominent beauty influencer's obsessive pursuit of online validation triggers a devastating spiritual curse, resulting in a gruesome physical deterioration that challenges her vanity.",
-      "releaseInfo": "2026",
-      "imdbRating": 3.5,
-      "genres": [
-        "Kengerian",
-        "Cerita Seru"
-      ]
-    },
-    {
-      "id": "tt39240255",
-      "type": "movie",
-      "name": "Surat untuk Masa Mudaku",
-      "poster": "https://image.tmdb.org/t/p/w500/xxwgHtSCcUeo21jwui1i2KYKhr9.jpg",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/3RaVf9MWpB74kK8AtPJ7DJmfZNA.jpg",
-      "description": "Di sebuah panti asuhan, seorang remaja pemberontak dan pengurus pendiam tanpa diduga menjadi sahabat, saat mereka berusaha untuk berdamai dengan masa lalu penuh luka.",
-      "releaseInfo": "2026",
-      "imdbRating": 7.9,
-      "genres": [
-        "Drama"
-      ]
-    },
-    {
-      "id": "tt10994712",
-      "type": "movie",
-      "name": "Sri Asih",
-      "poster": "https://image.tmdb.org/t/p/w500/j72XnYtOcQEuJw67SFwrVyX5fbP.jpg",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/atn3cbaqNJl7mw7p9QDiMIfHAK2.jpg",
-      "description": "Alana discover the truth about her origin: she’s not an ordinary human being. She may be the gift for humanity and become its protector as Sri Asih. Or a destruction, if she can’t control her anger.",
-      "releaseInfo": "2022",
-      "imdbRating": 6.5,
-      "genres": [
-        "Aksi",
         "Petualangan",
-        "Cerita Fiksi"
+        "Kengerian",
+        "Misteri"
       ]
     },
     {
-      "id": "tt34749630",
+      "id": "tt27004148",
       "type": "movie",
-      "name": "The Most Beautiful Girl in the World",
-      "poster": "https://image.tmdb.org/t/p/w500/iIfL2XV0tVZzRezrYok5YTQt51K.jpg",
+      "name": "Siksa Kubur",
+      "poster": "https://image.tmdb.org/t/p/w500/aBNkuQxJuWiaMjgXfyoVCJC9Blc.jpg",
       "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/wVLPPX2DXQmfkzDe6MOsJJfbKEX.jpg",
-      "description": "Demi warisan, seorang pria mata keranjang membuat acara perjodohan untuk memenuhi permintaan terakhir ayahnya yang ingin putranya itu menikahi gadis tercantik di dunia.",
-      "releaseInfo": "2025",
-      "imdbRating": 6.6,
+      "background": "https://image.tmdb.org/t/p/w780/fTDCrqJ9uxXHP4F6gY9SUWN6Xsa.jpg",
+      "description": "Setelah kedua orang tuanya jadi korban bom bunuh diri Sita jadi tidak percaya agama. Sejak saat itu tujuan hidup Sita hanya satu: mencari orang yang paling berdosa dan ketika orang itu meninggal Sita ingin ikut masuk ke dalam kuburannya untuk membuktikan bahwa siksa kubur tidak ada dan agama tidak nyata. Namun, tentunya ada konsekuensi yang mengerikan bagi mereka yang tak percaya.",
+      "releaseInfo": "2024",
+      "imdbRating": 6.5,
+      "genres": [
+        "Kengerian"
+      ]
+    },
+    {
+      "id": "tt41423961",
+      "type": "movie",
+      "name": "Gudang Merica",
+      "poster": "https://image.tmdb.org/t/p/w500/7D4ld7dWULF54XidAIMZ3PNu1dP.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/ymyCANhZD7Bhuvbc2KQeB3sEqwI.jpg",
+      "description": "Belum diketahui.",
+      "releaseInfo": "2026",
+      "imdbRating": 5.8,
+      "genres": [
+        "Komedi",
+        "Kengerian",
+        "Misteri"
+      ]
+    },
+    {
+      "id": "tt42153583",
+      "type": "movie",
+      "name": "People Pleaser: Si Paling Gak Enakan",
+      "poster": "https://image.tmdb.org/t/p/w500/j2oxt48zdUPbJdnoiCTCOURIj22.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/3h44QTvgxypvyBuO38cfGvZDgpG.jpg",
+      "description": "Karina is a young woman who always puts others first and finds it difficult to say \"no.\" This habit leaves her exhausted and causes her to sacrifice her own dreams.",
+      "releaseInfo": "2026",
+      "imdbRating": 7.3,
       "genres": [
         "Komedi",
         "Drama",
@@ -920,17 +837,96 @@
       ]
     },
     {
-      "id": "tt37970255",
+      "id": "tt39213727",
       "type": "movie",
-      "name": "Maryam: Janji dan Jiwa yang Terikat",
-      "poster": "https://image.tmdb.org/t/p/w500/uznJ8CF53TAYHS6zIYCmxdH4sSJ.jpg",
+      "name": "Semua Akan Baik-Baik Saja",
+      "poster": "https://image.tmdb.org/t/p/w500/wWM8EqNeEfIVnqfQ3FLTYbTZO1K.jpg",
       "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/7Nl3vPGCDSHSDhWCOGB4J2zmcfy.jpg",
-      "description": "Since birth, Maryam's life has never been free from terror and the shadow of a genie. Until finally she received a mysterious letter that always appeared in front of her, the letter always appeared even though it had been thrown away, torn apart, even burned. She knew there was something invisible following her. The figure promised her not to leave her, clinging to her every step, whispering in a voice only she could hear. The more Maryam tried to run, the stronger the bonds held her back. Until slowly, she wasn't sure anymore... was she still living as herself, or did she belong to that figure forever?",
-      "releaseInfo": "2025",
-      "imdbRating": 4.6,
+      "background": "https://image.tmdb.org/t/p/w780/fZO7SGfX4mraJdMxrB7O8XYXGPU.jpg",
+      "description": "After their mother Mentari passes away, a group of estranged siblings must move in with their older brother Langit, forcing them to confront their personal struggles and heal old wounds to rediscover the true meaning of family.",
+      "releaseInfo": "2026",
+      "imdbRating": 7.2,
       "genres": [
+        "Drama",
+        "Komedi"
+      ]
+    },
+    {
+      "id": "tt38221031",
+      "type": "movie",
+      "name": "Sekawan Limo 2: Gunung Klawih",
+      "poster": "https://image.tmdb.org/t/p/w500/pQfM9snJ9EZGmkNf0CR2Mhqugz6.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/w0HQPkEI8nD4oaTIcTyaRKvghs0.jpg",
+      "description": "Three years after climbing Mount Madyopuro, Andrew and his friends reunite when an occult ritual threatens his family and draws them to Mount Klawih.",
+      "releaseInfo": "2026",
+      "imdbRating": 6.6,
+      "genres": [
+        "Petualangan",
+        "Komedi",
+        "Fantasi",
         "Kengerian"
+      ]
+    },
+    {
+      "id": "tt34749630",
+      "type": "movie",
+      "name": "The Most Beautiful Girl in the World",
+      "poster": "https://image.tmdb.org/t/p/w500/iIfL2XV0tVZzRezrYok5YTQt51K.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/wVLPPX2DXQmfkzDe6MOsJJfbKEX.jpg",
+      "description": "Demi warisan, seorang pria mata keranjang membuat acara perjodohan untuk memenuhi permintaan terakhir ayahnya yang ingin putranya itu menikahi gadis tercantik di dunia.",
+      "releaseInfo": "2025",
+      "imdbRating": 6.6,
+      "genres": [
+        "Komedi",
+        "Drama",
+        "Percintaan"
+      ]
+    },
+    {
+      "id": "tt38873792",
+      "type": "movie",
+      "name": "Dilan ITB 1997",
+      "poster": "https://image.tmdb.org/t/p/w500/petyKATP9csA38xHWyyJqW1x7Vz.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/r9XPwN4o9uZOEmw46fg6d9OIJQ5.jpg",
+      "description": "Dilan is an ITB student who returned from Cuba in March 1997. In the midst of the heated political situation leading up to the Reformation.",
+      "releaseInfo": "2026",
+      "imdbRating": 5.6,
+      "genres": [
+        "Drama",
+        "Percintaan"
+      ]
+    },
+    {
+      "id": "tt38607663",
+      "type": "movie",
+      "name": "Na Willa",
+      "poster": "https://image.tmdb.org/t/p/w500/lz874WBix857NH2UpUC9oCOwRCx.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/lFJ5ZOTqJNmFMnxOnpv5icE3pKa.jpg",
+      "description": "A six-year-old girl who views her narrow Surabaya alley as a magical haven faces the bittersweet pain of growing up as her close friends drift away and her world begins to shrink.",
+      "releaseInfo": "2026",
+      "imdbRating": 7.8,
+      "genres": [
+        "Drama",
+        "Keluarga"
+      ]
+    },
+    {
+      "id": "tt39028066",
+      "type": "movie",
+      "name": "Penerbangan Terakhir",
+      "poster": "https://image.tmdb.org/t/p/w500/hWJCRc6MUZ1ha5w1zgPNv5oVpg.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/zUTRWZL2e5nN9GnIgCJ4zFiEAl3.jpg",
+      "description": "A high-stakes romantic entanglement develops within a commercial airline company when a prominent pilot enters into a clandestine relationship with a flight attendant from his past, triggering a volatile cycle of psychological warfare with his ambitious, influencer partner.",
+      "releaseInfo": "2026",
+      "imdbRating": 7.7,
+      "genres": [
+        "Drama",
+        "Percintaan"
       ]
     }
   ]
