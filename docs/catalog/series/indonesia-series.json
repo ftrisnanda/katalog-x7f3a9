@@ -90,18 +90,33 @@
       ]
     },
     {
-      "id": "tt9545904",
+      "id": "tt23557356",
       "type": "series",
-      "name": "Cek Toko Sebelah: The Series",
-      "poster": "https://image.tmdb.org/t/p/w500/eeoXsRnJtGipP1DxKWJLdmE3eqL.jpg",
+      "name": "A+",
+      "poster": "https://image.tmdb.org/t/p/w500/xmAgNsU3SwIfGpWK6jgS8iUa9ez.jpg",
       "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/2VAsfXVYmnQJurXIfBssMiyRLfs.jpg",
-      "description": "Setelah bekerja di toko selama seminggu, Erwin merasa perlu menyesuaikan kondisi dan lingkungan toko.",
-      "releaseInfo": "2018",
-      "imdbRating": 5.4,
+      "background": "https://image.tmdb.org/t/p/w780/6PHxLT4PV8GbXaDQLCbiA9Nxw9I.jpg",
+      "description": "Berawal dari peringkat try out-nya yang tembus menjadi peringkat pertama, Kalypso Dirgantari harus berhadapan dengan pemegang tahta empat besar di SMA Bina Indonesia. Re Dirgantara, Kenan Aditya, Adinda Aletheia, dan Aurora Calista. Punya motivasi masing-masing, kelimanya bersaing sengit memperebutkan peringkat paralel. Setidaknya sampai rahasia besar mengenai sistem sekolah terbongkar.",
+      "releaseInfo": "2023",
+      "imdbRating": 9.2,
+      "genres": [
+        "Drama"
+      ]
+    },
+    {
+      "id": "tt37253101",
+      "type": "series",
+      "name": "Hunting Alice Bell",
+      "poster": "https://image.tmdb.org/t/p/w500/ehfyA0hBCAWHTGH2tlGO922ASUr.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/hlGmzeIIExFrRQ0XUO4oXjTpFqM.jpg",
+      "description": "Psychological thriller. When vigilantes accuse five women of being serial killer’s accomplice Alice Bell, they join forces to clear their names. But is one of them lying? Who is the real Alice Bell?",
+      "releaseInfo": "2026",
+      "imdbRating": 7,
       "genres": [
         "Drama",
-        "Komedi"
+        "Misteri",
+        "Kejahatan"
       ]
     },
     {
@@ -136,17 +151,18 @@
       ]
     },
     {
-      "id": "tt4766568",
+      "id": "tt9545904",
       "type": "series",
-      "name": "Halfworlds",
-      "poster": "https://image.tmdb.org/t/p/w500/A1fodBNgyaWok6dV1QjTirWo6QB.jpg",
+      "name": "Cek Toko Sebelah: The Series",
+      "poster": "https://image.tmdb.org/t/p/w500/eeoXsRnJtGipP1DxKWJLdmE3eqL.jpg",
       "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/rCqJfK47DF7fmDBikqUM7bCjRsK.jpg",
-      "description": "In the bustling streets and back alleys of Jakarta, a parallel world of bloodthirsty creatures from Indonesian mythology has lived alongside humans for generations. Taking on the appearance of humans themselves, the true identity of these \"Demit\" has been carefully concealed for centuries by a powerful family of mortals. The arrival of a mysterious supernatural event known only as the Gift will bring this hidden world to the surface. As the day of the Gift approaches, a young street artist named Sarah unexpectedly finds herself in the eye of the storm. Once the Demit realize who Sarah really is, and what she must do, humans and Demit are set on a collision course that could change the balance of their two worlds forever.",
-      "releaseInfo": "2015",
-      "imdbRating": 5.7,
+      "background": "https://image.tmdb.org/t/p/w780/2VAsfXVYmnQJurXIfBssMiyRLfs.jpg",
+      "description": "Setelah bekerja di toko selama seminggu, Erwin merasa perlu menyesuaikan kondisi dan lingkungan toko.",
+      "releaseInfo": "2018",
+      "imdbRating": 5.4,
       "genres": [
-        "Misteri"
+        "Drama",
+        "Komedi"
       ]
     },
     {
@@ -161,20 +177,6 @@
       "imdbRating": 8.5,
       "genres": [
         "Komedi"
-      ]
-    },
-    {
-      "id": "tt11911880",
-      "type": "series",
-      "name": "Pretty Little Liars",
-      "poster": "https://image.tmdb.org/t/p/w500/6wrUL1boBJIRlgwdmFKOlbhllDh.jpg",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/tO1zWnewpgRzYDZIAKfYXDoF9w5.jpg",
-      "description": "Bertempat di sebuah kota fiksi bernama Amerta di Bali, diceritakan bahwa ada empat mahasiswi yang persahabatannya menjadi retak ketika Alissa, sahabat mereka yang populer dan paling berpengaruh, dinyatakan hilang secara misterius. Satu tahun kemudian, Hanna, Ema, Sabrina dan Aria kembali berteman, disaat masing-masing dari mereka mulai menerima pesan-pesan singkat dari seseorang yang misterius bernama \"A\", yang mengancam akan membuka rahasia-rahasia gelap mereka.",
-      "releaseInfo": "2020",
-      "imdbRating": 8.7,
-      "genres": [
-        "Drama"
       ]
     },
     {
@@ -193,22 +195,6 @@
       ]
     },
     {
-      "id": "tt37253101",
-      "type": "series",
-      "name": "Hunting Alice Bell",
-      "poster": "https://image.tmdb.org/t/p/w500/ehfyA0hBCAWHTGH2tlGO922ASUr.jpg",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/hlGmzeIIExFrRQ0XUO4oXjTpFqM.jpg",
-      "description": "Psychological thriller. When vigilantes accuse five women of being serial killer’s accomplice Alice Bell, they join forces to clear their names. But is one of them lying? Who is the real Alice Bell?",
-      "releaseInfo": "2026",
-      "imdbRating": 7,
-      "genres": [
-        "Drama",
-        "Misteri",
-        "Kejahatan"
-      ]
-    },
-    {
       "id": "tt21279114",
       "type": "series",
       "name": "Gadis Kretek",
@@ -220,6 +206,36 @@
       "imdbRating": 8.1,
       "genres": [
         "Drama"
+      ]
+    },
+    {
+      "id": "tt4766568",
+      "type": "series",
+      "name": "Halfworlds",
+      "poster": "https://image.tmdb.org/t/p/w500/A1fodBNgyaWok6dV1QjTirWo6QB.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/rCqJfK47DF7fmDBikqUM7bCjRsK.jpg",
+      "description": "In the bustling streets and back alleys of Jakarta, a parallel world of bloodthirsty creatures from Indonesian mythology has lived alongside humans for generations. Taking on the appearance of humans themselves, the true identity of these \"Demit\" has been carefully concealed for centuries by a powerful family of mortals. The arrival of a mysterious supernatural event known only as the Gift will bring this hidden world to the surface. As the day of the Gift approaches, a young street artist named Sarah unexpectedly finds herself in the eye of the storm. Once the Demit realize who Sarah really is, and what she must do, humans and Demit are set on a collision course that could change the balance of their two worlds forever.",
+      "releaseInfo": "2015",
+      "imdbRating": 5.7,
+      "genres": [
+        "Misteri"
+      ]
+    },
+    {
+      "id": "tt22458716",
+      "type": "series",
+      "name": "Tira",
+      "poster": "https://image.tmdb.org/t/p/w500/vrWfqRCQ1h4jIQiJqweOBsmCcDr.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/eDTjf8czyhQwm7p6tNpITwTtOKm.jpg",
+      "description": "Tira Adalah serial web Indonesia produksi Screenplay Films dan Screenplay Bumilangit yang akan ditayangkan di Disney+ Hotstar. Serial ini dibintangi oleh Chelsea Islan.",
+      "releaseInfo": "2023",
+      "imdbRating": 6.1,
+      "genres": [
+        "Aksi & Petualangan",
+        "Drama",
+        "Sci-fi & Fantasy"
       ]
     },
     {
@@ -253,30 +269,31 @@
       ]
     },
     {
-      "id": "tt23557356",
+      "id": "tt11911880",
       "type": "series",
-      "name": "A+",
-      "poster": "https://image.tmdb.org/t/p/w500/xmAgNsU3SwIfGpWK6jgS8iUa9ez.jpg",
+      "name": "Pretty Little Liars",
+      "poster": "https://image.tmdb.org/t/p/w500/6wrUL1boBJIRlgwdmFKOlbhllDh.jpg",
       "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/6PHxLT4PV8GbXaDQLCbiA9Nxw9I.jpg",
-      "description": "Berawal dari peringkat try out-nya yang tembus menjadi peringkat pertama, Kalypso Dirgantari harus berhadapan dengan pemegang tahta empat besar di SMA Bina Indonesia. Re Dirgantara, Kenan Aditya, Adinda Aletheia, dan Aurora Calista. Punya motivasi masing-masing, kelimanya bersaing sengit memperebutkan peringkat paralel. Setidaknya sampai rahasia besar mengenai sistem sekolah terbongkar.",
-      "releaseInfo": "2023",
-      "imdbRating": 9.2,
+      "background": "https://image.tmdb.org/t/p/w780/tO1zWnewpgRzYDZIAKfYXDoF9w5.jpg",
+      "description": "Bertempat di sebuah kota fiksi bernama Amerta di Bali, diceritakan bahwa ada empat mahasiswi yang persahabatannya menjadi retak ketika Alissa, sahabat mereka yang populer dan paling berpengaruh, dinyatakan hilang secara misterius. Satu tahun kemudian, Hanna, Ema, Sabrina dan Aria kembali berteman, disaat masing-masing dari mereka mulai menerima pesan-pesan singkat dari seseorang yang misterius bernama \"A\", yang mengancam akan membuka rahasia-rahasia gelap mereka.",
+      "releaseInfo": "2020",
+      "imdbRating": 8.7,
       "genres": [
         "Drama"
       ]
     },
     {
-      "id": "tt21986278",
+      "id": "tt35671099",
       "type": "series",
-      "name": "Komedi Kacau",
-      "poster": "https://image.tmdb.org/t/p/w500/xdGjXNy00tKuRVH95mtyu7QL0tc.jpg",
+      "name": "Ratu Ratu Queens: The Series",
+      "poster": "https://image.tmdb.org/t/p/w500/rf0NMolWIVNMxNgYmDwyyFkFHhb.jpg",
       "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/xwbRqknRyl6ww6pygYbVvsEZrRo.jpg",
-      "description": "Setelah dikeluarkan dari perusahaannya sendiri, seorang pria malang harus menghadapi lika-liku pernikahannya yang rapuh dan klub komedinya yang mengalami kesulitan.",
-      "releaseInfo": "2024",
-      "imdbRating": 6,
+      "background": "https://image.tmdb.org/t/p/w780/jIYhDE7XF3Qx5jF1KMHziqe1Jd3.jpg",
+      "description": "Empat wanita meninggalkan rumah mereka di Indonesia, lalu menjalin persahabatan tak lazim dan menghadapi banyak dilema eksentrik saat menjalani kehidupan di New York.",
+      "releaseInfo": "2025",
+      "imdbRating": 8.1,
       "genres": [
+        "Drama",
         "Komedi"
       ]
     },
@@ -296,34 +313,105 @@
       ]
     },
     {
-      "id": "tt35671099",
+      "id": "tt35668657",
       "type": "series",
-      "name": "Ratu Ratu Queens: The Series",
-      "poster": "https://image.tmdb.org/t/p/w500/rf0NMolWIVNMxNgYmDwyyFkFHhb.jpg",
+      "name": "Losmen Bu Broto: The Series",
+      "poster": "https://image.tmdb.org/t/p/w500/lKPXfmtaCNTpby0B913aIkpANhI.jpg",
       "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/jIYhDE7XF3Qx5jF1KMHziqe1Jd3.jpg",
-      "description": "Empat wanita meninggalkan rumah mereka di Indonesia, lalu menjalin persahabatan tak lazim dan menghadapi banyak dilema eksentrik saat menjalani kehidupan di New York.",
+      "background": "https://image.tmdb.org/t/p/w780/naRhBPxSXyn6WiUrNWNDtfInkUx.jpg",
+      "description": "Bagi keluarga Broto, mengelola penginapan tercinta mereka di Yogyakarta tidak mudah—terutama saat putra bungsu mereka jatuh cinta kepada seorang tamu yang sudah menikah.",
       "releaseInfo": "2025",
-      "imdbRating": 8.1,
+      "imdbRating": 7,
       "genres": [
-        "Drama",
+        "Drama"
+      ]
+    },
+    {
+      "id": "tt21986278",
+      "type": "series",
+      "name": "Komedi Kacau",
+      "poster": "https://image.tmdb.org/t/p/w500/xdGjXNy00tKuRVH95mtyu7QL0tc.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/xwbRqknRyl6ww6pygYbVvsEZrRo.jpg",
+      "description": "Setelah dikeluarkan dari perusahaannya sendiri, seorang pria malang harus menghadapi lika-liku pernikahannya yang rapuh dan klub komedinya yang mengalami kesulitan.",
+      "releaseInfo": "2024",
+      "imdbRating": 6,
+      "genres": [
         "Komedi"
       ]
     },
     {
-      "id": "tt22458716",
+      "id": "tt7861584",
       "type": "series",
-      "name": "Tira",
-      "poster": "https://image.tmdb.org/t/p/w500/vrWfqRCQ1h4jIQiJqweOBsmCcDr.jpg",
+      "name": "Grisse",
+      "poster": "https://image.tmdb.org/t/p/w500/sAvz3clFNMH3YpvdkmbvL1qCjUA.jpg",
       "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/eDTjf8czyhQwm7p6tNpITwTtOKm.jpg",
-      "description": "Tira Adalah serial web Indonesia produksi Screenplay Films dan Screenplay Bumilangit yang akan ditayangkan di Disney+ Hotstar. Serial ini dibintangi oleh Chelsea Islan.",
-      "releaseInfo": "2023",
-      "imdbRating": 6.1,
+      "background": "https://image.tmdb.org/t/p/w780/5rmwWWcq3Re2ZgRctPO0RKa6gsi.jpg",
+      "description": "Located in the middle of the 19th century, during the colonial era of Dutch India, the series \"Grisse\" follows a group of unusual characters who launch a rebellion against a brutal governor and finally have a chance to decide their fate.",
+      "releaseInfo": "2018",
+      "imdbRating": 4.8,
       "genres": [
-        "Aksi & Petualangan",
         "Drama",
-        "Sci-fi & Fantasy"
+        "Aksi & Petualangan"
+      ]
+    },
+    {
+      "id": "tt15206580",
+      "type": "series",
+      "name": "Little Mom",
+      "poster": "https://image.tmdb.org/t/p/w500/6GzHwdmk964I35av31AmrSKWwyx.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/l1wiaJLYdfC1es6IMJyud4wMzJD.jpg",
+      "description": "Naura, a beautiful, accomplished 16-year-old girl who is the pride of parents who aspire to become an obstetrician. Unfortunately, her dreams fall apart due to being pregnant with Yuda, a cool and popular guy at school. The situation becomes even more complicated as Yuda moves to Japan and Naura has to face Keenan, the troublemaker at school but is always there for Naura in times of trouble. Naura also has to face Celine, Naura's tough rival in every way, who also likes Keenan.",
+      "releaseInfo": "2021",
+      "imdbRating": 8.6,
+      "genres": [
+        "Drama"
+      ]
+    },
+    {
+      "id": "tt26505945",
+      "type": "series",
+      "name": "Katarsis",
+      "poster": "https://image.tmdb.org/t/p/w500/xNGJdrB05DxSHpeyFuNdilGeS8O.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/5zsCL3rOnGLtIX55zY25JMX4XQW.jpg",
+      "description": "Tara is the only witness of the massacre of her adoptive parents. The trauma was so deep that it made Tara need the help of a psychologist. Increasingly, it seems there is something hidden from within Tara",
+      "releaseInfo": "2023",
+      "imdbRating": 6.5,
+      "genres": [
+        "Drama",
+        "Misteri"
+      ]
+    },
+    {
+      "id": "tt32524696",
+      "type": "series",
+      "name": "LOL: Last One Laughing Indonesia",
+      "poster": "https://image.tmdb.org/t/p/w500/yjfLw8pZbjspmMAgWaPtw645LKq.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/ewXvTVTJbRcXukUYJMuq8iERKin.jpg",
+      "description": "The hosts will lead top comedians in a chaotic battle of wits and endurance. A room devoid of laughter, where comedians armed with jokes and timing engage in a high-stakes battle to survive longer.",
+      "releaseInfo": "2024",
+      "imdbRating": 8.5,
+      "genres": [
+        "Realitas",
+        "Komedi"
+      ]
+    },
+    {
+      "id": "tt22028744",
+      "type": "series",
+      "name": "Klub Kecanduan Mantan",
+      "poster": "https://image.tmdb.org/t/p/w500/fuu4fG3d1DtxzgmVnV5FMwhXkM8.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/x0cKnt0kvYROiq1ddWoVwxWIhhJ.jpg",
+      "description": "Five individuals struggling to get over their past breakups come together to form an unusual support group.",
+      "releaseInfo": "2023",
+      "imdbRating": 3.3,
+      "genres": [
+        "Komedi",
+        "Drama"
       ]
     },
     {
@@ -341,29 +429,15 @@
       ]
     },
     {
-      "id": "tt35668657",
+      "id": "tt19390218",
       "type": "series",
-      "name": "Losmen Bu Broto: The Series",
-      "poster": "https://image.tmdb.org/t/p/w500/lKPXfmtaCNTpby0B913aIkpANhI.jpg",
+      "name": "Mendua",
+      "poster": "https://image.tmdb.org/t/p/w500/ic94NmfitjuypXinkKIFk8uOJzS.jpg",
       "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/naRhBPxSXyn6WiUrNWNDtfInkUx.jpg",
-      "description": "Bagi keluarga Broto, mengelola penginapan tercinta mereka di Yogyakarta tidak mudah—terutama saat putra bungsu mereka jatuh cinta kepada seorang tamu yang sudah menikah.",
-      "releaseInfo": "2025",
-      "imdbRating": 7,
-      "genres": [
-        "Drama"
-      ]
-    },
-    {
-      "id": "tt15206580",
-      "type": "series",
-      "name": "Little Mom",
-      "poster": "https://image.tmdb.org/t/p/w500/6GzHwdmk964I35av31AmrSKWwyx.jpg",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/l1wiaJLYdfC1es6IMJyud4wMzJD.jpg",
-      "description": "Naura, a beautiful, accomplished 16-year-old girl who is the pride of parents who aspire to become an obstetrician. Unfortunately, her dreams fall apart due to being pregnant with Yuda, a cool and popular guy at school. The situation becomes even more complicated as Yuda moves to Japan and Naura has to face Keenan, the troublemaker at school but is always there for Naura in times of trouble. Naura also has to face Celine, Naura's tough rival in every way, who also likes Keenan.",
-      "releaseInfo": "2021",
-      "imdbRating": 8.6,
+      "background": "https://image.tmdb.org/t/p/w780/hMfVnrzeoVotfIdLt4HHe9SsIQm.jpg",
+      "description": "Sekar's perfect life with her husband Ivan and their son Dennis crumbles after she finds a strand of long blonde hair on her husband’s shirt. Sekar then secretly executes her strategy of divorcing Ivan. After the truth gets revealed, Ivan offers Sekar the choice of polygamy, or else he will take away their son Dennis. Sekar makes up her mind and learns to accept her fate of being a single mom. She is eager to make Ivan pay for his affair and does whatever it takes to win custody of Dennis.",
+      "releaseInfo": "2022",
+      "imdbRating": 2,
       "genres": [
         "Drama"
       ]
@@ -385,66 +459,6 @@
       ]
     },
     {
-      "id": "tt32524696",
-      "type": "series",
-      "name": "LOL: Last One Laughing Indonesia",
-      "poster": "https://image.tmdb.org/t/p/w500/yjfLw8pZbjspmMAgWaPtw645LKq.jpg",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/ewXvTVTJbRcXukUYJMuq8iERKin.jpg",
-      "description": "The hosts will lead top comedians in a chaotic battle of wits and endurance. A room devoid of laughter, where comedians armed with jokes and timing engage in a high-stakes battle to survive longer.",
-      "releaseInfo": "2024",
-      "imdbRating": 8.5,
-      "genres": [
-        "Realitas",
-        "Komedi"
-      ]
-    },
-    {
-      "id": "tt26505945",
-      "type": "series",
-      "name": "Katarsis",
-      "poster": "https://image.tmdb.org/t/p/w500/xNGJdrB05DxSHpeyFuNdilGeS8O.jpg",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/5zsCL3rOnGLtIX55zY25JMX4XQW.jpg",
-      "description": "Tara is the only witness of the massacre of her adoptive parents. The trauma was so deep that it made Tara need the help of a psychologist. Increasingly, it seems there is something hidden from within Tara",
-      "releaseInfo": "2023",
-      "imdbRating": 6.5,
-      "genres": [
-        "Drama",
-        "Misteri"
-      ]
-    },
-    {
-      "id": "tt22028744",
-      "type": "series",
-      "name": "Klub Kecanduan Mantan",
-      "poster": "https://image.tmdb.org/t/p/w500/fuu4fG3d1DtxzgmVnV5FMwhXkM8.jpg",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/x0cKnt0kvYROiq1ddWoVwxWIhhJ.jpg",
-      "description": "Five individuals struggling to get over their past breakups come together to form an unusual support group.",
-      "releaseInfo": "2023",
-      "imdbRating": 3.3,
-      "genres": [
-        "Komedi",
-        "Drama"
-      ]
-    },
-    {
-      "id": "tt13039042",
-      "type": "series",
-      "name": "Yowis Ben: The Series",
-      "poster": "https://image.tmdb.org/t/p/w500/m72fO9DEacNjhpG6nZGLtUXOLXi.jpg",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/5aKaqGznOwRjsu4PnakoYutj209.jpg",
-      "description": "Set before their band was formed, and before Susan came to Bayu's Highschool, Bayu and Doni are close friends living in Malang. They feel their lives are unlucky and hopeless, especially when they compare themselves with Nando.",
-      "releaseInfo": "2020",
-      "imdbRating": 8.8,
-      "genres": [
-        "Drama",
-        "Komedi"
-      ]
-    },
-    {
       "id": "tt27161665",
       "type": "series",
       "name": "Losmen Melati",
@@ -460,59 +474,15 @@
       ]
     },
     {
-      "id": "tt7861584",
+      "id": "tt13039042",
       "type": "series",
-      "name": "Grisse",
-      "poster": "https://image.tmdb.org/t/p/w500/sAvz3clFNMH3YpvdkmbvL1qCjUA.jpg",
+      "name": "Yowis Ben: The Series",
+      "poster": "https://image.tmdb.org/t/p/w500/m72fO9DEacNjhpG6nZGLtUXOLXi.jpg",
       "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/5rmwWWcq3Re2ZgRctPO0RKa6gsi.jpg",
-      "description": "Located in the middle of the 19th century, during the colonial era of Dutch India, the series \"Grisse\" follows a group of unusual characters who launch a rebellion against a brutal governor and finally have a chance to decide their fate.",
-      "releaseInfo": "2018",
-      "imdbRating": 4.8,
-      "genres": [
-        "Drama",
-        "Aksi & Petualangan"
-      ]
-    },
-    {
-      "id": "tt19390218",
-      "type": "series",
-      "name": "Mendua",
-      "poster": "https://image.tmdb.org/t/p/w500/ic94NmfitjuypXinkKIFk8uOJzS.jpg",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/hMfVnrzeoVotfIdLt4HHe9SsIQm.jpg",
-      "description": "Sekar's perfect life with her husband Ivan and their son Dennis crumbles after she finds a strand of long blonde hair on her husband’s shirt. Sekar then secretly executes her strategy of divorcing Ivan. After the truth gets revealed, Ivan offers Sekar the choice of polygamy, or else he will take away their son Dennis. Sekar makes up her mind and learns to accept her fate of being a single mom. She is eager to make Ivan pay for his affair and does whatever it takes to win custody of Dennis.",
-      "releaseInfo": "2022",
-      "imdbRating": 2,
-      "genres": [
-        "Drama"
-      ]
-    },
-    {
-      "id": "tt39370855",
-      "type": "series",
-      "name": "Night Shift for Cuties",
-      "poster": "https://image.tmdb.org/t/p/w500/3ANeExEIedWqdlUTVY7bfsL8vzc.jpg",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/pMNEHRCTomcQz6pGX2AFdp1xFSr.jpg",
-      "description": "Dua penggemar berat pop berubah dari sahabat menjadi rival saat peluang untuk bertemu grup favorit mereka di Korea menguji batas-batas antara dedikasi dan obsesi.",
-      "releaseInfo": "2026",
-      "imdbRating": 6,
-      "genres": [
-        "Komedi",
-        "Drama"
-      ]
-    },
-    {
-      "id": "tt12484670",
-      "type": "series",
-      "name": "Saiyo Sakato",
-      "poster": "https://image.tmdb.org/t/p/w500/4i1GGY1GtqlVfLB2gOBCsUHSPde.jpg",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/1gqpoEsQo16WlzRWRZH4fv867j8.jpg",
-      "description": "The death of Zul, a patriarch and an owner of a famous Padang restaurant, not only leaves a big hole in the lives of his wife Mar, and their two children, but also reveals a big secret.",
+      "background": "https://image.tmdb.org/t/p/w780/5aKaqGznOwRjsu4PnakoYutj209.jpg",
+      "description": "Set before their band was formed, and before Susan came to Bayu's Highschool, Bayu and Doni are close friends living in Malang. They feel their lives are unlucky and hopeless, especially when they compare themselves with Nando.",
       "releaseInfo": "2020",
-      "imdbRating": 5.8,
+      "imdbRating": 8.8,
       "genres": [
         "Drama",
         "Komedi"
@@ -534,6 +504,21 @@
       ]
     },
     {
+      "id": "tt39370855",
+      "type": "series",
+      "name": "Night Shift for Cuties",
+      "poster": "https://image.tmdb.org/t/p/w500/3ANeExEIedWqdlUTVY7bfsL8vzc.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/pMNEHRCTomcQz6pGX2AFdp1xFSr.jpg",
+      "description": "Dua penggemar berat pop berubah dari sahabat menjadi rival saat peluang untuk bertemu grup favorit mereka di Korea menguji batas-batas antara dedikasi dan obsesi.",
+      "releaseInfo": "2026",
+      "imdbRating": 6,
+      "genres": [
+        "Komedi",
+        "Drama"
+      ]
+    },
+    {
       "id": "tt16258352",
       "type": "series",
       "name": "Layangan Putus",
@@ -548,6 +533,36 @@
       ]
     },
     {
+      "id": "tt27641052",
+      "type": "series",
+      "name": "Sabtu Bersama Bapak",
+      "poster": "https://image.tmdb.org/t/p/w500/q934JD4xqKlK611EthSpl48WtuN.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/i5JrD3vYfU6S6P5NUiOyw5RAxel.jpg",
+      "description": "Serial bercerita tentang perjalanan dan perjuangan hidup sepasang suami istri bernama Gunawan dan Itje. Tahu bahwa hidupnya tidak akan lama, Gunawan membuat rekaman untuk menemani kedua anak, Satya and Cakra. Gunawan berpesan pada Itje, agar kedua anaknya dapat menyaksikan rekaman-rekaman yang dia siapkan setiap hari Sabtu.",
+      "releaseInfo": "2023",
+      "imdbRating": 7.3,
+      "genres": [
+        "Drama",
+        "Keluarga"
+      ]
+    },
+    {
+      "id": "tt12484670",
+      "type": "series",
+      "name": "Saiyo Sakato",
+      "poster": "https://image.tmdb.org/t/p/w500/4i1GGY1GtqlVfLB2gOBCsUHSPde.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/1gqpoEsQo16WlzRWRZH4fv867j8.jpg",
+      "description": "The death of Zul, a patriarch and an owner of a famous Padang restaurant, not only leaves a big hole in the lives of his wife Mar, and their two children, but also reveals a big secret.",
+      "releaseInfo": "2020",
+      "imdbRating": 5.8,
+      "genres": [
+        "Drama",
+        "Komedi"
+      ]
+    },
+    {
       "id": "tt13628688",
       "type": "series",
       "name": "Kisah Untuk Geri",
@@ -557,20 +572,6 @@
       "description": "The story of the twists and turns of love between Geri and Dinda. Dinda's life changed 180º because of her father's corruption, which made her dare to ask Geri, her famous nemesis at school, to be her girlfriend. Geri agrees without realizing that their relationship is the beginning of disaster and the gateway to heartbreak.",
       "releaseInfo": "2021",
       "imdbRating": 7.8,
-      "genres": [
-        "Drama"
-      ]
-    },
-    {
-      "id": "tt18340548",
-      "type": "series",
-      "name": "Mengakhiri Cinta dalam 3 Episode",
-      "poster": "https://image.tmdb.org/t/p/w500/1jgBvjfWtgAG96HzTY7kTGgUqhH.jpg",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/lbw8y9RT6sheSjTIUfXjPJR8OzG.jpg",
-      "description": "The wedding preparations of a long-time couple come to an abrupt end when they decide to break up.",
-      "releaseInfo": "2018",
-      "imdbRating": 4,
       "genres": [
         "Drama"
       ]
@@ -605,18 +606,17 @@
       ]
     },
     {
-      "id": "tt27641052",
+      "id": "tt18340548",
       "type": "series",
-      "name": "Sabtu Bersama Bapak",
-      "poster": "https://image.tmdb.org/t/p/w500/q934JD4xqKlK611EthSpl48WtuN.jpg",
+      "name": "Mengakhiri Cinta dalam 3 Episode",
+      "poster": "https://image.tmdb.org/t/p/w500/1jgBvjfWtgAG96HzTY7kTGgUqhH.jpg",
       "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/i5JrD3vYfU6S6P5NUiOyw5RAxel.jpg",
-      "description": "Serial bercerita tentang perjalanan dan perjuangan hidup sepasang suami istri bernama Gunawan dan Itje. Tahu bahwa hidupnya tidak akan lama, Gunawan membuat rekaman untuk menemani kedua anak, Satya and Cakra. Gunawan berpesan pada Itje, agar kedua anaknya dapat menyaksikan rekaman-rekaman yang dia siapkan setiap hari Sabtu.",
-      "releaseInfo": "2023",
-      "imdbRating": 7.3,
+      "background": "https://image.tmdb.org/t/p/w780/lbw8y9RT6sheSjTIUfXjPJR8OzG.jpg",
+      "description": "The wedding preparations of a long-time couple come to an abrupt end when they decide to break up.",
+      "releaseInfo": "2018",
+      "imdbRating": 4,
       "genres": [
-        "Drama",
-        "Keluarga"
+        "Drama"
       ]
     },
     {
