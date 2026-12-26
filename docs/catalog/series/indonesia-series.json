@@ -17,20 +17,6 @@
       ]
     },
     {
-      "id": "tt14631244",
-      "type": "series",
-      "name": "Wedding Agreement: The Series",
-      "poster": "https://image.tmdb.org/t/p/w500/8HjY3BZTWvaCwBIHimKe7ZR0SQs.jpg",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/poaO3YdBsf8lj4TVfzC5iE6gRx7.jpg",
-      "description": "On the night of her wedding, Tari suddenly gets served with an agreement from her husband, Bian, stating that their marriage will end after only a year. Bian, whose heart is faithful to his long-term girlfriend Sarah, had only agreed to their arranged marriage to appease his parents' wishes. Tari attempts to win Bian's love.",
-      "releaseInfo": "2022",
-      "imdbRating": 7,
-      "genres": [
-        "Drama"
-      ]
-    },
-    {
       "id": "tt32020944",
       "type": "series",
       "name": "Zona Merah",
@@ -75,18 +61,17 @@
       ]
     },
     {
-      "id": "tt14011910",
+      "id": "tt14631244",
       "type": "series",
-      "name": "Susah Sinyal: The Series",
-      "poster": "https://image.tmdb.org/t/p/w500/4kIDt1jNSVi2JwlYiyuiUl0iHHG.jpg",
+      "name": "Wedding Agreement: The Series",
+      "poster": "https://image.tmdb.org/t/p/w500/8HjY3BZTWvaCwBIHimKe7ZR0SQs.jpg",
       "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/uVk4sqHHlp3eDi32fl3Tq3sluwC.jpg",
-      "description": "Dipercaya oleh kakaknya, Tante Maya membawa karyawannya yang tepercaya, tapi sederhana, Yos dan Melki, dari Sumba untuk mengelola hotel di Anyer.",
-      "releaseInfo": "2021",
-      "imdbRating": 7.4,
+      "background": "https://image.tmdb.org/t/p/w780/poaO3YdBsf8lj4TVfzC5iE6gRx7.jpg",
+      "description": "On the night of her wedding, Tari suddenly gets served with an agreement from her husband, Bian, stating that their marriage will end after only a year. Bian, whose heart is faithful to his long-term girlfriend Sarah, had only agreed to their arranged marriage to appease his parents' wishes. Tari attempts to win Bian's love.",
+      "releaseInfo": "2022",
+      "imdbRating": 7,
       "genres": [
-        "Drama",
-        "Komedi"
+        "Drama"
       ]
     },
     {
@@ -101,37 +86,6 @@
       "imdbRating": 7.4,
       "genres": [
         "Misteri"
-      ]
-    },
-    {
-      "id": "tt14760100",
-      "type": "series",
-      "name": "Virgin The Series",
-      "poster": "https://image.tmdb.org/t/p/w500/xzDtUtOsmtkHbeYBEnlsr5DdLY4.jpg",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/pr4SgkKwqod3RqAPvrPvcOvhlUQ.jpg",
-      "description": "When the popular girl at school mysteriously dies, a schoolmate asks her friends’ help to create a documentary as a way into her dream school.",
-      "releaseInfo": "2022",
-      "imdbRating": 5.6,
-      "genres": [
-        "Drama",
-        "Misteri"
-      ]
-    },
-    {
-      "id": "tt22458716",
-      "type": "series",
-      "name": "Tira",
-      "poster": "https://image.tmdb.org/t/p/w500/vrWfqRCQ1h4jIQiJqweOBsmCcDr.jpg",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/eDTjf8czyhQwm7p6tNpITwTtOKm.jpg",
-      "description": "Tira Adalah serial web Indonesia produksi Screenplay Films dan Screenplay Bumilangit yang akan ditayangkan di Disney+ Hotstar. Serial ini dibintangi oleh Chelsea Islan.",
-      "releaseInfo": "2023",
-      "imdbRating": 6.1,
-      "genres": [
-        "Aksi & Petualangan",
-        "Drama",
-        "Sci-fi & Fantasy"
       ]
     },
     {
@@ -151,6 +105,21 @@
       ]
     },
     {
+      "id": "tt7861584",
+      "type": "series",
+      "name": "Grisse",
+      "poster": "https://image.tmdb.org/t/p/w500/sAvz3clFNMH3YpvdkmbvL1qCjUA.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/5rmwWWcq3Re2ZgRctPO0RKa6gsi.jpg",
+      "description": "Located in the middle of the 19th century, during the colonial era of Dutch India, the series \"Grisse\" follows a group of unusual characters who launch a rebellion against a brutal governor and finally have a chance to decide their fate.",
+      "releaseInfo": "2018",
+      "imdbRating": 4.8,
+      "genres": [
+        "Drama",
+        "Aksi & Petualangan"
+      ]
+    },
+    {
       "id": "tt19390218",
       "type": "series",
       "name": "Mendua",
@@ -165,16 +134,76 @@
       ]
     },
     {
-      "id": "tt4766568",
+      "id": "tt14011910",
       "type": "series",
-      "name": "Halfworlds",
-      "poster": "https://image.tmdb.org/t/p/w500/A1fodBNgyaWok6dV1QjTirWo6QB.jpg",
+      "name": "Susah Sinyal: The Series",
+      "poster": "https://image.tmdb.org/t/p/w500/4kIDt1jNSVi2JwlYiyuiUl0iHHG.jpg",
       "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/rCqJfK47DF7fmDBikqUM7bCjRsK.jpg",
-      "description": "In the bustling streets and back alleys of Jakarta, a parallel world of bloodthirsty creatures from Indonesian mythology has lived alongside humans for generations. Taking on the appearance of humans themselves, the true identity of these \"Demit\" has been carefully concealed for centuries by a powerful family of mortals. The arrival of a mysterious supernatural event known only as the Gift will bring this hidden world to the surface. As the day of the Gift approaches, a young street artist named Sarah unexpectedly finds herself in the eye of the storm. Once the Demit realize who Sarah really is, and what she must do, humans and Demit are set on a collision course that could change the balance of their two worlds forever.",
-      "releaseInfo": "2015",
-      "imdbRating": 5.7,
+      "background": "https://image.tmdb.org/t/p/w780/uVk4sqHHlp3eDi32fl3Tq3sluwC.jpg",
+      "description": "Dipercaya oleh kakaknya, Tante Maya membawa karyawannya yang tepercaya, tapi sederhana, Yos dan Melki, dari Sumba untuk mengelola hotel di Anyer.",
+      "releaseInfo": "2021",
+      "imdbRating": 7.4,
       "genres": [
+        "Drama",
+        "Komedi"
+      ]
+    },
+    {
+      "id": "tt22458716",
+      "type": "series",
+      "name": "Tira",
+      "poster": "https://image.tmdb.org/t/p/w500/vrWfqRCQ1h4jIQiJqweOBsmCcDr.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/eDTjf8czyhQwm7p6tNpITwTtOKm.jpg",
+      "description": "Tira Adalah serial web Indonesia produksi Screenplay Films dan Screenplay Bumilangit yang akan ditayangkan di Disney+ Hotstar. Serial ini dibintangi oleh Chelsea Islan.",
+      "releaseInfo": "2023",
+      "imdbRating": 6.1,
+      "genres": [
+        "Aksi & Petualangan",
+        "Drama",
+        "Sci-fi & Fantasy"
+      ]
+    },
+    {
+      "id": "tt21279114",
+      "type": "series",
+      "name": "Gadis Kretek",
+      "poster": "https://image.tmdb.org/t/p/w500/bGn7dGysvut3RzbwcTupisAYElN.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/3mTFPI4gRTrRKg28H1hHRnVRWFF.jpg",
+      "description": "Perjalanan cinta dan penemuan jati diri seorang perajin berbakat dimulai saat ia menentang tradisi industri rokok kretek di Indonesia pada tahun 1960-an.",
+      "releaseInfo": "2023",
+      "imdbRating": 8.1,
+      "genres": [
+        "Drama"
+      ]
+    },
+    {
+      "id": "tt26749347",
+      "type": "series",
+      "name": "Induk Gajah",
+      "poster": "https://image.tmdb.org/t/p/w500/spQXDA67ovpJrP82FsJgxsqE9Vi.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/nwluMJtmGnbjMWlEz2cqAX5DcF1.jpg",
+      "description": "Tired of being forced to be thin and constantly being matched for an arranged marriage, Ira decides to pretend to accept her mother's offer to approach Marsel, the son of one of her mother's church friends. Both of them don't want an arranged marriage. On the pretext of getting to know each other, they ask for time of three months. This conspiracy to save each other leads them to unexpected things, including finding love.",
+      "releaseInfo": "2023",
+      "imdbRating": 8.5,
+      "genres": [
+        "Komedi"
+      ]
+    },
+    {
+      "id": "tt14760100",
+      "type": "series",
+      "name": "Virgin The Series",
+      "poster": "https://image.tmdb.org/t/p/w500/xzDtUtOsmtkHbeYBEnlsr5DdLY4.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/pr4SgkKwqod3RqAPvrPvcOvhlUQ.jpg",
+      "description": "When the popular girl at school mysteriously dies, a schoolmate asks her friends’ help to create a documentary as a way into her dream school.",
+      "releaseInfo": "2022",
+      "imdbRating": 5.6,
+      "genres": [
+        "Drama",
         "Misteri"
       ]
     },
@@ -195,149 +224,17 @@
       ]
     },
     {
-      "id": "tt7861584",
+      "id": "tt4766568",
       "type": "series",
-      "name": "Grisse",
-      "poster": "https://image.tmdb.org/t/p/w500/sAvz3clFNMH3YpvdkmbvL1qCjUA.jpg",
+      "name": "Halfworlds",
+      "poster": "https://image.tmdb.org/t/p/w500/A1fodBNgyaWok6dV1QjTirWo6QB.jpg",
       "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/5rmwWWcq3Re2ZgRctPO0RKa6gsi.jpg",
-      "description": "Located in the middle of the 19th century, during the colonial era of Dutch India, the series \"Grisse\" follows a group of unusual characters who launch a rebellion against a brutal governor and finally have a chance to decide their fate.",
-      "releaseInfo": "2018",
-      "imdbRating": 4.8,
+      "background": "https://image.tmdb.org/t/p/w780/rCqJfK47DF7fmDBikqUM7bCjRsK.jpg",
+      "description": "In the bustling streets and back alleys of Jakarta, a parallel world of bloodthirsty creatures from Indonesian mythology has lived alongside humans for generations. Taking on the appearance of humans themselves, the true identity of these \"Demit\" has been carefully concealed for centuries by a powerful family of mortals. The arrival of a mysterious supernatural event known only as the Gift will bring this hidden world to the surface. As the day of the Gift approaches, a young street artist named Sarah unexpectedly finds herself in the eye of the storm. Once the Demit realize who Sarah really is, and what she must do, humans and Demit are set on a collision course that could change the balance of their two worlds forever.",
+      "releaseInfo": "2015",
+      "imdbRating": 5.7,
       "genres": [
-        "Drama",
-        "Aksi & Petualangan"
-      ]
-    },
-    {
-      "id": "tt26749347",
-      "type": "series",
-      "name": "Induk Gajah",
-      "poster": "https://image.tmdb.org/t/p/w500/spQXDA67ovpJrP82FsJgxsqE9Vi.jpg",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/nwluMJtmGnbjMWlEz2cqAX5DcF1.jpg",
-      "description": "Tired of being forced to be thin and constantly being matched for an arranged marriage, Ira decides to pretend to accept her mother's offer to approach Marsel, the son of one of her mother's church friends. Both of them don't want an arranged marriage. On the pretext of getting to know each other, they ask for time of three months. This conspiracy to save each other leads them to unexpected things, including finding love.",
-      "releaseInfo": "2023",
-      "imdbRating": 8.5,
-      "genres": [
-        "Komedi"
-      ]
-    },
-    {
-      "id": "tt21279114",
-      "type": "series",
-      "name": "Gadis Kretek",
-      "poster": "https://image.tmdb.org/t/p/w500/bGn7dGysvut3RzbwcTupisAYElN.jpg",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/3mTFPI4gRTrRKg28H1hHRnVRWFF.jpg",
-      "description": "Perjalanan cinta dan penemuan jati diri seorang perajin berbakat dimulai saat ia menentang tradisi industri rokok kretek di Indonesia pada tahun 1960-an.",
-      "releaseInfo": "2023",
-      "imdbRating": 8.1,
-      "genres": [
-        "Drama"
-      ]
-    },
-    {
-      "id": "tt21986278",
-      "type": "series",
-      "name": "Komedi Kacau",
-      "poster": "https://image.tmdb.org/t/p/w500/xdGjXNy00tKuRVH95mtyu7QL0tc.jpg",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/xwbRqknRyl6ww6pygYbVvsEZrRo.jpg",
-      "description": "Setelah dikeluarkan dari perusahaannya sendiri, seorang pria malang harus menghadapi lika-liku pernikahannya yang rapuh dan klub komedinya yang mengalami kesulitan.",
-      "releaseInfo": "2024",
-      "imdbRating": 6,
-      "genres": [
-        "Komedi"
-      ]
-    },
-    {
-      "id": "tt21249134",
-      "type": "series",
-      "name": "Yang Hilang Dalam Cinta",
-      "poster": "https://image.tmdb.org/t/p/w500/6IwLZFAGu4o1JRg5iV2H37sOvsu.jpg",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/cTGgnAscrdpziPiOiWNAtEfl6pm.jpg",
-      "description": "Saat mempersiapkan pernikahannya, Dara tiba-tiba menghilang. Satria adalah satu-satunya yang bisa melihat, menyentuh, atau berbicara dengannya.",
-      "releaseInfo": "2022",
-      "imdbRating": 7,
-      "genres": [
-        "Drama",
-        "Sci-fi & Fantasy"
-      ]
-    },
-    {
-      "id": "tt32199869",
-      "type": "series",
-      "name": "Private Bodyguard",
-      "poster": "https://image.tmdb.org/t/p/w500/uT4UCMz46IflD9KBi1xIp5AAtP6.jpg",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/6cbbA2yb48ZdGzY1y2IfN200rVH.jpg",
-      "description": "Four popular boys, who are also brothers, are shocked when an orphan girl they often fight at school is suddenly adopted by their parents, but as they grow closer, they might find that having a sister to protect and becomes their voice of reason might be exactly what they needed.",
-      "releaseInfo": "2024",
-      "imdbRating": 7.7,
-      "genres": [
-        "Drama",
-        "Komedi"
-      ]
-    },
-    {
-      "id": "tt13376972",
-      "type": "series",
-      "name": "Imperfect: The Series",
-      "poster": "https://image.tmdb.org/t/p/w500/cOaAGsFukBMkkwSBi8diWe8Ktjn.jpg",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/t55YbyUnPtuV77FZ3krsdeBE5oK.jpg",
-      "description": "Serial ini mengambil latar setahun sebelum film Imperfect. Ketika itu Dika belum berjumpa dengan Rara, dan tengah mengerjakan project fotografi di luar kota. Benang merah konflik ada di kisah cinta Neti. Sepanjang musim, kita juga akan menyuguhkan berbagai pernak-pernik seperti upaya Maria beradaptasi dengan Jakarta, Endah si tumpuan keluarga yang dilamar pejabat kampung, dan Prita yang selalu bersitegang dengan adiknya yang selebgram KW.",
-      "releaseInfo": "2021",
-      "imdbRating": 8.4,
-      "genres": [
-        "Komedi",
-        "Drama"
-      ]
-    },
-    {
-      "id": "tt39370832",
-      "type": "series",
-      "name": "Luka, Makan, Cinta",
-      "poster": "https://image.tmdb.org/t/p/w500/xb3dcLhSZv8LCsub5wwMpFqiFmq.jpg",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/l4Jc8y8xuR9ESpm3uB5HlRw5RYv.jpg",
-      "description": "To save the family business, ambitious chef Luka must team up with newcomer Dennis when he joins her mother's restaurant. The only catch? She hates him.",
-      "releaseInfo": "2026",
-      "imdbRating": 8.1,
-      "genres": [
-        "Drama",
-        "Komedi"
-      ]
-    },
-    {
-      "id": "tt11911880",
-      "type": "series",
-      "name": "Pretty Little Liars",
-      "poster": "https://image.tmdb.org/t/p/w500/6wrUL1boBJIRlgwdmFKOlbhllDh.jpg",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/tO1zWnewpgRzYDZIAKfYXDoF9w5.jpg",
-      "description": "Bertempat di sebuah kota fiksi bernama Amerta di Bali, diceritakan bahwa ada empat mahasiswi yang persahabatannya menjadi retak ketika Alissa, sahabat mereka yang populer dan paling berpengaruh, dinyatakan hilang secara misterius. Satu tahun kemudian, Hanna, Ema, Sabrina dan Aria kembali berteman, disaat masing-masing dari mereka mulai menerima pesan-pesan singkat dari seseorang yang misterius bernama \"A\", yang mengancam akan membuka rahasia-rahasia gelap mereka.",
-      "releaseInfo": "2020",
-      "imdbRating": 8.7,
-      "genres": [
-        "Drama"
-      ]
-    },
-    {
-      "id": "tt9545904",
-      "type": "series",
-      "name": "Cek Toko Sebelah: The Series",
-      "poster": "https://image.tmdb.org/t/p/w500/eeoXsRnJtGipP1DxKWJLdmE3eqL.jpg",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/2VAsfXVYmnQJurXIfBssMiyRLfs.jpg",
-      "description": "Setelah bekerja di toko selama seminggu, Erwin merasa perlu menyesuaikan kondisi dan lingkungan toko.",
-      "releaseInfo": "2018",
-      "imdbRating": 5.4,
-      "genres": [
-        "Drama",
-        "Komedi"
+        "Misteri"
       ]
     },
     {
@@ -352,21 +249,6 @@
       "imdbRating": 8.6,
       "genres": [
         "Drama"
-      ]
-    },
-    {
-      "id": "tt35671099",
-      "type": "series",
-      "name": "Ratu Ratu Queens: The Series",
-      "poster": "https://image.tmdb.org/t/p/w500/rf0NMolWIVNMxNgYmDwyyFkFHhb.jpg",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/jIYhDE7XF3Qx5jF1KMHziqe1Jd3.jpg",
-      "description": "Empat wanita meninggalkan rumah mereka di Indonesia, lalu menjalin persahabatan tak lazim dan menghadapi banyak dilema eksentrik saat menjalani kehidupan di New York.",
-      "releaseInfo": "2025",
-      "imdbRating": 8.1,
-      "genres": [
-        "Drama",
-        "Komedi"
       ]
     },
     {
@@ -385,6 +267,51 @@
       ]
     },
     {
+      "id": "tt13376972",
+      "type": "series",
+      "name": "Imperfect: The Series",
+      "poster": "https://image.tmdb.org/t/p/w500/cOaAGsFukBMkkwSBi8diWe8Ktjn.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/t55YbyUnPtuV77FZ3krsdeBE5oK.jpg",
+      "description": "Serial ini mengambil latar setahun sebelum film Imperfect. Ketika itu Dika belum berjumpa dengan Rara, dan tengah mengerjakan project fotografi di luar kota. Benang merah konflik ada di kisah cinta Neti. Sepanjang musim, kita juga akan menyuguhkan berbagai pernak-pernik seperti upaya Maria beradaptasi dengan Jakarta, Endah si tumpuan keluarga yang dilamar pejabat kampung, dan Prita yang selalu bersitegang dengan adiknya yang selebgram KW.",
+      "releaseInfo": "2021",
+      "imdbRating": 8.4,
+      "genres": [
+        "Komedi",
+        "Drama"
+      ]
+    },
+    {
+      "id": "tt32199869",
+      "type": "series",
+      "name": "Private Bodyguard",
+      "poster": "https://image.tmdb.org/t/p/w500/uT4UCMz46IflD9KBi1xIp5AAtP6.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/6cbbA2yb48ZdGzY1y2IfN200rVH.jpg",
+      "description": "Four popular boys, who are also brothers, are shocked when an orphan girl they often fight at school is suddenly adopted by their parents, but as they grow closer, they might find that having a sister to protect and becomes their voice of reason might be exactly what they needed.",
+      "releaseInfo": "2024",
+      "imdbRating": 7.7,
+      "genres": [
+        "Drama",
+        "Komedi"
+      ]
+    },
+    {
+      "id": "tt39370832",
+      "type": "series",
+      "name": "Luka, Makan, Cinta",
+      "poster": "https://image.tmdb.org/t/p/w500/xb3dcLhSZv8LCsub5wwMpFqiFmq.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/l4Jc8y8xuR9ESpm3uB5HlRw5RYv.jpg",
+      "description": "To save the family business, ambitious chef Luka must team up with newcomer Dennis when he joins her mother's restaurant. The only catch? She hates him.",
+      "releaseInfo": "2026",
+      "imdbRating": 8.1,
+      "genres": [
+        "Drama",
+        "Komedi"
+      ]
+    },
+    {
       "id": "tt35668657",
       "type": "series",
       "name": "Losmen Bu Broto: The Series",
@@ -399,19 +326,76 @@
       ]
     },
     {
-      "id": "tt10428144",
+      "id": "tt21249134",
       "type": "series",
-      "name": "Sore: Istri dari Masa Depan",
-      "poster": "https://image.tmdb.org/t/p/w500/wukOWaIn8VXWywiQjjCHlYhimIv.jpg",
+      "name": "Yang Hilang Dalam Cinta",
+      "poster": "https://image.tmdb.org/t/p/w500/6IwLZFAGu4o1JRg5iV2H37sOvsu.jpg",
       "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/cX0BeteF2eCbvpXwvaXAKdjoD8v.jpg",
-      "description": "A young man living alone in Italy faces the mysterious arrival of a woman who claims to be his time-traveling wife from the future.",
-      "releaseInfo": "2017",
-      "imdbRating": 8.7,
+      "background": "https://image.tmdb.org/t/p/w780/cTGgnAscrdpziPiOiWNAtEfl6pm.jpg",
+      "description": "Saat mempersiapkan pernikahannya, Dara tiba-tiba menghilang. Satria adalah satu-satunya yang bisa melihat, menyentuh, atau berbicara dengannya.",
+      "releaseInfo": "2022",
+      "imdbRating": 7,
       "genres": [
         "Drama",
-        "Komedi",
         "Sci-fi & Fantasy"
+      ]
+    },
+    {
+      "id": "tt35671099",
+      "type": "series",
+      "name": "Ratu Ratu Queens: The Series",
+      "poster": "https://image.tmdb.org/t/p/w500/rf0NMolWIVNMxNgYmDwyyFkFHhb.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/jIYhDE7XF3Qx5jF1KMHziqe1Jd3.jpg",
+      "description": "Empat wanita meninggalkan rumah mereka di Indonesia, lalu menjalin persahabatan tak lazim dan menghadapi banyak dilema eksentrik saat menjalani kehidupan di New York.",
+      "releaseInfo": "2025",
+      "imdbRating": 8.1,
+      "genres": [
+        "Drama",
+        "Komedi"
+      ]
+    },
+    {
+      "id": "tt21986278",
+      "type": "series",
+      "name": "Komedi Kacau",
+      "poster": "https://image.tmdb.org/t/p/w500/xdGjXNy00tKuRVH95mtyu7QL0tc.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/xwbRqknRyl6ww6pygYbVvsEZrRo.jpg",
+      "description": "Setelah dikeluarkan dari perusahaannya sendiri, seorang pria malang harus menghadapi lika-liku pernikahannya yang rapuh dan klub komedinya yang mengalami kesulitan.",
+      "releaseInfo": "2024",
+      "imdbRating": 6,
+      "genres": [
+        "Komedi"
+      ]
+    },
+    {
+      "id": "tt9545904",
+      "type": "series",
+      "name": "Cek Toko Sebelah: The Series",
+      "poster": "https://image.tmdb.org/t/p/w500/eeoXsRnJtGipP1DxKWJLdmE3eqL.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/2VAsfXVYmnQJurXIfBssMiyRLfs.jpg",
+      "description": "Setelah bekerja di toko selama seminggu, Erwin merasa perlu menyesuaikan kondisi dan lingkungan toko.",
+      "releaseInfo": "2018",
+      "imdbRating": 5.4,
+      "genres": [
+        "Drama",
+        "Komedi"
+      ]
+    },
+    {
+      "id": "tt11911880",
+      "type": "series",
+      "name": "Pretty Little Liars",
+      "poster": "https://image.tmdb.org/t/p/w500/6wrUL1boBJIRlgwdmFKOlbhllDh.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/tO1zWnewpgRzYDZIAKfYXDoF9w5.jpg",
+      "description": "Bertempat di sebuah kota fiksi bernama Amerta di Bali, diceritakan bahwa ada empat mahasiswi yang persahabatannya menjadi retak ketika Alissa, sahabat mereka yang populer dan paling berpengaruh, dinyatakan hilang secara misterius. Satu tahun kemudian, Hanna, Ema, Sabrina dan Aria kembali berteman, disaat masing-masing dari mereka mulai menerima pesan-pesan singkat dari seseorang yang misterius bernama \"A\", yang mengancam akan membuka rahasia-rahasia gelap mereka.",
+      "releaseInfo": "2020",
+      "imdbRating": 8.7,
+      "genres": [
+        "Drama"
       ]
     },
     {
@@ -444,6 +428,36 @@
       ]
     },
     {
+      "id": "tt10428144",
+      "type": "series",
+      "name": "Sore: Istri dari Masa Depan",
+      "poster": "https://image.tmdb.org/t/p/w500/wukOWaIn8VXWywiQjjCHlYhimIv.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/cX0BeteF2eCbvpXwvaXAKdjoD8v.jpg",
+      "description": "A young man living alone in Italy faces the mysterious arrival of a woman who claims to be his time-traveling wife from the future.",
+      "releaseInfo": "2017",
+      "imdbRating": 8.7,
+      "genres": [
+        "Drama",
+        "Komedi",
+        "Sci-fi & Fantasy"
+      ]
+    },
+    {
+      "id": "tt16258352",
+      "type": "series",
+      "name": "Layangan Putus",
+      "poster": "https://image.tmdb.org/t/p/w500/28LS4D1J0lP9vvJwubc4p8GdScK.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/pKXcJgdY199IErimFBkTVZLrrCK.jpg",
+      "description": "Layangan Putus menceritakan kisah Aris dan Kinan, pasangan yang memiliki hubungan yang harmonis dan penuh cinta. Namun, di tengah kegembiraan menyambut buah hati kedua, Kinan mencium perselingkuhan suaminya.",
+      "releaseInfo": "2021",
+      "imdbRating": 5.6,
+      "genres": [
+        "Drama"
+      ]
+    },
+    {
       "id": "tt39370855",
       "type": "series",
       "name": "Night Shift for Cuties",
@@ -456,6 +470,21 @@
       "genres": [
         "Komedi",
         "Drama"
+      ]
+    },
+    {
+      "id": "tt27680951",
+      "type": "series",
+      "name": "Rencana Besar",
+      "poster": "https://image.tmdb.org/t/p/w500/6jNMUFlMh3kYvqpq9ZtxYr6S1Yl.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/mnrxuZUpTuZZFNvcVxuJp6gvzKO.jpg",
+      "description": "Sebuah bank kehilangan uang 17 Milyar, ketika diselidiki, pencurian ini hanyalah pintu bagi terbukanya kebobrokan bank yang lebih mengerikan, berhubungan dengan krisis moneter tahun 1998 dan pencalonan presiden ke depan.",
+      "releaseInfo": "2023",
+      "imdbRating": 7.5,
+      "genres": [
+        "Drama",
+        "Kejahatan"
       ]
     },
     {
@@ -489,32 +518,17 @@
       ]
     },
     {
-      "id": "tt16258352",
+      "id": "tt13628688",
       "type": "series",
-      "name": "Layangan Putus",
-      "poster": "https://image.tmdb.org/t/p/w500/28LS4D1J0lP9vvJwubc4p8GdScK.jpg",
+      "name": "Kisah Untuk Geri",
+      "poster": "https://image.tmdb.org/t/p/w500/jwgOvZl8nwoGoSFwG4Te5erQdBA.jpg",
       "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/pKXcJgdY199IErimFBkTVZLrrCK.jpg",
-      "description": "Layangan Putus menceritakan kisah Aris dan Kinan, pasangan yang memiliki hubungan yang harmonis dan penuh cinta. Namun, di tengah kegembiraan menyambut buah hati kedua, Kinan mencium perselingkuhan suaminya.",
+      "background": "https://image.tmdb.org/t/p/w780/pd4ibBuZVlQLVMgcxvS3GYB5ATG.jpg",
+      "description": "The story of the twists and turns of love between Geri and Dinda. Dinda's life changed 180º because of her father's corruption, which made her dare to ask Geri, her famous nemesis at school, to be her girlfriend. Geri agrees without realizing that their relationship is the beginning of disaster and the gateway to heartbreak.",
       "releaseInfo": "2021",
-      "imdbRating": 5.6,
+      "imdbRating": 7.8,
       "genres": [
         "Drama"
-      ]
-    },
-    {
-      "id": "tt27680951",
-      "type": "series",
-      "name": "Rencana Besar",
-      "poster": "https://image.tmdb.org/t/p/w500/6jNMUFlMh3kYvqpq9ZtxYr6S1Yl.jpg",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/mnrxuZUpTuZZFNvcVxuJp6gvzKO.jpg",
-      "description": "Sebuah bank kehilangan uang 17 Milyar, ketika diselidiki, pencurian ini hanyalah pintu bagi terbukanya kebobrokan bank yang lebih mengerikan, berhubungan dengan krisis moneter tahun 1998 dan pencalonan presiden ke depan.",
-      "releaseInfo": "2023",
-      "imdbRating": 7.5,
-      "genres": [
-        "Drama",
-        "Kejahatan"
       ]
     },
     {
@@ -560,20 +574,6 @@
       "genres": [
         "Drama",
         "Komedi"
-      ]
-    },
-    {
-      "id": "tt13628688",
-      "type": "series",
-      "name": "Kisah Untuk Geri",
-      "poster": "https://image.tmdb.org/t/p/w500/jwgOvZl8nwoGoSFwG4Te5erQdBA.jpg",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/pd4ibBuZVlQLVMgcxvS3GYB5ATG.jpg",
-      "description": "The story of the twists and turns of love between Geri and Dinda. Dinda's life changed 180º because of her father's corruption, which made her dare to ask Geri, her famous nemesis at school, to be her girlfriend. Geri agrees without realizing that their relationship is the beginning of disaster and the gateway to heartbreak.",
-      "releaseInfo": "2021",
-      "imdbRating": 7.8,
-      "genres": [
-        "Drama"
       ]
     },
     {
