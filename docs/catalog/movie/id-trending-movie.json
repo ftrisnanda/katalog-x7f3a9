@@ -21,7 +21,7 @@
       "name": "Spider-Man: Brand New Day",
       "poster": "https://image.tmdb.org/t/p/w500/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
       "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/subj7knTn4DeS6KS7qI66EQKe9i.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/r08LxMJCbf1SiJIWeyH9aJmdqwC.jpg",
       "description": "Empat tahun setelah peristiwa Spider-Man: No Way Home, Peter Parker sudah tidak ada lagi dan Spider-Man kini berada di puncak kemampuannya dalam menjaga Kota New York tetap aman. Semuanya berjalan dengan baik hingga serangkaian kejahatan yang tidak biasa menyeret Spider-Man ke dalam jaring misteri yang lebih besar dari apa pun yang pernah ia hadapi sebelumnya. Untuk menghadapi apa yang akan datang, Spider-Man tidak hanya harus berada dalam kondisi fisik dan mental terbaiknya, tetapi juga harus siap menghadapi konsekuensi dari masa lalunya!",
       "releaseInfo": "2026",
       "imdbRating": 8.4,
@@ -57,7 +57,7 @@
       "background": "https://image.tmdb.org/t/p/w780/2L9USMyzeNsSNY3wjyBhrpYZOPS.jpg",
       "description": "Just as life returns to normal, a secret mission hits a former agent-turned-househusband and his detective wife: recover a lost Joseon royal treasure.",
       "releaseInfo": "2026",
-      "imdbRating": 7.2,
+      "imdbRating": 7.4,
       "genres": [
         "Aksi",
         "Komedi"
@@ -96,22 +96,6 @@
       ]
     },
     {
-      "id": "tt38973703",
-      "type": "movie",
-      "name": "En nombre de otro",
-      "poster": "https://image.tmdb.org/t/p/w500/wCPh8HMAxXkcfvE5os2CR92qM2k.jpg",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/o8lwVSOsDpSrnxPi3C10lx1bPj3.jpg",
-      "description": "A man walks into a police station with a confession, but soon reveals a larger scheme that sets off a twisted game connected to an impossible murder.",
-      "releaseInfo": "2026",
-      "imdbRating": 7.8,
-      "genres": [
-        "Misteri",
-        "Cerita Seru",
-        "Kejahatan"
-      ]
-    },
-    {
       "id": "tt12042730",
       "type": "movie",
       "name": "Proyek Hail Mary",
@@ -125,6 +109,22 @@
         "Cerita Fiksi",
         "Petualangan",
         "Komedi"
+      ]
+    },
+    {
+      "id": "tt38973703",
+      "type": "movie",
+      "name": "En nombre de otro",
+      "poster": "https://image.tmdb.org/t/p/w500/wCPh8HMAxXkcfvE5os2CR92qM2k.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/o8lwVSOsDpSrnxPi3C10lx1bPj3.jpg",
+      "description": "A man walks into a police station with a confession, but soon reveals a larger scheme that sets off a twisted game connected to an impossible murder.",
+      "releaseInfo": "2026",
+      "imdbRating": 7.8,
+      "genres": [
+        "Misteri",
+        "Cerita Seru",
+        "Kejahatan"
       ]
     },
     {
@@ -144,22 +144,6 @@
       ]
     },
     {
-      "id": "tt39384188",
-      "type": "movie",
-      "name": "Zemsta",
-      "poster": "https://image.tmdb.org/t/p/w500/ztldH9GR4W9gnddTWnbf0lwPCb5.jpg",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/9yYJleNiTZYsdFkHh9pV1EK3DhO.jpg",
-      "description": "When a wife joins forces with her husband's ex-lover, their revenge turns into a messy but moving journey toward friendship and self-acceptance.",
-      "releaseInfo": "2026",
-      "imdbRating": 5,
-      "genres": [
-        "Komedi",
-        "Cerita Seru",
-        "Kejahatan"
-      ]
-    },
-    {
       "id": "tt33044571",
       "type": "movie",
       "name": "Aakasamlo Oka Tara",
@@ -168,10 +152,26 @@
       "background": "https://image.tmdb.org/t/p/w780/7lprnGJoCmYKaD0Bk5ujodb6YDB.jpg",
       "description": "A girl from a remote village dreams of becoming an astronaut and wishes to defy the odds and doubts from those around her.",
       "releaseInfo": "2026",
-      "imdbRating": 8.2,
+      "imdbRating": 8.1,
       "genres": [
         "Drama",
         "Percintaan"
+      ]
+    },
+    {
+      "id": "tt39384188",
+      "type": "movie",
+      "name": "Zemsta",
+      "poster": "https://image.tmdb.org/t/p/w500/ztldH9GR4W9gnddTWnbf0lwPCb5.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/cKXBKO9H18tOB7L4WBnj29gH0tO.jpg",
+      "description": "When a wife joins forces with her husband's ex-lover, their revenge turns into a messy but moving journey toward friendship and self-acceptance.",
+      "releaseInfo": "2026",
+      "imdbRating": 5.4,
+      "genres": [
+        "Komedi",
+        "Cerita Seru",
+        "Kejahatan"
       ]
     },
     {
@@ -215,52 +215,9 @@
       "background": "https://image.tmdb.org/t/p/w780/rjZyftXMGmrMMxvbULQpacqhkSi.jpg",
       "description": "Pada hari terburuk dan tergila dalam hidupnya, Joy si ibu tunggal berjuang menepati satu janji kecil kepada putrinya dalam komedi yang dibintangi Cameron Diaz ini.",
       "releaseInfo": "2026",
-      "imdbRating": 6.3,
+      "imdbRating": 6.4,
       "genres": [
         "Komedi"
-      ]
-    },
-    {
-      "id": "tt8814476",
-      "type": "movie",
-      "name": "Supergirl",
-      "poster": "https://image.tmdb.org/t/p/w500/qn4wWonvYGQbf8X4s2VwIqv1acc.jpg",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/54KIfdTEzOliHDKx0OkzYGqAICx.jpg",
-      "description": "When an unexpected and ruthless adversary strikes too close to home, Kara Zor-El, aka Supergirl, reluctantly joins forces with an unlikely companion on an epic, interstellar journey of vengeance and justice.",
-      "releaseInfo": "2026",
-      "imdbRating": 6.6,
-      "genres": [
-        "Aksi",
-        "Petualangan",
-        "Cerita Fiksi"
-      ]
-    },
-    {
-      "id": "tt37803364",
-      "type": "movie",
-      "name": "가능한 사랑",
-      "poster": "https://image.tmdb.org/t/p/w500/x6jswQmB10lv3CEZhO4yCWoHhpp.jpg",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/k0BY5D4Ya6NHhsvNYMmaabpvUtS.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": 7.4,
-      "genres": [
-        "Drama"
-      ]
-    },
-    {
-      "id": "tt38866383",
-      "type": "movie",
-      "name": "अधूरे हम अधूरे तुम",
-      "poster": "https://image.tmdb.org/t/p/w500/5pjw3oUhvXzcAxeDPkWz7q84Kgi.jpg",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/rfe521QoAHqZteElMuI0PSOQEIb.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": 10,
-      "genres": [
-        "Komedi",
-        "Percintaan"
       ]
     },
     {
@@ -279,33 +236,19 @@
       ]
     },
     {
-      "id": "tt38907741",
+      "id": "tt32141377",
       "type": "movie",
-      "name": "Confinement",
-      "poster": "https://image.tmdb.org/t/p/w500/i92X6pBSqZgHAvIX28p0AZJU8xz.jpg",
+      "name": "28 Years Later: The Bone Temple",
+      "poster": "https://image.tmdb.org/t/p/w500/kK1BGkG3KAvWB0WMV1DfOx9yTMZ.jpg",
       "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/xQbHmeJdT95pSDMzP92CrvjceBh.jpg",
-      "description": "Pregnant and recently widowed, Stella is taken in by her late husband’s estranged family. But beneath their generosity lies something deeply unsettling, leaving Stella fighting for her life as their obsession with her unborn child turns deadly.",
+      "background": "https://image.tmdb.org/t/p/w780/hHDNOlATHhre4eZ7aYz5cdyJLik.jpg",
+      "description": "Dr. Kelson finds himself in a shocking new relationship - with consequences that could change the world as they know it - and Spike's encounter with Jimmy Crystal becomes a nightmare he can't escape.",
       "releaseInfo": "2026",
-      "imdbRating": 6,
+      "imdbRating": 7.1,
       "genres": [
+        "Kengerian",
         "Cerita Seru",
-        "Kengerian"
-      ]
-    },
-    {
-      "id": "tt38192494",
-      "type": "movie",
-      "name": "Scene",
-      "poster": "https://image.tmdb.org/t/p/w500/kfc4w3OX8QsFm8f9MPUdmGheNl3.jpg",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/uCWVDfnITA1vemQ3WlPAafg4F5n.jpg",
-      "description": "Inbaraj, a police officer, is forced to come back from retirement when a new case resembles one he closed years ago. This time, he must solve it with a chaotic and troublesome team. As they struggle to work together and deal with the twists and turns of the case, the investigation takes them on a chaotic and unpredictable ride.",
-      "releaseInfo": "2026",
-      "imdbRating": 7.8,
-      "genres": [
-        "Komedi",
-        "Cerita Seru"
+        "Cerita Fiksi"
       ]
     },
     {
@@ -315,158 +258,11 @@
       "poster": "https://image.tmdb.org/t/p/w500/dueFqKLvjftnELZaGYwY7xinfaI.jpg",
       "posterShape": "poster",
       "background": "https://image.tmdb.org/t/p/w780/ufSwlnECLoUbBjPrFqEQcWBzHwc.jpg",
+      "description": "The story of Michael Jackson, one of the most influential artists the world has ever known, and his life beyond the music. His journey from the discovery of his extraordinary talent as the lead of the Jackson Five, to the visionary artist whose creative ambition fueled a relentless pursuit to become the biggest entertainer in the world, highlighting both his life off-stage and some of the most iconic performances from his early solo career.",
       "releaseInfo": "2026",
       "imdbRating": 8.5,
       "genres": [
         "Musik",
-        "Drama"
-      ]
-    },
-    {
-      "id": "tt32333324",
-      "type": "movie",
-      "name": "Batman: Knightfall Part 1: Knightfall",
-      "poster": "https://image.tmdb.org/t/p/w500/360qdtu2hLnqMu8SVHMywn420w1.jpg",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/caBIySpwuFi2i7ynvHIlnxJLOdN.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": 8.9,
-      "genres": [
-        "Animasi",
-        "Aksi",
-        "Petualangan",
-        "Drama"
-      ]
-    },
-    {
-      "id": "tt44090225",
-      "type": "movie",
-      "name": "Hail Mary",
-      "poster": "https://image.tmdb.org/t/p/w500/3AwDx1ltLo7ueIe625XyfBeVuu1.jpg",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/79U66ITUw5N0mbJ6v7s1BntJsv5.jpg",
-      "description": "Madhu, a school bus driver in Kochi, whose peaceful life takes an unexpected turn when the Kerala Police reopen a 23-year-old cold case involving a missing girl.",
-      "releaseInfo": "2026",
-      "imdbRating": 7.5,
-      "genres": [
-        "Cerita Seru",
-        "Kejahatan",
-        "Misteri",
-        "Aksi"
-      ]
-    },
-    {
-      "id": "tt37042061",
-      "type": "movie",
-      "name": "Marcha das Onças",
-      "poster": "https://image.tmdb.org/t/p/w500/AhokH62aK8wJ8ZUIVbUVgzxEjxr.jpg",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/6KASJGfs5bKPHbMeDHUWIQ2HQTB.jpg",
-      "description": "Follow the journey of three jaguars in the Pantanal region.",
-      "releaseInfo": "2026",
-      "imdbRating": 8.1,
-      "genres": [
-        "Dokumenter"
-      ]
-    },
-    {
-      "id": "tt38884617",
-      "type": "movie",
-      "name": "Give Me Some Sugah",
-      "poster": "https://image.tmdb.org/t/p/w500/vMKcxhnR9ZLpJZLADFsFA7D6TP8.jpg",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/5XVXXqwh4hTQuumWzALn3R3Yf89.jpg",
-      "description": "A Chicago bakery owner is stunned by a miraculous discovery that challenges her to reclaim lost time, heal old wounds, and find purpose in the unexpected.",
-      "releaseInfo": "2026",
-      "imdbRating": 7.6,
-      "genres": [
-        "Drama"
-      ]
-    },
-    {
-      "id": "tt32916440",
-      "type": "movie",
-      "name": "Marty Supreme",
-      "poster": "https://image.tmdb.org/t/p/w500/lYWEXbQgRTR4ZQleSXAgRbxAjvq.jpg",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/qKWDHofjMHPSEOTLaixkC9ZmjTT.jpg",
-      "description": "Marty Mauser, seorang pemuda dengan mimpi yang tak seorang pun hormati, berjuang mati-matian untuk meraih kejayaan.",
-      "releaseInfo": "2025",
-      "imdbRating": 7.4,
-      "genres": [
-        "Drama",
-        "Cerita Seru"
-      ]
-    },
-    {
-      "id": "tt14371256",
-      "type": "movie",
-      "name": "Klara and the Sun",
-      "poster": "https://image.tmdb.org/t/p/w500/xqovj2p6HRsgHxN81qYAYF4StgM.jpg",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/hvOwnZAskObHN3jAffyXV1X1rg2.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": 6.4,
-      "genres": [
-        "Cerita Fiksi",
-        "Drama"
-      ]
-    },
-    {
-      "id": "tt5950044",
-      "type": "movie",
-      "name": "Superman",
-      "poster": "https://image.tmdb.org/t/p/w500/vqwxWFADURzHOD7gpErhrY994T.jpg",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/uSB5Qjieirfvy5nUoCyWaGzOizY.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": 7.3,
-      "genres": [
-        "Cerita Fiksi",
-        "Petualangan",
-        "Aksi"
-      ]
-    },
-    {
-      "id": "tt39379537",
-      "type": "movie",
-      "name": "Felicidades",
-      "poster": "https://image.tmdb.org/t/p/w500/8EuQa6PTrFB1zniPoWeftZTcJgO.jpg",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/t5x49EhdIzWTn6VKZt94IFxYZd1.jpg",
-      "description": "Amid marital turmoil and a canceled birthday celebration, a couple faces unexpected guests, including a medium, who force everyone's secrets out.",
-      "releaseInfo": "2026",
-      "imdbRating": 5.3,
-      "genres": [
-        "Komedi"
-      ]
-    },
-    {
-      "id": "tt31170389",
-      "type": "movie",
-      "name": "Evil Dead Burn",
-      "poster": "https://image.tmdb.org/t/p/w500/uRxrNXQWkHoENm3nwVOZDYSCx2F.jpg",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/o0jkkpcN81QqSl8DMLScBCXyUH9.jpg",
-      "description": "Setelah kematian suaminya yang mendadak, Alice mencari penghiburan di antara keluarga yang tersisa—keturunan seorang peneliti terkemuka tentang kerasukan setan. Saat mertuanya berubah satu per satu menjadi makhluk yang memakan rasa takut, ia menyadari bahwa sumpah yang diucapkannya semasa hidup tetap berlaku bahkan setelah kematian.",
-      "releaseInfo": "2026",
-      "imdbRating": 7.5,
-      "genres": [
-        "Kengerian"
-      ]
-    },
-    {
-      "id": "tt38354266",
-      "type": "movie",
-      "name": "Chor Nikal Ke Bhaga 2",
-      "poster": "https://image.tmdb.org/t/p/w500/9SmqfBuxlnybVeeV0IziY4N2rCv.jpg",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/hflmFzOxsxxBrHifrGfMiohqJEw.jpg",
-      "description": "Cornered and on the run, master thief Neha faces vengeful enemies who blackmail her into pulling off an impossible cruise heist: swiping a royal crown.",
-      "releaseInfo": "2026",
-      "imdbRating": 4.6,
-      "genres": [
-        "Aksi",
         "Drama"
       ]
     },
@@ -487,6 +283,67 @@
       ]
     },
     {
+      "id": "tt7526136",
+      "type": "movie",
+      "name": "Heart of the Beast",
+      "poster": "https://image.tmdb.org/t/p/w500/6sYemVUn79UPKz1ZsSG6kPU4RVy.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/yE766yhgg98tKwTKd8CyNvAtmn6.jpg",
+      "description": "After a harrowing plane crash, Special Forces officer James Belmont and his combat dog, Odin, find themselves stranded deep in the Alaskan wilderness. Together, they are forced into a brutal fight for survival against the elements.",
+      "releaseInfo": "2026",
+      "imdbRating": 7.9,
+      "genres": [
+        "Petualangan",
+        "Cerita Seru"
+      ]
+    },
+    {
+      "id": "tt32916440",
+      "type": "movie",
+      "name": "Marty Supreme",
+      "poster": "https://image.tmdb.org/t/p/w500/lYWEXbQgRTR4ZQleSXAgRbxAjvq.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/qKWDHofjMHPSEOTLaixkC9ZmjTT.jpg",
+      "description": "Marty Mauser, seorang pemuda dengan mimpi yang tak seorang pun hormati, berjuang mati-matian untuk meraih kejayaan.",
+      "releaseInfo": "2025",
+      "imdbRating": 7.4,
+      "genres": [
+        "Drama",
+        "Cerita Seru"
+      ]
+    },
+    {
+      "id": "tt38866383",
+      "type": "movie",
+      "name": "Adhure Hum Adhure Tum",
+      "poster": "https://image.tmdb.org/t/p/w500/5pjw3oUhvXzcAxeDPkWz7q84Kgi.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/rfe521QoAHqZteElMuI0PSOQEIb.jpg",
+      "description": "Former cricket star Raghav Dhawan scrambles to reclaim his life and estranged wife, only to find her dating the captain of the team he coaches.",
+      "releaseInfo": "2026",
+      "imdbRating": 10,
+      "genres": [
+        "Komedi",
+        "Percintaan"
+      ]
+    },
+    {
+      "id": "tt5950044",
+      "type": "movie",
+      "name": "Superman",
+      "poster": "https://image.tmdb.org/t/p/w500/vqwxWFADURzHOD7gpErhrY994T.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/uSB5Qjieirfvy5nUoCyWaGzOizY.jpg",
+      "description": "Superman, a journalist in Metropolis, embarks on a journey to reconcile his Kryptonian heritage with his human upbringing as Clark Kent.",
+      "releaseInfo": "2025",
+      "imdbRating": 7.3,
+      "genres": [
+        "Cerita Fiksi",
+        "Petualangan",
+        "Aksi"
+      ]
+    },
+    {
       "id": "tt28650488",
       "type": "movie",
       "name": "The Super Mario Galaxy Movie",
@@ -504,32 +361,155 @@
       ]
     },
     {
-      "id": "tt51000136",
+      "id": "tt38884617",
       "type": "movie",
-      "name": "The Chosen: The Three Kings",
-      "poster": "https://image.tmdb.org/t/p/w500/pNqSTOACufAVr8GPLz0qXmxAYNs.jpg",
+      "name": "Give Me Some Sugah",
+      "poster": "https://image.tmdb.org/t/p/w500/vMKcxhnR9ZLpJZLADFsFA7D6TP8.jpg",
       "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/g1usV1NkXUuq6gasZkxn0RzAFTx.jpg",
-      "description": "An impossible bright light over the tiny town of Bethlehem astonishes even distant lands. But for three kings, it fulfills a prophecy signaling the birth of a new ruler. Terrified of regime change or even death, they set out on a high-stakes journey to pay tribute to the newborn king. But when they arrive, their shocking discovery changes their lives, and the entire world, forever.",
+      "background": "https://image.tmdb.org/t/p/w780/5XVXXqwh4hTQuumWzALn3R3Yf89.jpg",
       "releaseInfo": "2026",
-      "imdbRating": 6.7,
+      "imdbRating": 7.7,
       "genres": [
         "Drama"
       ]
     },
     {
-      "id": "tt39370926",
+      "id": "tt8814476",
       "type": "movie",
-      "name": "Serangan Balik",
-      "poster": "https://image.tmdb.org/t/p/w500/9wypfSz5OyWnew6mt5hviGw6WhM.jpg",
+      "name": "Supergirl",
+      "poster": "https://image.tmdb.org/t/p/w500/qn4wWonvYGQbf8X4s2VwIqv1acc.jpg",
       "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/bxT6ud2OdlLDn97mb2Ru1mefkes.jpg",
-      "description": "Ketika geng mematikan menyerbu rumah terpencilnya, seorang veteran yang dihantui rasa bersalah dan cucu-cucu yang nyaris tak dikenalnya harus bersatu demi bertahan hidup.",
+      "background": "https://image.tmdb.org/t/p/w780/54KIfdTEzOliHDKx0OkzYGqAICx.jpg",
       "releaseInfo": "2026",
-      "imdbRating": 6.8,
+      "imdbRating": 6.6,
       "genres": [
         "Aksi",
+        "Petualangan",
+        "Cerita Fiksi"
+      ]
+    },
+    {
+      "id": "tt14371256",
+      "type": "movie",
+      "name": "Klara and the Sun",
+      "poster": "https://image.tmdb.org/t/p/w500/xqovj2p6HRsgHxN81qYAYF4StgM.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/hvOwnZAskObHN3jAffyXV1X1rg2.jpg",
+      "description": "When Klara, an Artificial Friend who wants nothing more than to find the perfect home, meets Josie, each immediately senses a kindred spirit in the other. Josie has a fraught relationship with her mother and they've suffered great loss, but Klara's innocent wonder and unwavering loyalty begin to heal the family and bring light to Josie's complicated world.",
+      "releaseInfo": "2026",
+      "imdbRating": 6.4,
+      "genres": [
+        "Cerita Fiksi",
+        "Drama"
+      ]
+    },
+    {
+      "id": "tt32565993",
+      "type": "movie",
+      "name": "The Sheep Detectives",
+      "poster": "https://image.tmdb.org/t/p/w500/iKy5460GdsoknM8ppmGlJbKxAKa.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/g6uEVedSBXsZ3QuXKP4WDCeSsOy.jpg",
+      "description": "Ketika petani mereka yang tercinta ditemukan tewas dalam keadaan misterius, sekawanan domba menyimpulkan bahwa mereka harus memecahkan sendiri pembunuhan itu, meskipun artinya meninggalkan padang mereka untuk pertama kalinya dan menghadapi kenyataan bahwa dunia manusia tidak sesederhana yang terlihat di buku.",
+      "releaseInfo": "2026",
+      "imdbRating": 7.8,
+      "genres": [
+        "Komedi",
+        "Misteri",
+        "Keluarga"
+      ]
+    },
+    {
+      "id": "tt32333324",
+      "type": "movie",
+      "name": "Batman: Knightfall Part 1: Knightfall",
+      "poster": "https://image.tmdb.org/t/p/w500/360qdtu2hLnqMu8SVHMywn420w1.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/caBIySpwuFi2i7ynvHIlnxJLOdN.jpg",
+      "description": "Arkham Asylum has been destroyed, and all its inmates have been unleashed upon Gotham City. As Batman races to round up some of his greatest enemies, he is pushed to his physical and mental limits and into a final confrontation with a new threat: the man called Bane!",
+      "releaseInfo": "2026",
+      "imdbRating": 8.9,
+      "genres": [
+        "Animasi",
+        "Aksi",
+        "Petualangan",
+        "Drama"
+      ]
+    },
+    {
+      "id": "tt31170389",
+      "type": "movie",
+      "name": "Evil Dead Burn",
+      "poster": "https://image.tmdb.org/t/p/w500/uRxrNXQWkHoENm3nwVOZDYSCx2F.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/o0jkkpcN81QqSl8DMLScBCXyUH9.jpg",
+      "description": "Setelah kematian suaminya yang mendadak, Alice mencari penghiburan di antara keluarga yang tersisa—keturunan seorang peneliti terkemuka tentang kerasukan setan. Saat mertuanya berubah satu per satu menjadi makhluk yang memakan rasa takut, ia menyadari bahwa sumpah yang diucapkannya semasa hidup tetap berlaku bahkan setelah kematian.",
+      "releaseInfo": "2026",
+      "imdbRating": 7.5,
+      "genres": [
+        "Kengerian"
+      ]
+    },
+    {
+      "id": "tt32093575",
+      "type": "movie",
+      "name": "Scary Movie",
+      "poster": "https://image.tmdb.org/t/p/w500/znHT8peERZRWG1ME3r0Db0EV8k8.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/xWBiXclrRmTggQHMRsIn84YHavs.jpg",
+      "description": "Twenty-six years after outrunning a suspiciously familiar masked killer, the Core Four are back in the killer's crosshairs and no horror movie IP is safe.",
+      "releaseInfo": "2026",
+      "imdbRating": 6.2,
+      "genres": [
+        "Komedi"
+      ]
+    },
+    {
+      "id": "tt17490712",
+      "type": "movie",
+      "name": "Mortal Kombat II",
+      "poster": "https://image.tmdb.org/t/p/w500/hwRdDFIhaEmpRgoki805YvyyjZf.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/kKffDryQNDBNvj1tllxKDrAUZ3w.jpg",
+      "description": "The fan favorite champions—now joined by Johnny Cage himself—are pitted against one another in the ultimate, no-holds barred, gory battle to defeat the dark rule of Shao Kahn that threatens the very existence of the Earthrealm and its defenders.",
+      "releaseInfo": "2026",
+      "imdbRating": 7.6,
+      "genres": [
+        "Aksi",
+        "Fantasi",
+        "Petualangan"
+      ]
+    },
+    {
+      "id": "tt44090225",
+      "type": "movie",
+      "name": "Hail Mary",
+      "poster": "https://image.tmdb.org/t/p/w500/3AwDx1ltLo7ueIe625XyfBeVuu1.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/79U66ITUw5N0mbJ6v7s1BntJsv5.jpg",
+      "description": "Madhu, a school bus driver in Kochi, whose peaceful life takes an unexpected turn when the Kerala Police reopen a 23-year-old cold case involving a missing girl.",
+      "releaseInfo": "2026",
+      "imdbRating": 7.3,
+      "genres": [
+        "Cerita Seru",
         "Kejahatan",
+        "Misteri",
+        "Aksi"
+      ]
+    },
+    {
+      "id": "tt34515768",
+      "type": "movie",
+      "name": "O.M: Operation Mole",
+      "poster": "https://image.tmdb.org/t/p/w500/gWWedXJXLrEaKCTrC4nMPPumDSb.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/j5jCctDZAN1uV0NJGnikQ9O38kr.jpg",
+      "description": "Set across the temple corridors of Tirupati and Tiruvannamalai, an elite undercover operative infiltrates a sprawling transnational red sanders syndicate. As criminal politics escalate, a covert task force launches Operation Mole to dismantle the cartel from within.",
+      "releaseInfo": "2026",
+      "imdbRating": 7.5,
+      "genres": [
+        "Kejahatan",
+        "Aksi",
         "Cerita Seru"
       ]
     }
