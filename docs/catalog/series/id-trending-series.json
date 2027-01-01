@@ -9,7 +9,7 @@
       "background": "https://image.tmdb.org/t/p/w780/wqN3ZqCQfVYuLFowJ0vBFijcpQH.jpg",
       "description": "Tak ada yang istimewa pada diri Harry Potter—begitulah kata Bibi Petunia. Namun, datangnya surat misterius dari Hogwarts membuka pintu menuju dunia sihir tersembunyi, persahabatan, dan petualangan. Di balik dinding Hogwarts, tersimpan banyak rahasia gelap. Harry harus mengerahkan nyali untuk menghadapi penyihir paling jahat yang pernah ada.",
       "releaseInfo": "2026",
-      "imdbRating": 7.9,
+      "imdbRating": 7.8,
       "genres": [
         "Sci-fi & Fantasy",
         "Aksi & Petualangan"
@@ -32,6 +32,38 @@
       ]
     },
     {
+      "id": "tt37196475",
+      "type": "series",
+      "name": "Frisco King",
+      "poster": "https://image.tmdb.org/t/p/w500/9wNdTWthGpTZZaOBKlO07pK77pU.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/6XqgGafxytktuDAdVBmDpJxzEnT.jpg",
+      "description": "New Orleans gangster Russell Lee Washington Jr. lands in Frisco, Texas, where he transforms small hustles into big business, with the help of an ambitious protégé, a loyal driver, and a growing network of eccentric partners.",
+      "releaseInfo": "2026",
+      "imdbRating": 8,
+      "genres": [
+        "Kejahatan",
+        "Drama",
+        "Komedi"
+      ]
+    },
+    {
+      "id": "tt32375763",
+      "type": "series",
+      "name": "12 12 12",
+      "poster": "https://image.tmdb.org/t/p/w500/8q6BvFQuKM1Rud4E9NQDaMGy9EL.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/z4yapsAbr8wV7BnMyhB8CzYOevJ.jpg",
+      "description": "Sebuah perampokan butuh 12 bulan perencanaan, 12 jam eksekusi dan pencuri yang tak tertangkap dalam 12 hari tak akan pernah tertangkap. Melintasi tiga lini masa yang memacu adrenalin, seorang agen FBI dan penjahat kawakan berhadapan dalam permainan kucing-kucingan yang mematikan di seantero Eropa.",
+      "releaseInfo": "2026",
+      "imdbRating": 6.3,
+      "genres": [
+        "Aksi & Petualangan",
+        "Kejahatan",
+        "Drama"
+      ]
+    },
+    {
       "id": "tt8962124",
       "type": "series",
       "name": "Emily in Paris",
@@ -44,6 +76,20 @@
       "genres": [
         "Drama",
         "Komedi"
+      ]
+    },
+    {
+      "id": "tt31938062",
+      "type": "series",
+      "name": "The Pitt",
+      "poster": "https://image.tmdb.org/t/p/w500/kvFSpESyBZMjaeOJDx7RS3P1jey.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/7Sgo1XdCrIpJpiNsTPMi9vwKSuC.jpg",
+      "description": "The staff of Pittsburgh's Trauma Medical Center work around the clock to save lives in an overcrowded and underfunded emergency department.",
+      "releaseInfo": "2025",
+      "imdbRating": 8.7,
+      "genres": [
+        "Drama"
       ]
     },
     {
@@ -63,19 +109,33 @@
       ]
     },
     {
-      "id": "tt37196475",
+      "id": "tt7631058",
       "type": "series",
-      "name": "Frisco King",
-      "poster": "https://image.tmdb.org/t/p/w500/9wNdTWthGpTZZaOBKlO07pK77pU.jpg",
+      "name": "The Lord of the Rings: Cincin Kekuasaan",
+      "poster": "https://image.tmdb.org/t/p/w500/tl5Vr3SEaBTPz4blxcQUHAvfxpa.jpg",
       "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/4rBugdmBu7ZgrWnh5Gp5qgwvdQ.jpg",
-      "description": "New Orleans gangster Russell Lee Washington Jr. lands in Frisco, Texas, where he transforms small hustles into big business, with the help of an ambitious protégé, a loyal driver, and a growing network of eccentric partners.",
-      "releaseInfo": "2026",
-      "imdbRating": 8.3,
+      "background": "https://image.tmdb.org/t/p/w780/i1phX1JpaqSnHBBGta6LBFYVCZq.jpg",
+      "description": "Dimulai pada satu masa yang relatif damai, kita ikuti serangkaian pemeran karakter saat mereka menghadapi kembalinya kejahatan di Bumi Tengah. Dari kedalaman tergelap Pegunungan Berkabut, ke hutan Lindon yang megah, ke kerajaan pulau Númenor yang menakjubkan, hingga jangkauan terjauh dari peta, kerajaan-kerajaan dan para karakter ini akan mengukir warisan yang hidup lama setelah mereka pergi.",
+      "releaseInfo": "2022",
+      "imdbRating": 7.2,
       "genres": [
-        "Kejahatan",
-        "Drama",
-        "Komedi"
+        "Aksi & Petualangan",
+        "Sci-fi & Fantasy"
+      ]
+    },
+    {
+      "id": "tt8014982",
+      "type": "series",
+      "name": "The Body",
+      "poster": "https://image.tmdb.org/t/p/w500/zleCYDRbW5mKwgZwVK4SNIrKXWx.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/hYJqUoXRZnodGxgVZTM8uwr5kbC.jpg",
+      "description": "Pada malam Halloween, tim tari perempuan terjerat rasa bersalah karena melanggar aturan agama Katolik, hasrat tak suci, dan penampakan gaib saat ritual penerimaan berakhir kacau.",
+      "releaseInfo": "2026",
+      "imdbRating": 8.1,
+      "genres": [
+        "Misteri",
+        "Drama"
       ]
     },
     {
@@ -112,33 +172,16 @@
       ]
     },
     {
-      "id": "tt32375763",
+      "id": "tt35685457",
       "type": "series",
-      "name": "12 12 12",
-      "poster": "https://image.tmdb.org/t/p/w500/8q6BvFQuKM1Rud4E9NQDaMGy9EL.jpg",
+      "name": "Tantara",
+      "poster": "https://image.tmdb.org/t/p/w500/5SzLNVXBqpukDEwYkkocXZy8dd.jpg",
       "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/z4yapsAbr8wV7BnMyhB8CzYOevJ.jpg",
-      "description": "Sebuah perampokan butuh 12 bulan perencanaan, 12 jam eksekusi dan pencuri yang tak tertangkap dalam 12 hari tak akan pernah tertangkap. Melintasi tiga lini masa yang memacu adrenalin, seorang agen FBI dan penjahat kawakan berhadapan dalam permainan kucing-kucingan yang mematikan di seantero Eropa.",
+      "background": "https://image.tmdb.org/t/p/w780/dyTzrmDkl2lcV7vd9YvP2CKvwKX.jpg",
+      "description": "Dalam tahun-tahun penuh penindasan dan ketakutan, dunia pertunjukan Korea bertahan dan menjaga impian—bertarung demi panggung untuk mengubah kegigihan menjadi kejayaan.",
       "releaseInfo": "2026",
-      "imdbRating": 6.3,
+      "imdbRating": 8,
       "genres": [
-        "Aksi & Petualangan",
-        "Kejahatan",
-        "Drama"
-      ]
-    },
-    {
-      "id": "tt8014982",
-      "type": "series",
-      "name": "The Body",
-      "poster": "https://image.tmdb.org/t/p/w500/zleCYDRbW5mKwgZwVK4SNIrKXWx.jpg",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/hYJqUoXRZnodGxgVZTM8uwr5kbC.jpg",
-      "description": "Pada malam Halloween, tim tari perempuan terjerat rasa bersalah karena melanggar aturan agama Katolik, hasrat tak suci, dan penampakan gaib saat ritual penerimaan berakhir kacau.",
-      "releaseInfo": "2026",
-      "imdbRating": 8.1,
-      "genres": [
-        "Misteri",
         "Drama"
       ]
     },
@@ -159,96 +202,6 @@
       ]
     },
     {
-      "id": "tt35685457",
-      "type": "series",
-      "name": "Tantara",
-      "poster": "https://image.tmdb.org/t/p/w500/5SzLNVXBqpukDEwYkkocXZy8dd.jpg",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/dyTzrmDkl2lcV7vd9YvP2CKvwKX.jpg",
-      "description": "Dalam tahun-tahun penuh penindasan dan ketakutan, dunia pertunjukan Korea bertahan dan menjaga impian—bertarung demi panggung untuk mengubah kegigihan menjadi kejayaan.",
-      "releaseInfo": "2026",
-      "imdbRating": 8,
-      "genres": [
-        "Drama"
-      ]
-    },
-    {
-      "id": "tt11198330",
-      "type": "series",
-      "name": "House of the Dragon",
-      "poster": "https://image.tmdb.org/t/p/w500/7V0Ebks0GgpKvQ7QbLAIdX5dos4.jpg",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/577eXC8wFQT0eUrJcgznSiFPRmk.jpg",
-      "description": "Seri prekuel menemukan dinasti Targaryen di puncak mutlak kekuatannya, dengan lebih dari 15 naga di bawah kuk mereka. Sebagian besar kerajaan—nyata dan imajinasi—hancur dari ketinggian seperti itu. Dalam kasus Targaryen, kejatuhan lambat mereka dimulai hampir 193 tahun sebelum peristiwa Game of Thrones, ketika Raja Viserys Targaryen melanggar tradisi seabad dengan menamai putrinya Rhaenyra pewaris Tahta Besi. Tetapi ketika Viserys kemudian menjadi ayah seorang putra, pengadilan terkejut ketika Rhaenyra mempertahankan statusnya sebagai ahli warisnya, dan benih perpecahan menabur gesekan di seluruh kerajaan.",
-      "releaseInfo": "2022",
-      "imdbRating": 8.4,
-      "genres": [
-        "Sci-fi & Fantasy",
-        "Drama",
-        "Aksi & Petualangan"
-      ]
-    },
-    {
-      "id": "tt31938062",
-      "type": "series",
-      "name": "The Pitt",
-      "poster": "https://image.tmdb.org/t/p/w500/kvFSpESyBZMjaeOJDx7RS3P1jey.jpg",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/7Sgo1XdCrIpJpiNsTPMi9vwKSuC.jpg",
-      "description": "The staff of Pittsburgh's Trauma Medical Center work around the clock to save lives in an overcrowded and underfunded emergency department.",
-      "releaseInfo": "2025",
-      "imdbRating": 8.7,
-      "genres": [
-        "Drama"
-      ]
-    },
-    {
-      "id": "tt7631058",
-      "type": "series",
-      "name": "The Lord of the Rings: Cincin Kekuasaan",
-      "poster": "https://image.tmdb.org/t/p/w500/tl5Vr3SEaBTPz4blxcQUHAvfxpa.jpg",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/uVOcz7JBOuZxsx9IYpx6Ah174LX.jpg",
-      "description": "Dimulai pada satu masa yang relatif damai, kita ikuti serangkaian pemeran karakter saat mereka menghadapi kembalinya kejahatan di Bumi Tengah. Dari kedalaman tergelap Pegunungan Berkabut, ke hutan Lindon yang megah, ke kerajaan pulau Númenor yang menakjubkan, hingga jangkauan terjauh dari peta, kerajaan-kerajaan dan para karakter ini akan mengukir warisan yang hidup lama setelah mereka pergi.",
-      "releaseInfo": "2022",
-      "imdbRating": 7.2,
-      "genres": [
-        "Aksi & Petualangan",
-        "Sci-fi & Fantasy"
-      ]
-    },
-    {
-      "id": "tt0388629",
-      "type": "series",
-      "name": "One Piece",
-      "poster": "https://image.tmdb.org/t/p/w500/8f33Q5AuM2G5ZqFeusbIqDjr3cI.jpg",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/2rmK7mnchw9Xr3XdiTFSxTTLXqv.jpg",
-      "description": "Gol D Roger dikenal sebagai Raja Bajak Laut, Orang terkuat dan paling terkenal yang pernah mengarungi Grand Line. Penangkapan dan Eksekusi Roger oleh Pemerintahan Dunia telah membawa perubahan di seluruh dunia. Kata kata terakhir sebelum kematiannya mengungkapkan lokasi dari harta karun terbesar di dunia, One Piece. Inilah awal dari era bajak laut, semua orang bermimpi menemukan One Piece (yang mana menjanjikan harta dan tahta yang tak terhingga jumlahnya), dan tentunya merebut gelar dari orang yang pertama menemukannya, gelar Raja Bajak Laut. Monkey D Luffy.",
-      "releaseInfo": "1999",
-      "imdbRating": 8.8,
-      "genres": [
-        "Aksi & Petualangan",
-        "Komedi",
-        "Animasi"
-      ]
-    },
-    {
-      "id": "tt31710249",
-      "type": "series",
-      "name": "Stick",
-      "poster": "https://image.tmdb.org/t/p/w500/3zkHz1s4PpukMJRs3npzbGK10iV.jpg",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/2Bt2uXrIOQASBAsni2AGGqCCF14.jpg",
-      "description": "Pryce Cahill sedang di ambang kejayaan ketika amukan di lapangan golf hancurkan karirnya. Kini, demi bertahan, dia bersikeras membimbing Santi, remaja fenomenal yang berpotensi dan mungkin menyelamatkan dirinya sendiri.",
-      "releaseInfo": "2025",
-      "imdbRating": 7.4,
-      "genres": [
-        "Komedi",
-        "Drama"
-      ]
-    },
-    {
       "id": "tt23664162",
       "type": "series",
       "name": "The Åre Murders",
@@ -262,22 +215,6 @@
         "Drama",
         "Kejahatan",
         "Misteri"
-      ]
-    },
-    {
-      "id": "tt26545992",
-      "type": "series",
-      "name": "Lanterns",
-      "poster": "https://image.tmdb.org/t/p/w500/23JHczmoLS41U760uaBNKZ3mLst.jpg",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/wJjnJbVUwPz0GADAgpFt9nWtzUu.jpg",
-      "description": "Two intergalactic cops, new recruit John Stewart and Lantern legend Hal Jordan, are drawn into a dark, Earth-based mystery as they investigate a murder in the American heartland.",
-      "releaseInfo": "2026",
-      "imdbRating": 8.1,
-      "genres": [
-        "Drama",
-        "Misteri",
-        "Sci-fi & Fantasy"
       ]
     },
     {
@@ -312,63 +249,17 @@
       ]
     },
     {
-      "id": "tt41939482",
+      "id": "tt31710249",
       "type": "series",
-      "name": "Sacred Jewel",
-      "poster": "https://image.tmdb.org/t/p/w500/tBuaSpNvlRcHXbL5GonERovEFxR.jpg",
+      "name": "Stick",
+      "poster": "https://image.tmdb.org/t/p/w500/3zkHz1s4PpukMJRs3npzbGK10iV.jpg",
       "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/sq3p0mhsTk7WBfZlVQC4t4JPEpV.jpg",
-      "description": "Tahun 1258, di ambang kekalahan setelah hampir tiga dekade perang dengan Mongol, kaisar Goryeo perintahkan pengambilan Permata Suci Avalokitesvara. Unit elite Yabyeolcho meninggalkan Gangdo mencari harapan terakhir ini, melalui negeri yang rusak dan Baekdu-daegan sembari menghindari pasukan Mongol. Saat tiba di daratan utama, ternyata Goryeo hancur dan mereka dikejar unit Mongol paling mematikan.",
-      "releaseInfo": "2026",
-      "imdbRating": 7,
+      "background": "https://image.tmdb.org/t/p/w780/2Bt2uXrIOQASBAsni2AGGqCCF14.jpg",
+      "description": "Pryce Cahill sedang di ambang kejayaan ketika amukan di lapangan golf hancurkan karirnya. Kini, demi bertahan, dia bersikeras membimbing Santi, remaja fenomenal yang berpotensi dan mungkin menyelamatkan dirinya sendiri.",
+      "releaseInfo": "2025",
+      "imdbRating": 7.5,
       "genres": [
-        "Drama",
-        "Aksi & Petualangan"
-      ]
-    },
-    {
-      "id": "tt18224594",
-      "type": "series",
-      "name": "Blade Runner 2099",
-      "poster": "https://image.tmdb.org/t/p/w500/d8IKBDXQvj3d6clsjqydT4xcw14.jpg",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/rACaCUxa8WAxkqdpZl0vGqBmIJg.jpg",
-      "description": "Cora, seorang buronan yang beralih menjadi Blade Runner, bermitra dengan Olwen, seorang Replicant yang sedang sekarat, untuk memburu seseorang yang melarikan diri di kota Los Angeles yang terlahir kembali. Bersama-sama, mereka mengungkap kebenaran yang mengancam untuk menghancurkan kota mereka yang rapuh.",
-      "releaseInfo": "2026",
-      "imdbRating": 6.6,
-      "genres": [
-        "Sci-fi & Fantasy",
-        "Drama"
-      ]
-    },
-    {
-      "id": "tt27497448",
-      "type": "series",
-      "name": "A Knight of the Seven Kingdoms",
-      "poster": "https://image.tmdb.org/t/p/w500/s8WFZGmyUpV4q2jKVTDkcb9b99T.jpg",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/7mkUu1F2hVUNgz24xO8HPx0D6mK.jpg",
-      "description": "Seabad sebelum peristiwa Game of Thrones, dua pahlawan yang tak diduga mengembara ke Westeros, Ser Duncan si Tinggi, dan pelayannya, Egg.",
-      "releaseInfo": "2026",
-      "imdbRating": 8.4,
-      "genres": [
-        "Drama",
-        "Sci-fi & Fantasy",
-        "Aksi & Petualangan"
-      ]
-    },
-    {
-      "id": "tt39123061",
-      "type": "series",
-      "name": "The Ramparts of Ice",
-      "poster": "https://image.tmdb.org/t/p/w500/spPKOGhjNrOZuCUoTOzg0Q05Mum.jpg",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/ht6WUmez8cFbwlrFmGdjbYyn3RG.jpg",
-      "description": "Terbebani oleh kenangan yang tak bisa ia lepaskan, siswi SMA Koyuki Hikawa menjaga jarak dari semua orang—hingga tiga teman sekolah membantunya keluar dari tempurungnya.",
-      "releaseInfo": "2026",
-      "imdbRating": 8.7,
-      "genres": [
-        "Animasi",
+        "Komedi",
         "Drama"
       ]
     },
@@ -404,17 +295,19 @@
       ]
     },
     {
-      "id": "tt44981510",
+      "id": "tt11198330",
       "type": "series",
-      "name": "On Your Ground",
-      "poster": "https://image.tmdb.org/t/p/w500/qa3hmudk5UR6ydwwpikMEdhEfeE.jpg",
+      "name": "House of the Dragon",
+      "poster": "https://image.tmdb.org/t/p/w500/7V0Ebks0GgpKvQ7QbLAIdX5dos4.jpg",
       "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/u6lLmH2AyIHhi2gRS7eOoYAbMF7.jpg",
-      "description": "Dulu bintang bisbol yang kini di kesempatan terakhir, pitcher terpuruk mendapat peluang bangkit saat cinta pertamanya kembali jadi agennya. Bisakah mereka mengubah kebangkitan karier menjadi home run romantis?",
-      "releaseInfo": "2026",
-      "imdbRating": 5.5,
+      "background": "https://image.tmdb.org/t/p/w780/577eXC8wFQT0eUrJcgznSiFPRmk.jpg",
+      "description": "Seri prekuel menemukan dinasti Targaryen di puncak mutlak kekuatannya, dengan lebih dari 15 naga di bawah kuk mereka. Sebagian besar kerajaan—nyata dan imajinasi—hancur dari ketinggian seperti itu. Dalam kasus Targaryen, kejatuhan lambat mereka dimulai hampir 193 tahun sebelum peristiwa Game of Thrones, ketika Raja Viserys Targaryen melanggar tradisi seabad dengan menamai putrinya Rhaenyra pewaris Tahta Besi. Tetapi ketika Viserys kemudian menjadi ayah seorang putra, pengadilan terkejut ketika Rhaenyra mempertahankan statusnya sebagai ahli warisnya, dan benih perpecahan menabur gesekan di seluruh kerajaan.",
+      "releaseInfo": "2022",
+      "imdbRating": 8.4,
       "genres": [
-        "Drama"
+        "Sci-fi & Fantasy",
+        "Drama",
+        "Aksi & Petualangan"
       ]
     },
     {
@@ -434,6 +327,162 @@
       ]
     },
     {
+      "id": "tt2531336",
+      "type": "series",
+      "name": "Lupin",
+      "poster": "https://image.tmdb.org/t/p/w500/sOUWRai0215iUSMackrZx3Y1j05.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/jgAZYiuRV37pCxmhx8NTdhE36RL.jpg",
+      "description": "Terinspirasi petualangan Arsène Lupin, Assane Diop, sang pencuri karismatik, bertekad membalaskan dendam ayahnya atas ketidakadilan yang ditimbulkan sebuah keluarga kaya.",
+      "releaseInfo": "2021",
+      "imdbRating": 7.7,
+      "genres": [
+        "Kejahatan",
+        "Drama",
+        "Misteri"
+      ]
+    },
+    {
+      "id": "tt18224594",
+      "type": "series",
+      "name": "Blade Runner 2099",
+      "poster": "https://image.tmdb.org/t/p/w500/d8IKBDXQvj3d6clsjqydT4xcw14.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/rACaCUxa8WAxkqdpZl0vGqBmIJg.jpg",
+      "description": "Cora, seorang buronan yang beralih menjadi Blade Runner, bermitra dengan Olwen, seorang Replicant yang sedang sekarat, untuk memburu seseorang yang melarikan diri di kota Los Angeles yang terlahir kembali. Bersama-sama, mereka mengungkap kebenaran yang mengancam untuk menghancurkan kota mereka yang rapuh.",
+      "releaseInfo": "2026",
+      "imdbRating": 6.6,
+      "genres": [
+        "Sci-fi & Fantasy",
+        "Drama"
+      ]
+    },
+    {
+      "id": "tt27497448",
+      "type": "series",
+      "name": "A Knight of the Seven Kingdoms",
+      "poster": "https://image.tmdb.org/t/p/w500/s8WFZGmyUpV4q2jKVTDkcb9b99T.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/7mkUu1F2hVUNgz24xO8HPx0D6mK.jpg",
+      "description": "Seabad sebelum peristiwa Game of Thrones, dua pahlawan yang tak diduga mengembara ke Westeros, Ser Duncan si Tinggi, dan pelayannya, Egg.",
+      "releaseInfo": "2026",
+      "imdbRating": 8.4,
+      "genres": [
+        "Drama",
+        "Sci-fi & Fantasy",
+        "Aksi & Petualangan"
+      ]
+    },
+    {
+      "id": "tt0434665",
+      "type": "series",
+      "name": "Bleach",
+      "poster": "https://image.tmdb.org/t/p/w500/e0kKmeM8R7Kersh5N2PPzIRNRhr.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/o0NsbcIvsllg6CJX0FBFY8wWbsn.jpg",
+      "description": "Selama dia bisa ingat, Ichigo Kurosaki telah dapat melihat hantu. Tetapi ketika dia bertemu Rukia, Penuai Jiwa yang memerangi roh jahat yang dikenal sebagai Hollows, dia menemukan hidupnya berubah selamanya. Sekarang, dengan kekayaan energi spiritual yang baru ditemukan, Ichigo menemukan panggilan sejatinya: untuk melindungi yang hidup dan yang mati dari kejahatan.",
+      "releaseInfo": "2004",
+      "imdbRating": 8.3,
+      "genres": [
+        "Aksi & Petualangan",
+        "Animasi",
+        "Sci-fi & Fantasy"
+      ]
+    },
+    {
+      "id": "tt7587890",
+      "type": "series",
+      "name": "The Rookie",
+      "poster": "https://image.tmdb.org/t/p/w500/70kTz0OmjjZe7zHvIDrq2iKW7PJ.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/6iNWfGVCEfASDdlNb05TP5nG0ll.jpg",
+      "description": "Sebuah insiden besar mendorong pria berusia 45 tahun ini mengejar mimpi menjadi polisi. Namun, ia harus membuktikan diri kepada para atasannya di LAPD agar diterima.",
+      "releaseInfo": "2018",
+      "imdbRating": 8.5,
+      "genres": [
+        "Kejahatan",
+        "Drama",
+        "Komedi"
+      ]
+    },
+    {
+      "id": "tt39395275",
+      "type": "series",
+      "name": "Dragon Ball Super: Beerus",
+      "poster": "https://image.tmdb.org/t/p/w500/sGuCmIy8kEmx3FWZyMj654rF6g8.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/kIDWT8gOEu6AufLKvT3Zq0gRodh.jpg",
+      "description": "When Beerus, the God of Destruction, awakens in search of a worthy rival, Goku and his friends face an epic battle to stop him from destroying Earth.\n\nRemastered and re-edited version of Dragon Ball Super.",
+      "releaseInfo": "2026",
+      "imdbRating": 9.6,
+      "genres": [
+        "Animasi",
+        "Aksi & Petualangan",
+        "Sci-fi & Fantasy"
+      ]
+    },
+    {
+      "id": "tt4574334",
+      "type": "series",
+      "name": "Stranger Things",
+      "poster": "https://image.tmdb.org/t/p/w500/uOOtwVbSr4QDjAGIifLDwpb2Pdl.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/9P4IIMYY3HifqeruZq0ZZ9g7YUi.jpg",
+      "description": "Ketika seorang bocah lelaki menghilang, sebuah kota kecil mengungkap misteri yang melibatkan eksperimen rahasia, kekuatan gaib yang menakutkan, dan seorang gadis kecil yang aneh.",
+      "releaseInfo": "2016",
+      "imdbRating": 8.5,
+      "genres": [
+        "Aksi & Petualangan",
+        "Misteri",
+        "Sci-fi & Fantasy"
+      ]
+    },
+    {
+      "id": "tt44981510",
+      "type": "series",
+      "name": "On Your Ground",
+      "poster": "https://image.tmdb.org/t/p/w500/qa3hmudk5UR6ydwwpikMEdhEfeE.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/ixkH7iEkIbuZZqIA4s8UmQ0YDrL.jpg",
+      "description": "Dulu bintang bisbol yang kini di kesempatan terakhir, pitcher terpuruk mendapat peluang bangkit saat cinta pertamanya kembali jadi agennya. Bisakah mereka mengubah kebangkitan karier menjadi home run romantis?",
+      "releaseInfo": "2026",
+      "imdbRating": 5.5,
+      "genres": [
+        "Drama"
+      ]
+    },
+    {
+      "id": "tt14688458",
+      "type": "series",
+      "name": "Silo",
+      "poster": "https://image.tmdb.org/t/p/w500/r2QXomqKjkKHVtYGGtkf2l2Y7go.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/lfxJ4XNXClsJTKhweJtV4644lya.jpg",
+      "description": "Dalam masa depan yang hancur dan beracun, ribuan jiwa hidup dalam silo raksasa jauh di bawah tanah. Setelah sheriffnya melanggar aturan utama dan warga tewas secara misterius, insinyur Juliette mulai menguak rahasia yang mengejutkan dan kebenaran tentang silo.",
+      "releaseInfo": "2023",
+      "imdbRating": 8.2,
+      "genres": [
+        "Sci-fi & Fantasy",
+        "Drama"
+      ]
+    },
+    {
+      "id": "tt26545992",
+      "type": "series",
+      "name": "Lanterns",
+      "poster": "https://image.tmdb.org/t/p/w500/23JHczmoLS41U760uaBNKZ3mLst.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/wJjnJbVUwPz0GADAgpFt9nWtzUu.jpg",
+      "description": "Two intergalactic cops, new recruit John Stewart and Lantern legend Hal Jordan, are drawn into a dark, Earth-based mystery as they investigate a murder in the American heartland.",
+      "releaseInfo": "2026",
+      "imdbRating": 8.1,
+      "genres": [
+        "Drama",
+        "Misteri",
+        "Sci-fi & Fantasy"
+      ]
+    },
+    {
       "id": "tt39394153",
       "type": "series",
       "name": "Firefly Wedding",
@@ -446,6 +495,216 @@
       "genres": [
         "Animasi",
         "Drama"
+      ]
+    },
+    {
+      "id": "tt41939482",
+      "type": "series",
+      "name": "Sacred Jewel",
+      "poster": "https://image.tmdb.org/t/p/w500/tBuaSpNvlRcHXbL5GonERovEFxR.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/sq3p0mhsTk7WBfZlVQC4t4JPEpV.jpg",
+      "description": "Tahun 1258, di ambang kekalahan setelah hampir tiga dekade perang dengan Mongol, kaisar Goryeo perintahkan pengambilan Permata Suci Avalokitesvara. Unit elite Yabyeolcho meninggalkan Gangdo mencari harapan terakhir ini, melalui negeri yang rusak dan Baekdu-daegan sembari menghindari pasukan Mongol. Saat tiba di daratan utama, ternyata Goryeo hancur dan mereka dikejar unit Mongol paling mematikan.",
+      "releaseInfo": "2026",
+      "imdbRating": 7,
+      "genres": [
+        "Drama",
+        "Aksi & Petualangan"
+      ]
+    },
+    {
+      "id": "tt12343534",
+      "type": "series",
+      "name": "Jujutsu Kaisen",
+      "poster": "https://image.tmdb.org/t/p/w500/zKFkzRn1UyE11Jv9CJjVmvmQFvR.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/gmECX1DvFgdUPjtio2zaL8BPYPu.jpg",
+      "description": "Dengan hari-harinya yang sudah terhitung, Yuji memutuskan untuk memburu dan mengkonsumsi 19 jari yang tersisa dari kutukan maut agar bisa mati bersamanya.",
+      "releaseInfo": "2020",
+      "imdbRating": 8.6,
+      "genres": [
+        "Animasi",
+        "Sci-fi & Fantasy",
+        "Aksi & Petualangan"
+      ]
+    },
+    {
+      "id": "tt39123061",
+      "type": "series",
+      "name": "氷の城壁",
+      "poster": "https://image.tmdb.org/t/p/w500/spPKOGhjNrOZuCUoTOzg0Q05Mum.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/ht6WUmez8cFbwlrFmGdjbYyn3RG.jpg",
+      "description": "Terbebani oleh kenangan yang tak bisa ia lepaskan, siswi SMA Koyuki Hikawa menjaga jarak dari semua orang—hingga tiga teman sekolah membantunya keluar dari tempurungnya.",
+      "releaseInfo": "2026",
+      "imdbRating": 8.7,
+      "genres": [
+        "Animasi",
+        "Drama"
+      ]
+    },
+    {
+      "id": "tt33332385",
+      "type": "series",
+      "name": "Widow's Bay",
+      "poster": "https://image.tmdb.org/t/p/w500/5lcxWLVAEICkFpuAiV1aMy7ZZj3.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/yx0sfeYOoXol2fjT22SXo9YyviI.jpg",
+      "description": "Wali kota sebuah kota kecil New England bertekad menjadikannya destinasi wisata populer, terlepas dari peringatan warga akan kutukannya.",
+      "releaseInfo": "2026",
+      "imdbRating": 8,
+      "genres": [
+        "Drama",
+        "Komedi",
+        "Misteri"
+      ]
+    },
+    {
+      "id": "tt47963072",
+      "type": "series",
+      "name": "기프트",
+      "poster": "https://image.tmdb.org/t/p/w500/w3NxDgY72aQ8AphxUPGGH5rd2RV.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/nimLVyK7LQJEMhfnPBMv98sGXAw.jpg",
+      "description": "Saat seorang pelatih yang terpuruk mendadak berbakat dalam memprediksi talenta bisbol, ia memikul tugas memimpin tim SMA yang selalu kalah menuju kemenangan.",
+      "releaseInfo": "2026",
+      "imdbRating": 8,
+      "genres": [
+        "Drama"
+      ]
+    },
+    {
+      "id": "tt8740790",
+      "type": "series",
+      "name": "Bridgerton",
+      "poster": "https://image.tmdb.org/t/p/w500/9aDqM0DPK68BPXw4aSBds1riUN3.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/6umsRLI7t0ydFwCl0JNEIO0q2LH.jpg",
+      "description": "Delapan saudara kandung nan akrab dari keluarga Bridgerton mencari cinta dan kebahagiaan di masyarakat kelas atas London.",
+      "releaseInfo": "2020",
+      "imdbRating": 8,
+      "genres": [
+        "Drama"
+      ]
+    },
+    {
+      "id": "tt0131179",
+      "type": "series",
+      "name": "Detektif Conan",
+      "poster": "https://image.tmdb.org/t/p/w500/gW14n6xxONXrya8CIDhRe5Ada7U.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/z67lpMtm8YGykJO4p89meuNMvj8.jpg",
+      "description": "The son of a world famous mystery writer, Jimmy Kudo, has achieved his own notoriety by assisting the local police as a student detective. He has always been able to solve the most difficult of criminal cases using his wits and power of reason.",
+      "releaseInfo": "1996",
+      "imdbRating": 8,
+      "genres": [
+        "Animasi",
+        "Kejahatan",
+        "Misteri",
+        "Komedi"
+      ]
+    },
+    {
+      "id": "tt13016388",
+      "type": "series",
+      "name": "Trisurya",
+      "poster": "https://image.tmdb.org/t/p/w500/i8kMC15hBk41WyU9EDrW5N5eWzQ.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/ciizJ9Okzt9tBBGK7Q3T14LFT2j.jpg",
+      "description": "Melintasi beberapa benua dan dekade, lima sahabat brilian menemukan berbagai hal mengejutkan saat hukum-hukum sains terungkap dan sebuah ancaman eksistensial muncul.",
+      "releaseInfo": "2024",
+      "imdbRating": 7.5,
+      "genres": [
+        "Sci-fi & Fantasy",
+        "Misteri",
+        "Drama"
+      ]
+    },
+    {
+      "id": "tt27792190",
+      "type": "series",
+      "name": "Maxton Hall – Die Welt zwischen uns",
+      "poster": "https://image.tmdb.org/t/p/w500/h1X7VtPppkZpx7eLeyyHpacaDo8.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/rKL1oWbuC1rfMCg6sSsWlqHPPem.jpg",
+      "description": "Saat Ruby tak sengaja menyaksikan rahasia menghebohkan di sekolah swasta Maxton Hall, ahli waris miliarder sombong James Beaufort harus menghadapi siswa penerima beasiswa yang cerdas, yang mengecewakannya: Dia bertekad untuk membungkam Ruby. Percakapan mereka yang penuh semangat secara mengejutkan memantik percikan...",
+      "releaseInfo": "2024",
+      "imdbRating": 8.3,
+      "genres": [
+        "Drama"
+      ]
+    },
+    {
+      "id": "tt30817086",
+      "type": "series",
+      "name": "Old Dog, New Tricks",
+      "poster": "https://image.tmdb.org/t/p/w500/vYczshDGYktciJdcdxWpWManGiD.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/jeua3sqZS9JQkOIBToLm6rvNUn9.jpg",
+      "description": "Antón—dokter hewan yang miskin—bekerja di toko hewan piaraan mewah, mulai dari merawat hewan ternak di desa hingga menawarkan makanan premium untuk anjing yang manja.",
+      "releaseInfo": "2025",
+      "imdbRating": 6.7,
+      "genres": [
+        "Komedi"
+      ]
+    },
+    {
+      "id": "tt5622316",
+      "type": "series",
+      "name": "The Chosen",
+      "poster": "https://image.tmdb.org/t/p/w500/nr0r7YTn1l84KLG1iCSO5ofHTvO.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/2YQFwn9aF7huTFHxn9lFTAn14F.jpg",
+      "description": "Dengan berbagai ajaran dan mukjizat-Nya, Yesus dari Nazaret menarik murid dan pengikut dari semua lapisan masyarakat. Namun, otoritas Romawi menjadi resah.",
+      "releaseInfo": "2019",
+      "imdbRating": 8.9,
+      "genres": [
+        "Drama"
+      ]
+    },
+    {
+      "id": "tt8772296",
+      "type": "series",
+      "name": "Euphoria",
+      "poster": "https://image.tmdb.org/t/p/w500/aJrG7OkoTMPWG5c8opz8a93AZPY.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/mez2Z3WqlPKNXpi7mWoiiE5guE9.jpg",
+      "description": "A group of high school students navigate love and friendships in a world of drugs, sex, trauma, and social media.",
+      "releaseInfo": "2019",
+      "imdbRating": 8.3,
+      "genres": [
+        "Drama"
+      ]
+    },
+    {
+      "id": "tt15428778",
+      "type": "series",
+      "name": "Mayfair Witches",
+      "poster": "https://image.tmdb.org/t/p/w500/htGoLeq2CrWHuJm7WOL9BHD7IB2.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/cSnZH29GQlkpv1KyhSAjHvRlEbk.jpg",
+      "description": "An intuitive young neurosurgeon discovers that she is the unlikely heir to a family of witches. As she grapples with her newfound powers, she must contend with a sinister presence that has haunted her family for generations.",
+      "releaseInfo": "2023",
+      "imdbRating": 7.3,
+      "genres": [
+        "Drama",
+        "Sci-fi & Fantasy"
+      ]
+    },
+    {
+      "id": "tt30460310",
+      "type": "series",
+      "name": "Spider-Noir",
+      "poster": "https://image.tmdb.org/t/p/w500/oD8WSVqz84ZRfelkr7JPeJwR9Iv.jpg",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/w780/6t2FvBr9DS8MOq0m5FAwPBCdAW5.jpg",
+      "description": "Detektif swasta Ben Reilly awalnya menerima beberapa kasus sederhana... sampai akhirnya terjebak dalam pusaran para mafia, monster, dan seorang wanita misterius yang membawanya kembali ke masa lalunya sebagai satu-satunya pahlawan super New York: The Spider.",
+      "releaseInfo": "2026",
+      "imdbRating": 8.2,
+      "genres": [
+        "Drama",
+        "Misteri",
+        "Kejahatan"
       ]
     },
     {
@@ -464,33 +723,34 @@
       ]
     },
     {
-      "id": "tt15203646",
+      "id": "tt31812476",
       "type": "series",
-      "name": "Bad Monkey",
-      "poster": "https://image.tmdb.org/t/p/w500/6M74FnsJEB2cl6w5tUMKgxvmUSm.jpg",
+      "name": "Beast Games",
+      "poster": "https://image.tmdb.org/t/p/w500/tNWY95OGaxnLParNYgGFOU9hlxe.jpg",
       "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/bJWp7qjkzXEicqZl09N4BdFQhNt.jpg",
-      "description": "Seorang detektif yang beralih menjadi inspektur restoran di Florida Selatan terseret dalam dunia ketamakan dan korupsi setelah seorang turis menemukan lengan yang terputus ketika memancing. Dan ya, ada kera.",
+      "background": "https://image.tmdb.org/t/p/w780/vK4dOhUKeBvroylOwFaNISLbJdg.jpg",
+      "description": "Ada 1.000 kontestan bersaing dalam tantangan fisik dan mental yang menegangkan untuk meraih kesempatan memenangkan uang sebesar 5 juta dolar. Selama beberapa pekan, para kontestan akan menggunakan kekuatan dan kecerdasan untuk bertahan dalam permainan, dengan harapan mendapatkan jutaan dolar!",
       "releaseInfo": "2024",
       "imdbRating": 7.2,
       "genres": [
-        "Komedi",
-        "Kejahatan"
+        "Realitas"
       ]
     },
     {
-      "id": "tt36721183",
+      "id": "tt5607616",
       "type": "series",
-      "name": "Liao Zhai",
-      "poster": "https://image.tmdb.org/t/p/w500/dng0wh3j1DgTc6YCdCnNd4oxnmu.jpg",
+      "name": "Re:ゼロから始める異世界生活",
+      "poster": "https://image.tmdb.org/t/p/w500/2FvWqbgJDG2IWGgUxhROYQxE98p.jpg",
       "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/3CSBY21kHFK9XQZDyp6wTzX1kxL.jpg",
-      "description": "A mysterious beauty’s severed head appears in the bustling marketplace. A fox spirit, trapped in the treacherous depths of human desire, struggles to escape her fate. When the Judge of the Underworld descends to swap heads and hearts, chaos erupts. A paper doll awakens to life with the final stroke of a brush, a wooden puppet grows a beating heart, and a withered tree stirs with forbidden longing. In this world where the boundaries between flesh and fantasy blur, ancient magic and human folly collide—revealing that even the most lifeless things may hunger for a soul.",
-      "releaseInfo": "2026",
-      "imdbRating": 8,
+      "background": "https://image.tmdb.org/t/p/w780/7ZruEnSnHD6Jx5mF0hBt1E306Vt.jpg",
+      "releaseInfo": "2016",
+      "imdbRating": 8.1,
       "genres": [
         "Drama",
-        "Sci-fi & Fantasy"
+        "Animasi",
+        "Misteri",
+        "Sci-fi & Fantasy",
+        "Aksi & Petualangan"
       ]
     },
     {
@@ -526,65 +786,18 @@
       ]
     },
     {
-      "id": "tt33332385",
+      "id": "tt36849871",
       "type": "series",
-      "name": "Widow's Bay",
-      "poster": "https://image.tmdb.org/t/p/w500/5lcxWLVAEICkFpuAiV1aMy7ZZj3.jpg",
+      "name": "Marshals",
+      "poster": "https://image.tmdb.org/t/p/w500/zV1MRb6eqx6Uj3NSXquZFfz75pa.jpg",
       "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/yx0sfeYOoXol2fjT22SXo9YyviI.jpg",
-      "description": "Wali kota sebuah kota kecil New England bertekad menjadikannya destinasi wisata populer, terlepas dari peringatan warga akan kutukannya.",
+      "background": "https://image.tmdb.org/t/p/w780/yGJGwt7DdIWTUXuahLfhcH1gi7G.jpg",
       "releaseInfo": "2026",
-      "imdbRating": 8,
+      "imdbRating": 7.9,
       "genres": [
         "Drama",
-        "Komedi",
-        "Misteri"
-      ]
-    },
-    {
-      "id": "tt39395275",
-      "type": "series",
-      "name": "ドラゴンボール超 ビルス",
-      "poster": "https://image.tmdb.org/t/p/w500/sGuCmIy8kEmx3FWZyMj654rF6g8.jpg",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/kIDWT8gOEu6AufLKvT3Zq0gRodh.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": 9.6,
-      "genres": [
-        "Animasi",
-        "Aksi & Petualangan",
-        "Sci-fi & Fantasy"
-      ]
-    },
-    {
-      "id": "tt12324366",
-      "type": "series",
-      "name": "Percy Jackson and the Olympians",
-      "poster": "https://image.tmdb.org/t/p/w500/zofPiEpwCRYaezOncTlQwXebHFU.jpg",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/dLIKNqBi9L1cVbwuniXkaNOsIXg.jpg",
-      "description": "Percy Jackson is on a dangerous quest. Outrunning monsters and outwitting gods, he must journey across America to return Zeus's master bolt and stop an all-out war. With the help of his friends Annabeth and Grover, Percy's journey will lead him closer to the answers he seeks: how to fit into a world where he feels out of place, and who he's destined to be.",
-      "releaseInfo": "2023",
-      "imdbRating": 7.3,
-      "genres": [
-        "Aksi & Petualangan",
-        "Sci-fi & Fantasy",
-        "Drama",
-        "Keluarga"
-      ]
-    },
-    {
-      "id": "tt8772296",
-      "type": "series",
-      "name": "Euphoria",
-      "poster": "https://image.tmdb.org/t/p/w500/aJrG7OkoTMPWG5c8opz8a93AZPY.jpg",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/mez2Z3WqlPKNXpi7mWoiiE5guE9.jpg",
-      "description": "A group of high school students navigate love and friendships in a world of drugs, sex, trauma, and social media.",
-      "releaseInfo": "2019",
-      "imdbRating": 8.3,
-      "genres": [
-        "Drama"
+        "Kejahatan",
+        "Aksi & Petualangan"
       ]
     },
     {
@@ -605,125 +818,20 @@
       ]
     },
     {
-      "id": "tt7587890",
+      "id": "tt43613803",
       "type": "series",
-      "name": "The Rookie",
-      "poster": "https://image.tmdb.org/t/p/w500/70kTz0OmjjZe7zHvIDrq2iKW7PJ.jpg",
+      "name": "Fool Night",
+      "poster": "https://image.tmdb.org/t/p/w500/vTTr4YG3qIUq6E5uahU0fWSWch7.jpg",
       "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/6iNWfGVCEfASDdlNb05TP5nG0ll.jpg",
-      "description": "Sebuah insiden besar mendorong pria berusia 45 tahun ini mengejar mimpi menjadi polisi. Namun, ia harus membuktikan diri kepada para atasannya di LAPD agar diterima.",
-      "releaseInfo": "2018",
-      "imdbRating": 8.5,
-      "genres": [
-        "Kejahatan",
-        "Drama",
-        "Komedi"
-      ]
-    },
-    {
-      "id": "tt12343534",
-      "type": "series",
-      "name": "Jujutsu Kaisen",
-      "poster": "https://image.tmdb.org/t/p/w500/zKFkzRn1UyE11Jv9CJjVmvmQFvR.jpg",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/gmECX1DvFgdUPjtio2zaL8BPYPu.jpg",
-      "description": "Dengan hari-harinya yang sudah terhitung, Yuji memutuskan untuk memburu dan mengkonsumsi 19 jari yang tersisa dari kutukan maut agar bisa mati bersamanya.",
-      "releaseInfo": "2020",
-      "imdbRating": 8.6,
-      "genres": [
-        "Animasi",
-        "Sci-fi & Fantasy",
-        "Aksi & Petualangan"
-      ]
-    },
-    {
-      "id": "tt27792190",
-      "type": "series",
-      "name": "Maxton Hall – Die Welt zwischen uns",
-      "poster": "https://image.tmdb.org/t/p/w500/h1X7VtPppkZpx7eLeyyHpacaDo8.jpg",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/rKL1oWbuC1rfMCg6sSsWlqHPPem.jpg",
-      "description": "Saat Ruby tak sengaja menyaksikan rahasia menghebohkan di sekolah swasta Maxton Hall, ahli waris miliarder sombong James Beaufort harus menghadapi siswa penerima beasiswa yang cerdas, yang mengecewakannya: Dia bertekad untuk membungkam Ruby. Percakapan mereka yang penuh semangat secara mengejutkan memantik percikan...",
-      "releaseInfo": "2024",
-      "imdbRating": 8.3,
-      "genres": [
-        "Drama"
-      ]
-    },
-    {
-      "id": "tt31812476",
-      "type": "series",
-      "name": "Beast Games",
-      "poster": "https://image.tmdb.org/t/p/w500/tNWY95OGaxnLParNYgGFOU9hlxe.jpg",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/vK4dOhUKeBvroylOwFaNISLbJdg.jpg",
-      "description": "Ada 1.000 kontestan bersaing dalam tantangan fisik dan mental yang menegangkan untuk meraih kesempatan memenangkan uang sebesar 5 juta dolar. Selama beberapa pekan, para kontestan akan menggunakan kekuatan dan kecerdasan untuk bertahan dalam permainan, dengan harapan mendapatkan jutaan dolar!",
-      "releaseInfo": "2024",
-      "imdbRating": 7.3,
-      "genres": [
-        "Realitas"
-      ]
-    },
-    {
-      "id": "tt47963072",
-      "type": "series",
-      "name": "기프트",
-      "poster": "https://image.tmdb.org/t/p/w500/w3NxDgY72aQ8AphxUPGGH5rd2RV.jpg",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/nimLVyK7LQJEMhfnPBMv98sGXAw.jpg",
-      "description": "Saat seorang pelatih yang terpuruk mendadak berbakat dalam memprediksi talenta bisbol, ia memikul tugas memimpin tim SMA yang selalu kalah menuju kemenangan.",
+      "background": "https://image.tmdb.org/t/p/w780/rumSTVTcuZj0khFXxXgwXouIMgg.jpg",
+      "description": "Di masa depan tanpa matahari saat manusia berubah menjadi tanaman penghasil oksigen, seorang pemuda putus asa memulai transformasi—dan membongkar konspirasi yang mengakar kuat.",
       "releaseInfo": "2026",
-      "imdbRating": 7.5,
-      "genres": [
-        "Drama"
-      ]
-    },
-    {
-      "id": "tt5607616",
-      "type": "series",
-      "name": "Re:ZERO -Starting Life in Another World-",
-      "poster": "https://image.tmdb.org/t/p/w500/2FvWqbgJDG2IWGgUxhROYQxE98p.jpg",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/7ZruEnSnHD6Jx5mF0hBt1E306Vt.jpg",
-      "description": "Natsuki Subaru, an ordinary high school  student, is on his way home from the convenience store when he finds  himself transported to another world. As he's lost and confused in a new  world where he doesn't even know left from right, the only person to  reach out to him was a beautiful girl with silver hair. Determined to  repay her somehow for saving him from his own despair, Subaru agrees to  help the girl find something she's looking for.",
-      "releaseInfo": "2016",
       "imdbRating": 8.1,
       "genres": [
-        "Drama",
         "Animasi",
-        "Misteri",
-        "Sci-fi & Fantasy",
-        "Aksi & Petualangan"
-      ]
-    },
-    {
-      "id": "tt8740790",
-      "type": "series",
-      "name": "Bridgerton",
-      "poster": "https://image.tmdb.org/t/p/w500/9aDqM0DPK68BPXw4aSBds1riUN3.jpg",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/6umsRLI7t0ydFwCl0JNEIO0q2LH.jpg",
-      "description": "Delapan saudara kandung nan akrab dari keluarga Bridgerton mencari cinta dan kebahagiaan di masyarakat kelas atas London.",
-      "releaseInfo": "2020",
-      "imdbRating": 8,
-      "genres": [
-        "Drama"
-      ]
-    },
-    {
-      "id": "tt30460310",
-      "type": "series",
-      "name": "Spider-Noir",
-      "poster": "https://image.tmdb.org/t/p/w500/oD8WSVqz84ZRfelkr7JPeJwR9Iv.jpg",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/6t2FvBr9DS8MOq0m5FAwPBCdAW5.jpg",
-      "description": "Detektif swasta Ben Reilly awalnya menerima beberapa kasus sederhana... sampai akhirnya terjebak dalam pusaran para mafia, monster, dan seorang wanita misterius yang membawanya kembali ke masa lalunya sebagai satu-satunya pahlawan super New York: The Spider.",
-      "releaseInfo": "2026",
-      "imdbRating": 8.2,
-      "genres": [
         "Drama",
-        "Misteri",
-        "Kejahatan"
+        "Sci-fi & Fantasy",
+        "Misteri"
       ]
     },
     {
@@ -743,53 +851,17 @@
       ]
     },
     {
-      "id": "tt4508902",
+      "id": "tt4406178",
       "type": "series",
-      "name": "One Punch Man",
-      "poster": "https://image.tmdb.org/t/p/w500/a8BknzvFVK5EZ83rKg1a83iwaj0.jpg",
+      "name": "The Gilded Age",
+      "poster": "https://image.tmdb.org/t/p/w500/tdsuFe0JVLqjxfptElRA9YFJcUE.jpg",
       "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/s0w8JbuNNxL1YgaHeDWih12C3jG.jpg",
-      "description": "Saitama kelihatannya biasa dan tidak mengesankan,tapi memiliki hobi yang unik yaitu: menjadi hero. Untuk mengejar mimpi saat masih kecil, dia berlatih tanpa henti selama tiga tahun — dan kehilangan seluruh rambutnya. Sekarang, Saitama sangat kuat, sehingga tidak ada musuh yang bisa mengalahkannya dalam pertempuran. Faktanya, semua yang diperlukan untuk mengalahkan penjahat hanya dengan satu pukulan dan hal ini menyebabkan masalah bagi Saitama — dia tidak lagi bisa menikmati keseruan dalam bertarung dan jadi sangat membosankan.\n\nIni semua berubah dengan kedatangan Genos, cyborg berusia 19 tahun, yang ingin menjadi murid Saitama setelah melihat apa yang mampu dilakukannya. Genos mengusulkan ke Saitama untuk bergabung dengan Asosiasi Pahlawan, agar menjadi pahlawan bersertifikat yang diakui oleh masyarakat, dan Saitama, terkejut bahwa tidak ada yang tahu siapa dia. Dan dengan demikian dimulailah kisah One Punch Man.",
-      "releaseInfo": "2015",
-      "imdbRating": 8.4,
+      "background": "https://image.tmdb.org/t/p/w780/afUVsProh46h31w2EvL7qyHXrqj.jpg",
+      "description": "It's 1882 and the Gilded Age is in full swing when Marian Brook moves in with her rigidly conventional aunts in New York City. With the help of Peggy Scott, an African-American woman masquerading as her maid, Marian gets caught up in the dazzling lives of her rich neighbors as she struggles to decide between adhering to the rules or forging her own path.",
+      "releaseInfo": "2022",
+      "imdbRating": 7.7,
       "genres": [
-        "Animasi",
-        "Komedi",
-        "Aksi & Petualangan",
-        "Sci-fi & Fantasy"
-      ]
-    },
-    {
-      "id": "tt13016388",
-      "type": "series",
-      "name": "Trisurya",
-      "poster": "https://image.tmdb.org/t/p/w500/i8kMC15hBk41WyU9EDrW5N5eWzQ.jpg",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/ciizJ9Okzt9tBBGK7Q3T14LFT2j.jpg",
-      "description": "Melintasi beberapa benua dan dekade, lima sahabat brilian menemukan berbagai hal mengejutkan saat hukum-hukum sains terungkap dan sebuah ancaman eksistensial muncul.",
-      "releaseInfo": "2024",
-      "imdbRating": 7.5,
-      "genres": [
-        "Sci-fi & Fantasy",
-        "Misteri",
         "Drama"
-      ]
-    },
-    {
-      "id": "tt22248376",
-      "type": "series",
-      "name": "Sousou no Frieren",
-      "poster": "https://image.tmdb.org/t/p/w500/dhzbCznEzU67RXWYb53fyPe9Keb.jpg",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/rBOnrVlck7BIlGeWVlzYiZeg4l2.jpg",
-      "description": "Setelah petualangan 10 tahun dengan pahlawan Himmel dan teman-teman, Frieren mengalahkan raja iblis dan berhasil membawa perdamaian dunia. Frieren yang merupakan seorang elf berusia lebih dari seribu tahun, berjanji untuk pergi menemui Himmel dan kawan-kawan lagi.\n\nLima puluh tahun kemudian, Frieren bertemu dengan Himmel, tetapi Himmel sudah tua dan hanya memiliki sedikit waktu untuk hidup. Setelah menyaksikan kematian Himmel, ia menyadari dirinya tak pernah benar-benar \"mengenal seseorang\". Frieren yang menyesal kemudian memulai perjalanan untuk lebih \"mengenal orang\".\n\nDalam perjalanan itu, ia berjumpa dengan berbagai orang dan peristiwa...",
-      "releaseInfo": "2023",
-      "imdbRating": 8.8,
-      "genres": [
-        "Animasi",
-        "Aksi & Petualangan",
-        "Drama",
-        "Sci-fi & Fantasy"
       ]
     },
     {
@@ -810,111 +882,33 @@
       ]
     },
     {
-      "id": "tt33270224",
+      "id": "tt13111078",
       "type": "series",
-      "name": "Cupertino",
-      "poster": "https://image.tmdb.org/t/p/w500/70AhJpOqU2oKyQF2paJA764CSje.jpg",
+      "name": "Lioness",
+      "poster": "https://image.tmdb.org/t/p/w500/rzpHPSEgPTpRs8EHbygwsOw7jC0.jpg",
       "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/f9BMWxAWzFqXtqayrAyNbDFg9cK.jpg",
-      "description": "A scrappy lawyer takes on a powerful tech giant in a high-stakes legal battle, navigating the cutthroat world of Silicon Valley while fighting for justice and the little guy's rights.",
-      "releaseInfo": "2026",
-      "imdbRating": 5.8,
+      "background": "https://image.tmdb.org/t/p/w780/mU7l9UaEItxHbg2YBNs0sHjoFVY.jpg",
+      "description": "Setelah sebuah operasi rahasia terbongkar, seorang pengendali agen menyusupkan seorang Marinir untuk mendekati putri pendana teror, mempertaruhkan aset itu demi melumpuhkannya.",
+      "releaseInfo": "2023",
+      "imdbRating": 8.3,
       "genres": [
-        "Drama"
+        "Drama",
+        "Kejahatan dan Politik"
       ]
     },
     {
-      "id": "tt0131179",
+      "id": "tt11743610",
       "type": "series",
-      "name": "Detektif Conan",
-      "poster": "https://image.tmdb.org/t/p/w500/gW14n6xxONXrya8CIDhRe5Ada7U.jpg",
+      "name": "Daftar Akhir",
+      "poster": "https://image.tmdb.org/t/p/w500/xyFAzP7RKK8cARCSalIZ9A9T0jV.jpg",
       "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/z67lpMtm8YGykJO4p89meuNMvj8.jpg",
-      "description": "The son of a world famous mystery writer, Jimmy Kudo, has achieved his own notoriety by assisting the local police as a student detective. He has always been able to solve the most difficult of criminal cases using his wits and power of reason.",
-      "releaseInfo": "1996",
+      "background": "https://image.tmdb.org/t/p/w780/2qS2LGqsAyT1NEDeIj24Hp2IR10.jpg",
+      "description": "Letnan Komandan James Reece mengungkap misteri di balik pembunuhan pasukannya dengan penuh dendam. Bebas dari perintah militer, Reece menggunakan apa yang dipelajarinya dari perang untuk memburu orang yang harus bertanggung jawab.",
+      "releaseInfo": "2022",
       "imdbRating": 8,
       "genres": [
-        "Animasi",
-        "Kejahatan",
-        "Misteri",
-        "Komedi"
-      ]
-    },
-    {
-      "id": "tt38961437",
-      "type": "series",
-      "name": "Wśród nocnej ciszy",
-      "poster": "https://image.tmdb.org/t/p/w500/s9TlGRQhIAhmfpShJsJUWe9ebqf.jpg",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/eAEHeiCnGGDH6yuwXDziQuZcSw1.jpg",
-      "description": "Christmas Day, 1976. Snow, silence, darkness. Three young people—a pregnant woman, her husband, and her younger brother—are killed by a bus while returning from Midnight Mass.  No one saw anything. Or perhaps no one wants to talk. Instead of answers, there is a wall of silence. The incident is officially ruled an accident. But the victims’ mother and a young investigator named Maczek refuse to believe it was mere chance. Both are desperate to uncover the truth.",
-      "releaseInfo": "2026",
-      "imdbRating": 7.9,
-      "genres": [
-        "Kejahatan",
-        "Drama",
-        "Misteri"
-      ]
-    },
-    {
-      "id": "tt6741278",
-      "type": "series",
-      "name": "INVINCIBLE",
-      "poster": "https://image.tmdb.org/t/p/w500/4tblBrslcKSifMVZ3TmtT2ukMor.jpg",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/o5QLdLh4SDkY4yDncW0qTZXETdD.jpg",
-      "description": "Saat Mark Grayson mewarisi kekuatan super di usia 17 tahun, dia bergabung dengan ayahnya sebagai salah satu pahlawan terbaik Bumi. Impiannya menjadi nyata, hingga suatu kejadian mengejutkan mengubah segalanya.",
-      "releaseInfo": "2021",
-      "imdbRating": 8.6,
-      "genres": [
-        "Animasi",
-        "Sci-fi & Fantasy",
-        "Aksi & Petualangan"
-      ]
-    },
-    {
-      "id": "tt5622316",
-      "type": "series",
-      "name": "The Chosen",
-      "poster": "https://image.tmdb.org/t/p/w500/nr0r7YTn1l84KLG1iCSO5ofHTvO.jpg",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/2YQFwn9aF7huTFHxn9lFTAn14F.jpg",
-      "description": "Dengan berbagai ajaran dan mukjizat-Nya, Yesus dari Nazaret menarik murid dan pengikut dari semua lapisan masyarakat. Namun, otoritas Romawi menjadi resah.",
-      "releaseInfo": "2019",
-      "imdbRating": 8.9,
-      "genres": [
+        "Aksi & Petualangan",
         "Drama"
-      ]
-    },
-    {
-      "id": "tt0364845",
-      "type": "series",
-      "name": "NCIS",
-      "poster": "https://image.tmdb.org/t/p/w500/y4fGncqELtnvRQuwSpuH8LncZqU.jpg",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/c1aBrG5s5xFa6Tbnihu2Hhj4t2q.jpg",
-      "description": "From murder and espionage to terrorism and stolen submarines, a team of special agents investigates any crime that has any connection to Navy and Marine Corps personnel, regardless of rank or position.",
-      "releaseInfo": "2003",
-      "imdbRating": 7.6,
-      "genres": [
-        "Kejahatan",
-        "Drama",
-        "Aksi & Petualangan"
-      ]
-    },
-    {
-      "id": "tt41743360",
-      "type": "series",
-      "name": "Nine to Six",
-      "poster": "https://image.tmdb.org/t/p/w500/kJIq121nQSOStpliFc3ApWdASSN.jpg",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/w780/eQQ5z8oHYBGTAVsvRm9TYibCWVD.jpg",
-      "description": "Dituduh atas kebakaran mobil, Manajer Senior Chronic Motors Kang Yi-ji terancam demosi. Adakah cinta dan kebahagiaan di tengah intrik politik kantor?",
-      "releaseInfo": "2026",
-      "imdbRating": 5.8,
-      "genres": [
-        "Drama",
-        "Komedi"
       ]
     },
     {
